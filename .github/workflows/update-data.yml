@@ -1,0 +1,61 @@
+name: Refresh football data
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/update-data.yml
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: football-data-refresh
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Fetch fixtures and tables
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist/data
+          start_date=$(TZ=Asia/Kolkata date -d '-2 days' +%Y%m%d)
+          end_date=$(TZ=Asia/Kolkata date -d '+15 days' +%Y%m%d)
+          year=$(TZ=Asia/Kolkata date +%Y)
+          month=$(TZ=Asia/Kolkata date +%m)
+          if [ "$month" -lt 7 ]; then season=$((year - 1)); else season=$year; fi
+
+          scoreboards=(eng.1 esp.1 ger.1 ita.1 fra.1 uefa.champions uefa.europa uefa.nations fifa.worldq.uefa fifa.friendly)
+          for league in "${scoreboards[@]}"; do
+            curl --retry 3 --fail --silent --show-error \
+              "https://site.api.espn.com/apis/site/v2/sports/soccer/${league}/scoreboard?dates=${start_date}-${end_date}&limit=100" \
+              -o "dist/data/scoreboard-${league}.json"
+          done
+
+          tables=(eng.1 esp.1 ger.1 ita.1 fra.1)
+          for league in "${tables[@]}"; do
+            curl --retry 3 --fail --silent --show-error \
+              "https://site.web.api.espn.com/apis/v2/sports/soccer/${league}/standings?season=${season}" \
+              -o "dist/data/standings-${league}.json"
+          done
+
+          printf '{"updatedAt":"%s"}\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > dist/data/meta.json
+      - name: Publish refreshed data
+        run: |
+          git config user.name 'football-now-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add dist/data
+          if git diff --cached --quiet; then
+            echo 'Football data is already current.'
+          else
+            git commit -m 'Refresh football fixtures and tables'
+            git push
+          fi
