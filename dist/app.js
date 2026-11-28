@@ -176,7 +176,7 @@ function buildDates() {
   const dates = Array.from({ length: 14 }, (_, i) => addDays(now, i));
   strip.innerHTML = dates.map((date, index) => {
     const key = dateKey(date);
-    const day = index === 0 ? 'Today' : index === 1 ? 'Tomorrow' : new Intl.DateTimeFormat('en-IN', { timeZone: IST, weekday: 'short' }).format(date);
+    const day = index === 0 ? 'Today' : new Intl.DateTimeFormat('en-IN', { timeZone: IST, weekday: 'short' }).format(date);
     const num = new Intl.DateTimeFormat('en-IN', { timeZone: IST, day: 'numeric' }).format(date);
     return `<button class="date-button ${key === state.selectedDate ? 'active' : ''}" data-date="${key}" role="tab" aria-selected="${key === state.selectedDate}"><span>${day}</span><strong>${num}</strong></button>`;
   }).join('');
@@ -368,7 +368,7 @@ function setupNavigation() {
 }
 
 function setupPwa() {
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js?v=3').catch(() => {});
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js?v=4').catch(() => {});
   const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent);
   const isStandalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
   if (isIos && !isStandalone) $('#installButton').hidden = false;
