@@ -35,16 +35,22 @@ jobs:
 
           scoreboards=(eng.1 esp.1 ger.1 ita.1 fra.1 uefa.champions uefa.europa uefa.nations fifa.worldq.uefa fifa.friendly)
           for league in "${scoreboards[@]}"; do
-            curl --retry 3 --fail --silent --show-error \
+            echo "Fetching fixtures: $league"
+            if ! curl --retry 3 --fail --silent --show-error \
               "https://site.api.espn.com/apis/site/v2/sports/soccer/${league}/scoreboard?dates=${start_date}-${end_date}&limit=100" \
-              -o "dist/data/scoreboard-${league}.json"
+              -o "dist/data/scoreboard-${league}.json"; then
+              printf '{"events":[]}\n' > "dist/data/scoreboard-${league}.json"
+            fi
           done
 
           tables=(eng.1 esp.1 ger.1 ita.1 fra.1)
           for league in "${tables[@]}"; do
-            curl --retry 3 --fail --silent --show-error \
+            echo "Fetching standings: $league"
+            if ! curl --retry 3 --fail --silent --show-error \
               "https://site.web.api.espn.com/apis/v2/sports/soccer/${league}/standings?season=${season}" \
-              -o "dist/data/standings-${league}.json"
+              -o "dist/data/standings-${league}.json"; then
+              printf '{"children":[]}\n' > "dist/data/standings-${league}.json"
+            fi
           done
 
           printf '{"updatedAt":"%s"}\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > dist/data/meta.json
