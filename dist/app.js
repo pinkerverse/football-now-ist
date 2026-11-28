@@ -148,12 +148,12 @@ async function fetchFixtures(force = false) {
   const now = new Date();
   const dates = `${apiDate(addDays(now, -2))}-${apiDate(addDays(now, 15))}`;
   const requests = COMPETITIONS.map(async config => {
-    const url = `https://site.api.espn.com/apis/site/v2/sports/soccer/${config.id}/scoreboard?dates=${dates}&limit=100`;
+    const url = `./data/scoreboard-${config.id}.json`;
     const data = await cachedFetch(url, force ? 0 : 4 * 60 * 1000);
     return (data.events || []).map(e => parseEvent(e, config)).filter(Boolean);
   });
   requests.push(...GERMANY_COMPETITIONS.map(async source => {
-    const url = `https://site.api.espn.com/apis/site/v2/sports/soccer/${source.id}/scoreboard?dates=${dates}&limit=100`;
+    const url = `./data/scoreboard-${source.id}.json`;
     const data = await cachedFetch(url, force ? 0 : 4 * 60 * 1000);
     return (data.events || []).filter(isGermanyEvent).map(e => parseEvent(e, GERMANY_CONFIG)).filter(Boolean);
   }));
@@ -313,7 +313,7 @@ async function loadStandings(leagueId) {
   try {
     const current = new Date();
     const seasonYear = current.getUTCMonth() >= 6 ? current.getUTCFullYear() : current.getUTCFullYear() - 1;
-    const url = `https://site.web.api.espn.com/apis/v2/sports/soccer/${leagueId}/standings?season=${seasonYear}`;
+    const url = `./data/standings-${leagueId}.json`;
     const data = await cachedFetch(url, 30 * 60 * 1000);
     let entries = flattenStandings(data);
     entries.sort((a, b) => Number(stat(a, ['rank'], 999)) - Number(stat(b, ['rank'], 999)));
