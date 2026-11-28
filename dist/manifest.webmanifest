@@ -1,0 +1,20 @@
+{
+  "name": "Football Now · IST",
+  "short_name": "Football Now",
+  "description": "Fixtures, scores, tables and streaming information for football fans in India.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "categories": ["sports", "entertainment"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Today's matches", "short_name": "Today", "url": "./" },
+    { "name": "League tables", "short_name": "Tables", "url": "./#tables" }
+  ]
+}
