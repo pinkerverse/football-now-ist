@@ -1086,7 +1086,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $110",
-              "numberAvailable": 2467,
+              "numberAvailable": 2405,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tottenham-hotspur-fc-tickets-tottenham-hotspur-stadium-12-2-2026--sports-soccer/production/7188653?wsUser=717"
@@ -4182,7 +4182,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $396",
-              "numberAvailable": 892,
+              "numberAvailable": 791,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arsenal-fc-tickets-emirates-stadium-11-28-2026--sports-soccer/production/7188355?wsUser=717"
@@ -6546,7 +6546,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $101",
-              "numberAvailable": 1152,
+              "numberAvailable": 1150,
               "links": [
                 {
                   "href": "https://www.vividseats.com/everton-fc-tickets-goodison-park-12-5-2026--sports-soccer/production/7188663?wsUser=717"
@@ -9151,7 +9151,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $107",
-              "numberAvailable": 324,
+              "numberAvailable": 322,
               "links": [
                 {
                   "href": "https://www.vividseats.com/newcastle-united-fc-tickets-st-james-park-12-2-2026--sports-soccer/production/7188651?wsUser=717"
@@ -16264,16 +16264,17 @@
           "timeValid": true,
           "recent": true,
           "status": {
-            "clock": 0.0,
-            "displayClock": "0'",
+            "clock": 300.0,
+            "displayClock": "5'",
+            "period": 1,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
+              "id": "25",
+              "name": "STATUS_FIRST_HALF",
+              "state": "in",
               "completed": false,
-              "description": "Scheduled",
-              "detail": "Sat, November 28th at 10:00 AM EST",
-              "shortDetail": "Scheduled"
+              "description": "First Half",
+              "detail": "5'",
+              "shortDetail": "5'"
             }
           },
           "venue": {
@@ -16286,8 +16287,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $109",
-              "numberAvailable": 336,
+              "summary": "Tickets as low as $120",
+              "numberAvailable": 330,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-united-fc-tickets-old-trafford-football-ground-11-28-2026--sports-soccer/production/7188631?wsUser=717"
@@ -16463,7 +16464,7 @@
                 {
                   "name": "foulsCommitted",
                   "abbreviation": "FC",
-                  "displayValue": "0"
+                  "displayValue": "1"
                 },
                 {
                   "name": "wonCorners",
@@ -16478,7 +16479,7 @@
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "0"
+                  "displayValue": "54.9"
                 },
                 {
                   "name": "shotAssists",
@@ -16499,88 +16500,6 @@
                   "name": "totalShots",
                   "abbreviation": "SHOT",
                   "displayValue": "0"
-                }
-              ],
-              "leaders": [
-                {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "4",
-                      "value": 4.0,
-                      "athlete": {
-                        "id": "271170",
-                        "displayName": "Bryan Mbeumo",
-                        "shortName": "B. Mbeumo",
-                        "fullName": "Bryan Mbeumo",
-                        "jersey": "19",
-                        "active": true,
-                        "team": {
-                          "id": "360"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/271170/bryan-mbeumo",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "360"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "4",
-                      "value": 4.0,
-                      "athlete": {
-                        "id": "271170",
-                        "displayName": "Bryan Mbeumo",
-                        "shortName": "B. Mbeumo",
-                        "fullName": "Bryan Mbeumo",
-                        "jersey": "19",
-                        "active": true,
-                        "team": {
-                          "id": "360"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/271170/bryan-mbeumo",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "360"
-                      }
-                    }
-                  ]
                 }
               ]
             },
@@ -16730,7 +16649,7 @@
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "0"
+                  "displayValue": "45.1"
                 },
                 {
                   "name": "shotAssists",
@@ -16752,95 +16671,13 @@
                   "abbreviation": "SHOT",
                   "displayValue": "0"
                 }
-              ],
-              "leaders": [
-                {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "4",
-                      "value": 4.0,
-                      "athlete": {
-                        "id": "284490",
-                        "displayName": "Keane Lewis-Potter",
-                        "shortName": "K. Lewis-Potter",
-                        "fullName": "Keane Lewis-Potter",
-                        "jersey": "23",
-                        "active": true,
-                        "team": {
-                          "id": "337"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/284490/keane-lewis-potter",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "337"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "4",
-                      "value": 4.0,
-                      "athlete": {
-                        "id": "284490",
-                        "displayName": "Keane Lewis-Potter",
-                        "shortName": "K. Lewis-Potter",
-                        "fullName": "Keane Lewis-Potter",
-                        "jersey": "23",
-                        "active": true,
-                        "team": {
-                          "id": "337"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/284490/keane-lewis-potter",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "337"
-                      }
-                    }
-                  ]
-                }
               ]
             }
           ],
           "details": [],
           "odds": [
             {
-              "overUnder": 2.5,
+              "overUnder": 3.5,
               "link": {
                 "language": "en-US",
                 "rel": [
@@ -16887,14 +16724,18 @@
                     "odds": "-185"
                   },
                   "close": {
+                    "line": "o3.5",
+                    "odds": "+135"
+                  },
+                  "current": {
                     "line": "o2.5",
-                    "odds": "-170",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "over",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994222%3Foutcomes%3D0OU87177596O250_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994222%3Foutcomes%3D0OU87177620O250_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -16915,14 +16756,18 @@
                     "odds": "+135"
                   },
                   "close": {
+                    "line": "u3.5",
+                    "odds": "-170"
+                  },
+                  "current": {
                     "line": "u2.5",
-                    "odds": "+135",
+                    "odds": "+134",
                     "link": {
                       "rel": [
                         "under",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994222%3Foutcomes%3D0OU87177596U250_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994222%3Foutcomes%3D0OU87177620U250_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -16948,13 +16793,17 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+120",
+                    "odds": "+115"
+                  },
+                  "current": {
+                    "line": "-0.5",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994222%3Foutcomes%3D0HC87177601N50_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994222%3Foutcomes%3D0HC87177621N50_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -16976,13 +16825,17 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-165",
+                    "odds": "-165"
+                  },
+                  "current": {
+                    "line": "+0.5",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994222%3Foutcomes%3D0HC87177601P50_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994222%3Foutcomes%3D0HC87177621P50_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -17006,13 +16859,16 @@
                     "odds": "+105"
                   },
                   "close": {
-                    "odds": "+130",
+                    "odds": "+130"
+                  },
+                  "current": {
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "home",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994222%3Foutcomes%3D0ML87177573_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994222%3Foutcomes%3D0ML87177615_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -17031,13 +16887,16 @@
                     "odds": "+215"
                   },
                   "close": {
-                    "odds": "+190",
+                    "odds": "+190"
+                  },
+                  "current": {
+                    "odds": "+175",
                     "link": {
                       "rel": [
                         "away",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994222%3Foutcomes%3D0ML87177573_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994222%3Foutcomes%3D0ML87177615_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -17056,13 +16915,16 @@
                     "odds": "+275"
                   },
                   "close": {
-                    "odds": "+275",
+                    "odds": "+275"
+                  },
+                  "current": {
+                    "odds": "+270",
                     "link": {
                       "rel": [
                         "draw",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994222%3Foutcomes%3D0ML87177573_2",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994222%3Foutcomes%3D0ML87177615_2",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -17086,16 +16948,17 @@
         }
       ],
       "status": {
-        "clock": 0.0,
-        "displayClock": "0'",
+        "clock": 300.0,
+        "displayClock": "5'",
+        "period": 1,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
+          "id": "25",
+          "name": "STATUS_FIRST_HALF",
+          "state": "in",
           "completed": false,
-          "description": "Scheduled",
-          "detail": "Sat, November 28th at 10:00 AM EST",
-          "shortDetail": "Scheduled"
+          "description": "First Half",
+          "detail": "5'",
+          "shortDetail": "5'"
         }
       },
       "venue": {
@@ -17105,13 +16968,41 @@
         {
           "language": "en-US",
           "rel": [
-            "summary",
+            "live",
             "desktop",
             "event"
           ],
-          "href": "https://www.espn.com/soccer/match/_/gameId/401879226/brentford-manchester-united",
-          "text": "Summary",
-          "shortText": "Summary",
+          "href": "https://www.espn.com/soccer/match/_/gameId/401879226",
+          "text": "Gamecast",
+          "shortText": "Live",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "team-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401879226/league/eng.1",
+          "text": "Team Stats",
+          "shortText": "Team Stats",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "player-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401879226/league/eng.1",
+          "text": "Player Stats",
+          "shortText": "Player Stats",
           "isExternal": false,
           "isPremium": false,
           "isHidden": false
@@ -17139,16 +17030,17 @@
           "timeValid": true,
           "recent": true,
           "status": {
-            "clock": 0.0,
-            "displayClock": "0'",
+            "clock": 300.0,
+            "displayClock": "5'",
+            "period": 1,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
+              "id": "25",
+              "name": "STATUS_FIRST_HALF",
+              "state": "in",
               "completed": false,
-              "description": "Scheduled",
-              "detail": "Sat, November 28th at 10:00 AM EST",
-              "shortDetail": "Scheduled"
+              "description": "First Half",
+              "detail": "5'",
+              "shortDetail": "5'"
             }
           },
           "venue": {
@@ -17354,7 +17246,7 @@
                 {
                   "name": "foulsCommitted",
                   "abbreviation": "FC",
-                  "displayValue": "0"
+                  "displayValue": "2"
                 },
                 {
                   "name": "wonCorners",
@@ -17369,7 +17261,7 @@
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "0"
+                  "displayValue": "84.4"
                 },
                 {
                   "name": "shotAssists",
@@ -17390,88 +17282,6 @@
                   "name": "totalShots",
                   "abbreviation": "SHOT",
                   "displayValue": "0"
-                }
-              ],
-              "leaders": [
-                {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "4",
-                      "value": 4.0,
-                      "athlete": {
-                        "id": "197717",
-                        "displayName": "Dominic Calvert-Lewin",
-                        "shortName": "D. Calvert-Lewin",
-                        "fullName": "Dominic Calvert-Lewin",
-                        "jersey": "9",
-                        "active": true,
-                        "team": {
-                          "id": "357"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/197717/dominic-calvert-lewin",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "357"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "4",
-                      "value": 4.0,
-                      "athlete": {
-                        "id": "197717",
-                        "displayName": "Dominic Calvert-Lewin",
-                        "shortName": "D. Calvert-Lewin",
-                        "fullName": "Dominic Calvert-Lewin",
-                        "jersey": "9",
-                        "active": true,
-                        "team": {
-                          "id": "357"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/197717/dominic-calvert-lewin",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "357"
-                      }
-                    }
-                  ]
                 }
               ]
             },
@@ -17621,7 +17431,7 @@
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "0"
+                  "displayValue": "15.6"
                 },
                 {
                   "name": "shotAssists",
@@ -17641,89 +17451,7 @@
                 {
                   "name": "totalShots",
                   "abbreviation": "SHOT",
-                  "displayValue": "0"
-                }
-              ],
-              "leaders": [
-                {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "3",
-                      "value": 3.0,
-                      "athlete": {
-                        "id": "286967",
-                        "displayName": "Jack Rudoni",
-                        "shortName": "J. Rudoni",
-                        "fullName": "Jack Rudoni",
-                        "jersey": "5",
-                        "active": true,
-                        "team": {
-                          "id": "388"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/286967/jack-rudoni",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "M"
-                        }
-                      },
-                      "team": {
-                        "id": "388"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "3",
-                      "value": 3.0,
-                      "athlete": {
-                        "id": "286967",
-                        "displayName": "Jack Rudoni",
-                        "shortName": "J. Rudoni",
-                        "fullName": "Jack Rudoni",
-                        "jersey": "5",
-                        "active": true,
-                        "team": {
-                          "id": "388"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/286967/jack-rudoni",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "M"
-                        }
-                      },
-                      "team": {
-                        "id": "388"
-                      }
-                    }
-                  ]
+                  "displayValue": "1"
                 }
               ]
             }
@@ -17767,7 +17495,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 340,
+                "moneyLine": 350,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -17794,13 +17522,17 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-130",
+                    "odds": "-125"
+                  },
+                  "current": {
+                    "line": "o2.5",
+                    "odds": "-113",
                     "link": {
                       "rel": [
                         "over",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994223%3Foutcomes%3D0OU87177630O250_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994223%3Foutcomes%3D0OU87177654O250_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -17822,13 +17554,17 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+105",
+                    "odds": "+105"
+                  },
+                  "current": {
+                    "line": "u2.5",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "under",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994223%3Foutcomes%3D0OU87177630U250_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994223%3Foutcomes%3D0OU87177654U250_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -17854,13 +17590,17 @@
                   },
                   "close": {
                     "line": "-1.5",
+                    "odds": "+120"
+                  },
+                  "current": {
+                    "line": "-1.5",
                     "odds": "+125",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994223%3Foutcomes%3D0HC87177635N150_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994223%3Foutcomes%3D0HC87177655N150_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -17882,13 +17622,17 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-170",
+                    "odds": "-170"
+                  },
+                  "current": {
+                    "line": "+1.5",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994223%3Foutcomes%3D0HC87177635P150_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994223%3Foutcomes%3D0HC87177655P150_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -17912,13 +17656,16 @@
                     "odds": "-165"
                   },
                   "close": {
-                    "odds": "-210",
+                    "odds": "-220"
+                  },
+                  "current": {
+                    "odds": "-220",
                     "link": {
                       "rel": [
                         "home",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994223%3Foutcomes%3D0ML87177575_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994223%3Foutcomes%3D0ML87177649_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -17937,13 +17684,16 @@
                     "odds": "+400"
                   },
                   "close": {
-                    "odds": "+600",
+                    "odds": "+600"
+                  },
+                  "current": {
+                    "odds": "+650",
                     "link": {
                       "rel": [
                         "away",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994223%3Foutcomes%3D0ML87177575_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994223%3Foutcomes%3D0ML87177649_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -17962,13 +17712,16 @@
                     "odds": "+300"
                   },
                   "close": {
-                    "odds": "+340",
+                    "odds": "+350"
+                  },
+                  "current": {
+                    "odds": "+330",
                     "link": {
                       "rel": [
                         "draw",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994223%3Foutcomes%3D0ML87177575_2",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994223%3Foutcomes%3D0ML87177649_2",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -17983,7 +17736,7 @@
                   }
                 }
               },
-              "details": "LEE -210"
+              "details": "LEE -220"
             }
           ],
           "wasSuspended": false,
@@ -17992,16 +17745,17 @@
         }
       ],
       "status": {
-        "clock": 0.0,
-        "displayClock": "0'",
+        "clock": 300.0,
+        "displayClock": "5'",
+        "period": 1,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
+          "id": "25",
+          "name": "STATUS_FIRST_HALF",
+          "state": "in",
           "completed": false,
-          "description": "Scheduled",
-          "detail": "Sat, November 28th at 10:00 AM EST",
-          "shortDetail": "Scheduled"
+          "description": "First Half",
+          "detail": "5'",
+          "shortDetail": "5'"
         }
       },
       "venue": {
@@ -18011,13 +17765,41 @@
         {
           "language": "en-US",
           "rel": [
-            "summary",
+            "live",
             "desktop",
             "event"
           ],
-          "href": "https://www.espn.com/soccer/match/_/gameId/401879227/coventry-city-leeds-united",
-          "text": "Summary",
-          "shortText": "Summary",
+          "href": "https://www.espn.com/soccer/match/_/gameId/401879227",
+          "text": "Gamecast",
+          "shortText": "Live",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "team-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401879227/league/eng.1",
+          "text": "Team Stats",
+          "shortText": "Team Stats",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "player-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401879227/league/eng.1",
+          "text": "Player Stats",
+          "shortText": "Player Stats",
           "isExternal": false,
           "isPremium": false,
           "isHidden": false
@@ -18068,7 +17850,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $67",
-              "numberAvailable": 645,
+              "numberAvailable": 644,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fulham-fc-tickets-craven-cottage-11-28-2026--sports-soccer/production/7188625?wsUser=717"
@@ -18850,8 +18632,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $207",
-              "numberAvailable": 279,
+              "summary": "Tickets as low as $202",
+              "numberAvailable": 296,
               "links": [
                 {
                   "href": "https://www.vividseats.com/everton-fc-tickets-goodison-park-11-28-2026--sports-soccer/production/7188623?wsUser=717"

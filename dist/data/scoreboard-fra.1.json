@@ -13852,7 +13852,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 310,
+                "moneyLine": 300,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -13879,7 +13879,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-145",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "over",
@@ -13907,7 +13907,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+115",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "under",
@@ -13997,7 +13997,7 @@
                     "odds": "+320"
                   },
                   "close": {
-                    "odds": "+370",
+                    "odds": "+380",
                     "link": {
                       "rel": [
                         "home",
@@ -14047,7 +14047,7 @@
                     "odds": "+300"
                   },
                   "close": {
-                    "odds": "+310",
+                    "odds": "+300",
                     "link": {
                       "rel": [
                         "draw",

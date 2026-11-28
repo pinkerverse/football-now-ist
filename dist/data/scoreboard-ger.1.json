@@ -6519,7 +6519,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "1935"
+                  "id": "12005"
                 }
               },
               "statistics": [],
@@ -7130,8 +7130,8 @@
           "timeValid": true,
           "recent": true,
           "status": {
-            "clock": 540.0,
-            "displayClock": "9'",
+            "clock": 2100.0,
+            "displayClock": "35'",
             "period": 1,
             "type": {
               "id": "25",
@@ -7139,8 +7139,8 @@
               "state": "in",
               "completed": false,
               "description": "First Half",
-              "detail": "9'",
-              "shortDetail": "9'"
+              "detail": "35'",
+              "shortDetail": "35'"
             }
           },
           "venue": {
@@ -7193,7 +7193,7 @@
               "homeAway": "home",
               "winner": false,
               "form": "LDDLW",
-              "score": "0",
+              "score": "1",
               "records": [
                 {
                   "name": "All Splits",
@@ -7316,7 +7316,7 @@
                 {
                   "name": "foulsCommitted",
                   "abbreviation": "FC",
-                  "displayValue": "1"
+                  "displayValue": "5"
                 },
                 {
                   "name": "wonCorners",
@@ -7326,32 +7326,32 @@
                 {
                   "name": "goalAssists",
                   "abbreviation": "A",
-                  "displayValue": "0"
+                  "displayValue": "1"
                 },
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "46.5"
+                  "displayValue": "51.4"
                 },
                 {
                   "name": "shotAssists",
                   "abbreviation": "SHAST",
-                  "displayValue": "0"
+                  "displayValue": "3"
                 },
                 {
                   "name": "shotsOnTarget",
                   "abbreviation": "SOG",
-                  "displayValue": "0"
+                  "displayValue": "1"
                 },
                 {
                   "name": "totalGoals",
                   "abbreviation": "G",
-                  "displayValue": "0"
+                  "displayValue": "1"
                 },
                 {
                   "name": "totalShots",
                   "abbreviation": "SHOT",
-                  "displayValue": "0"
+                  "displayValue": "3"
                 }
               ]
             },
@@ -7486,12 +7486,12 @@
                 {
                   "name": "foulsCommitted",
                   "abbreviation": "FC",
-                  "displayValue": "0"
+                  "displayValue": "2"
                 },
                 {
                   "name": "wonCorners",
                   "abbreviation": "CW",
-                  "displayValue": "0"
+                  "displayValue": "1"
                 },
                 {
                   "name": "goalAssists",
@@ -7501,12 +7501,12 @@
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "53.5"
+                  "displayValue": "48.6"
                 },
                 {
                   "name": "shotAssists",
                   "abbreviation": "SHAST",
-                  "displayValue": "0"
+                  "displayValue": "1"
                 },
                 {
                   "name": "shotsOnTarget",
@@ -7521,12 +7521,57 @@
                 {
                   "name": "totalShots",
                   "abbreviation": "SHOT",
-                  "displayValue": "2"
+                  "displayValue": "3"
                 }
               ]
             }
           ],
-          "details": [],
+          "details": [
+            {
+              "type": {
+                "id": "173",
+                "text": "Goal - Volley"
+              },
+              "clock": {
+                "value": 1230.0,
+                "displayValue": "21'"
+              },
+              "team": {
+                "id": "3307"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "366370",
+                  "displayName": "Jano Horst",
+                  "shortName": "J. Horst",
+                  "fullName": "Jano Horst",
+                  "jersey": "21",
+                  "team": {
+                    "id": "3307"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/366370/jano-horst",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "CD-R"
+                }
+              ]
+            }
+          ],
           "odds": [
             {
               "overUnder": 2.5,
@@ -7580,14 +7625,14 @@
                     "odds": "-175"
                   },
                   "current": {
-                    "line": "o2.5",
-                    "odds": "-165",
+                    "line": "o3.5",
+                    "odds": "+155",
                     "link": {
                       "rel": [
                         "over",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008523%3Foutcomes%3D0OU87215076O250_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008523%3Foutcomes%3D0OU87215076O350_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -7596,7 +7641,7 @@
                           "gameId": 401884719,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:2.5"
+                          "betDetails": "Over:3.5"
                         }
                       }
                     }
@@ -7612,14 +7657,14 @@
                     "odds": "+135"
                   },
                   "current": {
-                    "line": "u2.5",
-                    "odds": "+132",
+                    "line": "u3.5",
+                    "odds": "-195",
                     "link": {
                       "rel": [
                         "under",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008523%3Foutcomes%3D0OU87215076U250_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008523%3Foutcomes%3D0OU87215076U350_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -7628,7 +7673,7 @@
                           "gameId": 401884719,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:2.5"
+                          "betDetails": "Under:3.5"
                         }
                       }
                     }
@@ -7648,14 +7693,14 @@
                     "odds": "-185"
                   },
                   "current": {
-                    "line": "+0.5",
-                    "odds": "-210",
+                    "line": "-0.5",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008523%3Foutcomes%3D0HC87215077P50_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008523%3Foutcomes%3D0HC87215077N50_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -7664,7 +7709,7 @@
                           "gameId": 401884719,
                           "betSide": "home",
                           "betType": "straight",
-                          "betDetails": "Spread:SCP+0.5"
+                          "betDetails": "Spread:SCP-0.5"
                         }
                       }
                     }
@@ -7680,14 +7725,14 @@
                     "odds": "+130"
                   },
                   "current": {
-                    "line": "-0.5",
-                    "odds": "+140",
+                    "line": "+0.5",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008523%3Foutcomes%3D0HC87215077N50_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008523%3Foutcomes%3D0HC87215077P50_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -7696,7 +7741,7 @@
                           "gameId": 401884719,
                           "betSide": "away",
                           "betType": "straight",
-                          "betDetails": "Spread:S04-0.5"
+                          "betDetails": "Spread:S04+0.5"
                         }
                       }
                     }
@@ -7714,7 +7759,7 @@
                     "odds": "+170"
                   },
                   "current": {
-                    "odds": "+160",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "home",
@@ -7742,7 +7787,7 @@
                     "odds": "+140"
                   },
                   "current": {
-                    "odds": "+160",
+                    "odds": "+500",
                     "link": {
                       "rel": [
                         "away",
@@ -7770,7 +7815,7 @@
                     "odds": "+240"
                   },
                   "current": {
-                    "odds": "+245",
+                    "odds": "+275",
                     "link": {
                       "rel": [
                         "draw",
@@ -7800,8 +7845,8 @@
         }
       ],
       "status": {
-        "clock": 540.0,
-        "displayClock": "9'",
+        "clock": 2100.0,
+        "displayClock": "35'",
         "period": 1,
         "type": {
           "id": "25",
@@ -7809,8 +7854,8 @@
           "state": "in",
           "completed": false,
           "description": "First Half",
-          "detail": "9'",
-          "shortDetail": "9'"
+          "detail": "35'",
+          "shortDetail": "35'"
         }
       },
       "venue": {
@@ -8855,8 +8900,8 @@
           "timeValid": true,
           "recent": true,
           "status": {
-            "clock": 540.0,
-            "displayClock": "9'",
+            "clock": 2100.0,
+            "displayClock": "35'",
             "period": 1,
             "type": {
               "id": "25",
@@ -8864,8 +8909,8 @@
               "state": "in",
               "completed": false,
               "description": "First Half",
-              "detail": "9'",
-              "shortDetail": "9'"
+              "detail": "35'",
+              "shortDetail": "35'"
             }
           },
           "venue": {
@@ -8918,7 +8963,7 @@
               "homeAway": "home",
               "winner": false,
               "form": "DLDWD",
-              "score": "1",
+              "score": "2",
               "records": [
                 {
                   "name": "All Splits",
@@ -9041,42 +9086,42 @@
                 {
                   "name": "foulsCommitted",
                   "abbreviation": "FC",
-                  "displayValue": "0"
+                  "displayValue": "2"
                 },
                 {
                   "name": "wonCorners",
                   "abbreviation": "CW",
-                  "displayValue": "1"
+                  "displayValue": "2"
                 },
                 {
                   "name": "goalAssists",
                   "abbreviation": "A",
-                  "displayValue": "1"
+                  "displayValue": "2"
                 },
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "57.1"
+                  "displayValue": "55.3"
                 },
                 {
                   "name": "shotAssists",
                   "abbreviation": "SHAST",
-                  "displayValue": "2"
+                  "displayValue": "8"
                 },
                 {
                   "name": "shotsOnTarget",
                   "abbreviation": "SOG",
-                  "displayValue": "1"
+                  "displayValue": "3"
                 },
                 {
                   "name": "totalGoals",
                   "abbreviation": "G",
-                  "displayValue": "1"
+                  "displayValue": "2"
                 },
                 {
                   "name": "totalShots",
                   "abbreviation": "SHOT",
-                  "displayValue": "2"
+                  "displayValue": "9"
                 }
               ]
             },
@@ -9211,12 +9256,12 @@
                 {
                   "name": "foulsCommitted",
                   "abbreviation": "FC",
-                  "displayValue": "0"
+                  "displayValue": "4"
                 },
                 {
                   "name": "wonCorners",
                   "abbreviation": "CW",
-                  "displayValue": "1"
+                  "displayValue": "2"
                 },
                 {
                   "name": "goalAssists",
@@ -9226,17 +9271,17 @@
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "42.9"
+                  "displayValue": "44.7"
                 },
                 {
                   "name": "shotAssists",
                   "abbreviation": "SHAST",
-                  "displayValue": "2"
+                  "displayValue": "4"
                 },
                 {
                   "name": "shotsOnTarget",
                   "abbreviation": "SOG",
-                  "displayValue": "0"
+                  "displayValue": "1"
                 },
                 {
                   "name": "totalGoals",
@@ -9246,7 +9291,7 @@
                 {
                   "name": "totalShots",
                   "abbreviation": "SHOT",
-                  "displayValue": "2"
+                  "displayValue": "4"
                 }
               ]
             }
@@ -9293,6 +9338,50 @@
                     }
                   ],
                   "position": "CF-R"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
+              },
+              "clock": {
+                "value": 926.0,
+                "displayValue": "16'"
+              },
+              "team": {
+                "id": "122"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "380795",
+                  "displayName": "Said El Mala",
+                  "shortName": "S. El Mala",
+                  "fullName": "Said El Mala",
+                  "jersey": "10",
+                  "team": {
+                    "id": "122"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/380795/said-el-mala",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "CF-L"
                 }
               ]
             }
@@ -9365,14 +9454,14 @@
                     "odds": "-165"
                   },
                   "current": {
-                    "line": "o3.5",
-                    "odds": "-127",
+                    "line": "o4.5",
+                    "odds": "+138",
                     "link": {
                       "rel": [
                         "over",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008518%3Foutcomes%3D0OU87214906O350_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008518%3Foutcomes%3D0OU87214906O450_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -9381,7 +9470,7 @@
                           "gameId": 401884721,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:3.5"
+                          "betDetails": "Over:4.5"
                         }
                       }
                     }
@@ -9397,14 +9486,14 @@
                     "odds": "+130"
                   },
                   "current": {
-                    "line": "u3.5",
-                    "odds": "+102",
+                    "line": "u4.5",
+                    "odds": "-173",
                     "link": {
                       "rel": [
                         "under",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008518%3Foutcomes%3D0OU87214906U350_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008518%3Foutcomes%3D0OU87214906U450_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -9413,7 +9502,7 @@
                           "gameId": 401884721,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:3.5"
+                          "betDetails": "Under:4.5"
                         }
                       }
                     }
@@ -9433,14 +9522,14 @@
                     "odds": "-105"
                   },
                   "current": {
-                    "line": "-1.5",
+                    "line": "-2.5",
                     "odds": "+110",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008518%3Foutcomes%3D0HC87214907N150_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008518%3Foutcomes%3D0HC87214907N250_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -9449,7 +9538,7 @@
                           "gameId": 401884721,
                           "betSide": "home",
                           "betType": "straight",
-                          "betDetails": "Spread:KOE-1.5"
+                          "betDetails": "Spread:KOE-2.5"
                         }
                       }
                     }
@@ -9465,14 +9554,14 @@
                     "odds": "-135"
                   },
                   "current": {
-                    "line": "+1.5",
+                    "line": "+2.5",
                     "odds": "-160",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008518%3Foutcomes%3D0HC87214907P150_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008518%3Foutcomes%3D0HC87214907P250_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -9481,7 +9570,7 @@
                           "gameId": 401884721,
                           "betSide": "away",
                           "betType": "straight",
-                          "betDetails": "Spread:ELV+1.5"
+                          "betDetails": "Spread:ELV+2.5"
                         }
                       }
                     }
@@ -9499,7 +9588,7 @@
                     "odds": "+100"
                   },
                   "current": {
-                    "odds": "-250",
+                    "odds": "-1200",
                     "link": {
                       "rel": [
                         "home",
@@ -9527,7 +9616,7 @@
                     "odds": "+235"
                   },
                   "current": {
-                    "odds": "+650",
+                    "odds": "+2500",
                     "link": {
                       "rel": [
                         "away",
@@ -9555,7 +9644,7 @@
                     "odds": "+255"
                   },
                   "current": {
-                    "odds": "+370",
+                    "odds": "+900",
                     "link": {
                       "rel": [
                         "draw",
@@ -9585,8 +9674,8 @@
         }
       ],
       "status": {
-        "clock": 540.0,
-        "displayClock": "9'",
+        "clock": 2100.0,
+        "displayClock": "35'",
         "period": 1,
         "type": {
           "id": "25",
@@ -9594,8 +9683,8 @@
           "state": "in",
           "completed": false,
           "description": "First Half",
-          "detail": "9'",
-          "shortDetail": "9'"
+          "detail": "35'",
+          "shortDetail": "35'"
         }
       },
       "venue": {
@@ -9667,8 +9756,8 @@
           "timeValid": true,
           "recent": true,
           "status": {
-            "clock": 540.0,
-            "displayClock": "9'",
+            "clock": 2100.0,
+            "displayClock": "35'",
             "period": 1,
             "type": {
               "id": "25",
@@ -9676,8 +9765,8 @@
               "state": "in",
               "completed": false,
               "description": "First Half",
-              "detail": "9'",
-              "shortDetail": "9'"
+              "detail": "35'",
+              "shortDetail": "35'"
             }
           },
           "venue": {
@@ -9853,7 +9942,7 @@
                 {
                   "name": "foulsCommitted",
                   "abbreviation": "FC",
-                  "displayValue": "0"
+                  "displayValue": "3"
                 },
                 {
                   "name": "wonCorners",
@@ -9868,7 +9957,7 @@
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "18.3"
+                  "displayValue": "25.5"
                 },
                 {
                   "name": "shotAssists",
@@ -10011,7 +10100,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "1935"
+                  "id": "12005"
                 }
               },
               "statistics": [
@@ -10028,7 +10117,7 @@
                 {
                   "name": "wonCorners",
                   "abbreviation": "CW",
-                  "displayValue": "1"
+                  "displayValue": "3"
                 },
                 {
                   "name": "goalAssists",
@@ -10038,12 +10127,12 @@
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "81.7"
+                  "displayValue": "74.5"
                 },
                 {
                   "name": "shotAssists",
                   "abbreviation": "SHAST",
-                  "displayValue": "1"
+                  "displayValue": "6"
                 },
                 {
                   "name": "shotsOnTarget",
@@ -10058,7 +10147,7 @@
                 {
                   "name": "totalShots",
                   "abbreviation": "SHOT",
-                  "displayValue": "3"
+                  "displayValue": "7"
                 }
               ]
             }
@@ -10117,7 +10206,7 @@
                   },
                   "current": {
                     "line": "o2.5",
-                    "odds": "-171",
+                    "odds": "+149",
                     "link": {
                       "rel": [
                         "over",
@@ -10149,7 +10238,7 @@
                   },
                   "current": {
                     "line": "u2.5",
-                    "odds": "+137",
+                    "odds": "-188",
                     "link": {
                       "rel": [
                         "under",
@@ -10184,14 +10273,14 @@
                     "odds": "OFF"
                   },
                   "current": {
-                    "line": "+1.5",
-                    "odds": "-150",
+                    "line": "+0.5",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008521%3Foutcomes%3D0HC87215009P150_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008521%3Foutcomes%3D0HC87215009P50_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -10200,7 +10289,7 @@
                           "gameId": 401884722,
                           "betSide": "home",
                           "betType": "straight",
-                          "betDetails": "Spread:HSV+1.5"
+                          "betDetails": "Spread:HSV+0.5"
                         }
                       }
                     }
@@ -10216,14 +10305,14 @@
                     "odds": "OFF"
                   },
                   "current": {
-                    "line": "-1.5",
-                    "odds": "+105",
+                    "line": "-0.5",
+                    "odds": "-205",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008521%3Foutcomes%3D0HC87215009N150_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008521%3Foutcomes%3D0HC87215009N50_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -10232,7 +10321,7 @@
                           "gameId": 401884722,
                           "betSide": "away",
                           "betType": "straight",
-                          "betDetails": "Spread:MUN-1.5"
+                          "betDetails": "Spread:MUN-0.5"
                         }
                       }
                     }
@@ -10250,7 +10339,7 @@
                     "odds": "+550"
                   },
                   "current": {
-                    "odds": "+650",
+                    "odds": "+600",
                     "link": {
                       "rel": [
                         "home",
@@ -10278,7 +10367,7 @@
                     "odds": "-270"
                   },
                   "current": {
-                    "odds": "-250",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "away",
@@ -10306,7 +10395,7 @@
                     "odds": "+400"
                   },
                   "current": {
-                    "odds": "+380",
+                    "odds": "+270",
                     "link": {
                       "rel": [
                         "draw",
@@ -10336,8 +10425,8 @@
         }
       ],
       "status": {
-        "clock": 540.0,
-        "displayClock": "9'",
+        "clock": 2100.0,
+        "displayClock": "35'",
         "period": 1,
         "type": {
           "id": "25",
@@ -10345,8 +10434,8 @@
           "state": "in",
           "completed": false,
           "description": "First Half",
-          "detail": "9'",
-          "shortDetail": "9'"
+          "detail": "35'",
+          "shortDetail": "35'"
         }
       },
       "venue": {
@@ -10418,8 +10507,8 @@
           "timeValid": true,
           "recent": true,
           "status": {
-            "clock": 540.0,
-            "displayClock": "9'",
+            "clock": 2100.0,
+            "displayClock": "35'",
             "period": 1,
             "type": {
               "id": "25",
@@ -10427,8 +10516,8 @@
               "state": "in",
               "completed": false,
               "description": "First Half",
-              "detail": "9'",
-              "shortDetail": "9'"
+              "detail": "35'",
+              "shortDetail": "35'"
             }
           },
           "venue": {
@@ -10604,12 +10693,12 @@
                 {
                   "name": "foulsCommitted",
                   "abbreviation": "FC",
-                  "displayValue": "0"
+                  "displayValue": "1"
                 },
                 {
                   "name": "wonCorners",
                   "abbreviation": "CW",
-                  "displayValue": "1"
+                  "displayValue": "2"
                 },
                 {
                   "name": "goalAssists",
@@ -10619,12 +10708,12 @@
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "53.2"
+                  "displayValue": "52.3"
                 },
                 {
                   "name": "shotAssists",
                   "abbreviation": "SHAST",
-                  "displayValue": "1"
+                  "displayValue": "2"
                 },
                 {
                   "name": "shotsOnTarget",
@@ -10639,7 +10728,7 @@
                 {
                   "name": "totalShots",
                   "abbreviation": "SHOT",
-                  "displayValue": "1"
+                  "displayValue": "3"
                 }
               ]
             },
@@ -10774,7 +10863,7 @@
                 {
                   "name": "foulsCommitted",
                   "abbreviation": "FC",
-                  "displayValue": "1"
+                  "displayValue": "2"
                 },
                 {
                   "name": "wonCorners",
@@ -10789,12 +10878,12 @@
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "46.8"
+                  "displayValue": "47.7"
                 },
                 {
                   "name": "shotAssists",
                   "abbreviation": "SHAST",
-                  "displayValue": "1"
+                  "displayValue": "2"
                 },
                 {
                   "name": "shotsOnTarget",
@@ -10809,7 +10898,7 @@
                 {
                   "name": "totalShots",
                   "abbreviation": "SHOT",
-                  "displayValue": "1"
+                  "displayValue": "2"
                 }
               ]
             }
@@ -10868,14 +10957,14 @@
                     "odds": "+125"
                   },
                   "current": {
-                    "line": "o2.5",
-                    "odds": "-145",
+                    "line": "o1.5",
+                    "odds": "-156",
                     "link": {
                       "rel": [
                         "over",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008519%3Foutcomes%3D0OU87214940O250_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008519%3Foutcomes%3D0OU87214940O150_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -10884,7 +10973,7 @@
                           "gameId": 401884723,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:2.5"
+                          "betDetails": "Over:1.5"
                         }
                       }
                     }
@@ -10900,14 +10989,14 @@
                     "odds": "-160"
                   },
                   "current": {
-                    "line": "u2.5",
-                    "odds": "+116",
+                    "line": "u1.5",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "under",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008519%3Foutcomes%3D0OU87214940U250_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008519%3Foutcomes%3D0OU87214940U150_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -10916,7 +11005,7 @@
                           "gameId": 401884723,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:2.5"
+                          "betDetails": "Under:1.5"
                         }
                       }
                     }
@@ -10936,14 +11025,14 @@
                     "odds": "+105"
                   },
                   "current": {
-                    "line": "-1.5",
-                    "odds": "+140",
+                    "line": "-0.5",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008519%3Foutcomes%3D0HC87214941N150_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008519%3Foutcomes%3D0HC87214941N50_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -10952,7 +11041,7 @@
                           "gameId": 401884723,
                           "betSide": "home",
                           "betType": "straight",
-                          "betDetails": "Spread:M05-1.5"
+                          "betDetails": "Spread:M05-0.5"
                         }
                       }
                     }
@@ -10968,14 +11057,14 @@
                     "odds": "-145"
                   },
                   "current": {
-                    "line": "+1.5",
-                    "odds": "-210",
+                    "line": "+0.5",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008519%3Foutcomes%3D0HC87214941P150_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35008519%3Foutcomes%3D0HC87214941P50_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -10984,7 +11073,7 @@
                           "gameId": 401884723,
                           "betSide": "away",
                           "betType": "straight",
-                          "betDetails": "Spread:FCU+1.5"
+                          "betDetails": "Spread:FCU+0.5"
                         }
                       }
                     }
@@ -11002,7 +11091,7 @@
                     "odds": "-240"
                   },
                   "current": {
-                    "odds": "-185",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "home",
@@ -11030,7 +11119,7 @@
                     "odds": "+550"
                   },
                   "current": {
-                    "odds": "+500",
+                    "odds": "+450",
                     "link": {
                       "rel": [
                         "away",
@@ -11058,7 +11147,7 @@
                     "odds": "+360"
                   },
                   "current": {
-                    "odds": "+320",
+                    "odds": "+210",
                     "link": {
                       "rel": [
                         "draw",
@@ -11088,8 +11177,8 @@
         }
       ],
       "status": {
-        "clock": 540.0,
-        "displayClock": "9'",
+        "clock": 2100.0,
+        "displayClock": "35'",
         "period": 1,
         "type": {
           "id": "25",
@@ -11097,8 +11186,8 @@
           "state": "in",
           "completed": false,
           "description": "First Half",
-          "detail": "9'",
-          "shortDetail": "9'"
+          "detail": "35'",
+          "shortDetail": "35'"
         }
       },
       "venue": {
