@@ -32,29 +32,56 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p dist/data
-          start_date=$(TZ=Asia/Kolkata date -d '-2 days' +%Y%m%d)
-          end_date=$(TZ=Asia/Kolkata date -d '+15 days' +%Y%m%d)
           year=$(TZ=Asia/Kolkata date +%Y)
           month=$(TZ=Asia/Kolkata date +%m)
+          today=$(TZ=Asia/Kolkata date +%Y-%m-%d)
           if [ "$month" -lt 7 ]; then season=$((year - 1)); else season=$year; fi
+
+          previous_full=$(cat dist/data/full-refresh-date.txt 2>/dev/null || true)
+          if [ "${{ github.event_name }}" = "push" ] || [ "$previous_full" != "$today" ]; then
+            full_refresh=true
+            offsets=$(seq -1 13)
+            printf '%s\n' "$today" > dist/data/full-refresh-date.txt
+          else
+            full_refresh=false
+            offsets='-1 0'
+          fi
+          echo "Full schedule refresh: $full_refresh"
 
           scoreboards=(eng.1 esp.1 ger.1 ita.1 fra.1 uefa.champions uefa.europa uefa.nations fifa.worldq.uefa fifa.friendly)
           for league in "${scoreboards[@]}"; do
             echo "Fetching fixtures: $league"
-            if ! curl --retry 3 --fail --silent --show-error \
-              "https://site.api.espn.com/apis/site/v2/sports/soccer/${league}/scoreboard?dates=${start_date}-${end_date}&limit=100" \
-              -o "dist/data/scoreboard-${league}.json"; then
-              printf '{"events":[]}\n' > "dist/data/scoreboard-${league}.json"
+            output="dist/data/scoreboard-${league}.json"
+            aggregate=$(mktemp)
+            if [ "$full_refresh" = true ] || [ ! -s "$output" ]; then
+              printf '{"events":[]}\n' > "$aggregate"
+            else
+              cp "$output" "$aggregate"
             fi
+            for offset in $offsets; do
+              match_date=$(TZ=Asia/Kolkata date -d "$offset days" +%Y%m%d)
+              daily=$(mktemp)
+              merged=$(mktemp)
+              if curl --retry 3 --fail --silent --show-error \
+                "https://site.api.espn.com/apis/site/v2/sports/soccer/${league}/scoreboard?dates=${match_date}&limit=100" \
+                -o "$daily"; then
+                jq -s '{events: (((.[1].events // []) + (.[0].events // [])) | unique_by(.id))}' "$aggregate" "$daily" > "$merged"
+                mv "$merged" "$aggregate"
+              fi
+              rm -f "$daily" "$merged"
+            done
+            mv "$aggregate" "$output"
           done
 
           tables=(eng.1 esp.1 ger.1 ita.1 fra.1)
           for league in "${tables[@]}"; do
-            echo "Fetching standings: $league"
-            if ! curl --retry 3 --fail --silent --show-error \
-              "https://site.web.api.espn.com/apis/v2/sports/soccer/${league}/standings?season=${season}" \
-              -o "dist/data/standings-${league}.json"; then
-              printf '{"children":[]}\n' > "dist/data/standings-${league}.json"
+            if [ "$full_refresh" = true ] || [ ! -s "dist/data/standings-${league}.json" ]; then
+              echo "Fetching standings: $league"
+              if ! curl --retry 3 --fail --silent --show-error \
+                "https://site.web.api.espn.com/apis/v2/sports/soccer/${league}/standings?season=${season}" \
+                -o "dist/data/standings-${league}.json"; then
+                printf '{"children":[]}\n' > "dist/data/standings-${league}.json"
+              fi
             fi
           done
 
