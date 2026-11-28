@@ -1,4 +1,4 @@
-const CACHE = 'football-now-v4';
+const CACHE = 'football-now-v5';
 const SHELL = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', event => {

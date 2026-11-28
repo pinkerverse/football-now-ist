@@ -17,6 +17,7 @@ const GERMANY_COMPETITIONS = [
 const GERMANY_CONFIG = { id: 'germany', name: 'Germany Internationals', short: 'Germany', accent: '#f4d03f', provider: 'Sony LIV', providerColor: '#ffcb3d', watch: 'https://www.sonyliv.com/sports/football' };
 const TABLE_LEAGUES = COMPETITIONS.slice(0, 5);
 const IST = 'Asia/Kolkata';
+const REFRESH_INTERVAL_MS = 5 * 60 * 1000;
 const state = {
   events: [],
   selectedDate: dateKey(new Date()),
@@ -24,7 +25,9 @@ const state = {
   favoritesOnly: false,
   favorites: new Set(JSON.parse(localStorage.getItem('footballNowFavorites') || '[]')),
   loading: false,
-  deferredInstall: null
+  deferredInstall: null,
+  nextRefreshAt: null,
+  refreshTimer: null
 };
 
 const $ = (selector) => document.querySelector(selector);
@@ -67,6 +70,40 @@ function showToast(message) {
   toast.classList.add('show');
   clearTimeout(showToast.timer);
   showToast.timer = setTimeout(() => toast.classList.remove('show'), 2400);
+}
+
+function updateRefreshCountdown() {
+  const status = $('#refreshStatus');
+  const countdown = $('#refreshCountdown');
+  if (!status || !countdown) return;
+  if (state.loading || !state.nextRefreshAt) {
+    status.classList.add('updating');
+    countdown.textContent = 'UPDATING';
+    status.setAttribute('aria-label', 'Updating scores now');
+    return;
+  }
+  const remaining = Math.max(0, state.nextRefreshAt - Date.now());
+  const totalSeconds = Math.ceil(remaining / 1000);
+  const minutes = Math.floor(totalSeconds / 60);
+  const seconds = String(totalSeconds % 60).padStart(2, '0');
+  status.classList.remove('updating');
+  countdown.textContent = `NEXT ${minutes}:${seconds}`;
+  status.setAttribute('aria-label', `Next score update in ${minutes} minutes and ${Number(seconds)} seconds`);
+}
+
+function scheduleNextRefresh() {
+  clearTimeout(state.refreshTimer);
+  state.nextRefreshAt = Date.now() + REFRESH_INTERVAL_MS;
+  updateRefreshCountdown();
+  state.refreshTimer = setTimeout(() => refreshAndReschedule(false), REFRESH_INTERVAL_MS);
+}
+
+async function refreshAndReschedule(force = false) {
+  clearTimeout(state.refreshTimer);
+  state.nextRefreshAt = null;
+  updateRefreshCountdown();
+  await fetchFixtures(force);
+  scheduleNextRefresh();
 }
 
 async function cachedFetch(url, maxAgeMs = 5 * 60 * 1000) {
@@ -249,7 +286,7 @@ function renderMatches(totalFailure = false) {
   $('#matchSummary').textContent = `${formatDateLong(state.selectedDate)} · ${matches.length} ${matches.length === 1 ? 'match' : 'matches'}`;
   if (totalFailure) {
     $('#matchesList').innerHTML = `<div class="error-state"><div><strong>Live feed is unavailable</strong>Check your connection and try again.<br><button class="retry-button" id="inlineRetry">Try again</button></div></div>`;
-    $('#inlineRetry')?.addEventListener('click', () => fetchFixtures(true));
+    $('#inlineRetry')?.addEventListener('click', () => refreshAndReschedule(true));
     return;
   }
   if (!matches.length) {
@@ -354,7 +391,7 @@ function setupNavigation() {
   $('#datePrev').addEventListener('click', () => $('#dateStrip').scrollBy({ left: -230, behavior: 'smooth' }));
   $('#dateNext').addEventListener('click', () => $('#dateStrip').scrollBy({ left: 230, behavior: 'smooth' }));
   $('#tableLeague').addEventListener('change', event => loadStandings(event.target.value));
-  $('#refreshButton').addEventListener('click', () => fetchFixtures(true));
+  $('#refreshButton').addEventListener('click', () => refreshAndReschedule(true));
   $('#favoritesToggle').addEventListener('click', event => {
     state.favoritesOnly = !state.favoritesOnly;
     event.currentTarget.classList.toggle('active', state.favoritesOnly);
@@ -368,7 +405,7 @@ function setupNavigation() {
 }
 
 function setupPwa() {
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js?v=4').catch(() => {});
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js?v=5').catch(() => {});
   const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent);
   const isStandalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
   if (isIos && !isStandalone) $('#installButton').hidden = false;
@@ -402,8 +439,8 @@ function init() {
   setupNavigation();
   setupPwa();
   if (location.hash === '#tables') document.querySelector('[data-view="tables"]').click();
-  fetchFixtures();
-  setInterval(() => fetchFixtures(false), 5 * 60 * 1000);
+  refreshAndReschedule();
+  setInterval(updateRefreshCountdown, 1000);
 }
 
 init();
