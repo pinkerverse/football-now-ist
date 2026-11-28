@@ -405,7 +405,11 @@ function setupNavigation() {
 }
 
 function setupPwa() {
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js?v=5').catch(() => {});
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' })
+      .then(registration => registration.update())
+      .catch(() => {});
+  }
   const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent);
   const isStandalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
   if (isIos && !isStandalone) $('#installButton').hidden = false;
