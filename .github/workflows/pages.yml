@@ -1,4 +1,5 @@
 name: Deploy Football Now to GitHub Pages
+# Keep deployment separate from the scheduled score refresh job.
 
 on:
   push:
