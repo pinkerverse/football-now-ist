@@ -362,6 +362,13 @@ function stat(entry, names, fallback = '–') {
   return item?.displayValue ?? item?.value ?? fallback;
 }
 
+function clubAbbreviation(team) {
+  const supplied = String(team.abbreviation || '').trim();
+  if (supplied) return supplied.toUpperCase();
+  const name = String(team.shortDisplayName || team.displayName || team.name || 'TBC').trim();
+  return name.replace(/[^A-Za-z0-9]/g, '').slice(0, 3).toUpperCase() || 'TBC';
+}
+
 async function loadStandings(leagueId) {
   const config = TABLE_LEAGUES.find(l => l.id === leagueId);
   $('#standingsTitle').textContent = config.name;
@@ -379,7 +386,9 @@ async function loadStandings(leagueId) {
       <tbody>${entries.map((entry, index) => {
         const team = entry.team || {};
         const logo = team.logos?.[0]?.href || team.logo || '';
-        return `<tr><td class="position">${escapeHtml(stat(entry, ['rank'], index + 1))}</td><td><div class="club-cell">${logo ? `<img src="${escapeHtml(logo)}" alt="">` : ''}<span>${escapeHtml(team.shortDisplayName || team.displayName || team.name)}</span></div></td><td>${escapeHtml(stat(entry, ['gamesPlayed','GP']))}</td><td>${escapeHtml(stat(entry, ['wins','W']))}</td><td>${escapeHtml(stat(entry, ['ties','draws','D']))}</td><td>${escapeHtml(stat(entry, ['losses','L']))}</td><td>${escapeHtml(stat(entry, ['pointDifferential','goalDifference','GD']))}</td><td class="points">${escapeHtml(stat(entry, ['points','PTS']))}</td></tr>`;
+        const fullName = team.shortDisplayName || team.displayName || team.name || 'TBC';
+        const abbreviation = clubAbbreviation(team);
+        return `<tr><td class="position">${escapeHtml(stat(entry, ['rank'], index + 1))}</td><td class="club-column"><div class="club-cell" title="${escapeHtml(fullName)}" aria-label="${escapeHtml(fullName)}">${logo ? `<img src="${escapeHtml(logo)}" alt="">` : ''}<span class="club-full">${escapeHtml(fullName)}</span><span class="club-abbr" aria-hidden="true">${escapeHtml(abbreviation)}</span></div></td><td>${escapeHtml(stat(entry, ['gamesPlayed','GP']))}</td><td>${escapeHtml(stat(entry, ['wins','W']))}</td><td>${escapeHtml(stat(entry, ['ties','draws','D']))}</td><td>${escapeHtml(stat(entry, ['losses','L']))}</td><td>${escapeHtml(stat(entry, ['pointDifferential','goalDifference','GD']))}</td><td class="points">${escapeHtml(stat(entry, ['points','PTS']))}</td></tr>`;
       }).join('')}</tbody>
     </table>`;
   } catch (error) {
