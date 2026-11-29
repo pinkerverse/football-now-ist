@@ -293,7 +293,7 @@ function renderMatchCard(event) {
     </div>
     <div class="stream-bar">
       <span class="venue">${escapeHtml(event.venue || 'Venue TBC')}</span>
-      <a class="stream-link" href="${event.watch}" target="_blank" rel="noopener"><span class="provider-dot" style="--provider:${event.providerColor}"></span>Watch on ${escapeHtml(event.provider)}</a>
+      <a class="stream-link" href="${event.watch}" target="_self"><span class="provider-dot" style="--provider:${event.providerColor}"></span>Open ${escapeHtml(event.provider)}</a>
     </div>
   </article>`;
 }
@@ -353,11 +353,13 @@ function renderLivePanel() {
   $('#livePanelList').innerHTML = liveMatches.map(event => {
     const config = competitionById(event.leagueId);
     const status = matchState(event);
-    return `<article class="live-fixture" style="--accent:${event.accent}">
-      <div class="live-fixture-meta"><span>${escapeHtml(config?.name || event.leagueName)}</span><strong>● ${escapeHtml(status.main)}</strong></div>
-      <div class="live-fixture-team"><span>${teamLogo(event.home)}${escapeHtml(event.home.name)}</span><strong>${escapeHtml(event.home.score)}</strong></div>
-      <div class="live-fixture-team"><span>${teamLogo(event.away)}${escapeHtml(event.away.name)}</span><strong>${escapeHtml(event.away.score)}</strong></div>
-      <div class="live-fixture-footer"><span>${escapeHtml(status.sub)}</span><a href="${event.watch}" target="_blank" rel="noopener">Watch on ${escapeHtml(event.provider)}</a></div>
+    return `<article class="live-fixture" style="--accent:${event.accent};--provider:${event.providerColor}">
+      <div class="live-fixture-meta"><span><i></i>${escapeHtml(config?.name || event.leagueName)}</span><strong>● ${escapeHtml(status.main)}</strong></div>
+      <div class="live-scoreboard">
+        <div class="live-fixture-team"><span>${teamLogo(event.home)}<b>${escapeHtml(event.home.name)}</b></span><strong>${escapeHtml(event.home.score)}</strong></div>
+        <div class="live-fixture-team"><span>${teamLogo(event.away)}<b>${escapeHtml(event.away.name)}</b></span><strong>${escapeHtml(event.away.score)}</strong></div>
+      </div>
+      <div class="live-fixture-footer"><span>${escapeHtml(status.sub)}</span><a class="live-provider-button" href="${event.watch}" target="_self" aria-label="Open ${escapeHtml(event.provider)} for this match"><i></i>OPEN ${escapeHtml(event.provider.toUpperCase())}</a></div>
     </article>`;
   }).join('');
 }
@@ -439,7 +441,7 @@ function buildWatchGuide() {
     { name: 'FanCode', color: '#ff5a27', url: 'https://www.fancode.com/football', text: 'Exclusive digital coverage of Spanish league football.', leagues: ['La Liga', 'La Liga 2'] },
     { name: 'Sony LIV', color: '#ffcb3d', url: 'https://www.sonyliv.com/sports/football', text: 'European nights and Germany’s UEFA international fixtures.', leagues: ['Champions League', 'Europa League', 'Germany'] }
   ];
-  $('#watchGrid').innerHTML = providers.map(p => `<a class="watch-card" href="${p.url}" target="_blank" rel="noopener" style="--provider:${p.color}">
+  $('#watchGrid').innerHTML = providers.map(p => `<a class="watch-card" href="${p.url}" target="_self" style="--provider:${p.color}">
     <span class="provider-name">${p.name}</span><p>${p.text}</p><div class="watch-leagues">${p.leagues.map(l => `<span>${l}</span>`).join('')}</div><span class="open-provider">OPEN ${p.name.toUpperCase()}</span>
   </a>`).join('');
 }
