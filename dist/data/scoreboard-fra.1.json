@@ -8798,7 +8798,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 320,
+                "moneyLine": 310,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -8853,7 +8853,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "under",
@@ -8885,7 +8885,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+130",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -8913,7 +8913,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-205",
+                    "odds": "-210",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -8943,7 +8943,7 @@
                     "odds": "-200"
                   },
                   "close": {
-                    "odds": "-200",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "home",
@@ -8968,7 +8968,7 @@
                     "odds": "+500"
                   },
                   "close": {
-                    "odds": "+500",
+                    "odds": "+450",
                     "link": {
                       "rel": [
                         "away",
@@ -8993,7 +8993,7 @@
                     "odds": "+320"
                   },
                   "close": {
-                    "odds": "+320",
+                    "odds": "+310",
                     "link": {
                       "rel": [
                         "draw",
@@ -9014,7 +9014,7 @@
                   }
                 }
               },
-              "details": "LILL -200"
+              "details": "LILL -185"
             }
           ],
           "wasSuspended": false,
@@ -10340,7 +10340,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-150",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "over",
@@ -15257,7 +15257,7 @@
           "startDate": "2026-11-28T16:15Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",

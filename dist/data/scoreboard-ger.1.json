@@ -7148,7 +7148,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 270,
+                "moneyLine": 260,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -7203,7 +7203,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-165",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "under",
@@ -7235,7 +7235,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -7263,7 +7263,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-145",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -7293,7 +7293,7 @@
                     "odds": "+105"
                   },
                   "close": {
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "home",
@@ -7318,7 +7318,7 @@
                     "odds": "+195"
                   },
                   "close": {
-                    "odds": "+200",
+                    "odds": "+195",
                     "link": {
                       "rel": [
                         "away",
@@ -7343,7 +7343,7 @@
                     "odds": "+265"
                   },
                   "close": {
-                    "odds": "+270",
+                    "odds": "+260",
                     "link": {
                       "rel": [
                         "draw",
@@ -7364,7 +7364,7 @@
                   }
                 }
               },
-              "details": "SCF +105"
+              "details": "SCF +110"
             }
           ],
           "wasSuspended": false,
@@ -9430,7 +9430,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-150",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "over",
@@ -9490,7 +9490,7 @@
                   },
                   "close": {
                     "line": "-2.5",
-                    "odds": "+110",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -9518,7 +9518,7 @@
                   },
                   "close": {
                     "line": "+2.5",
-                    "odds": "-160",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -9548,7 +9548,7 @@
                     "odds": "-2500"
                   },
                   "close": {
-                    "odds": "-650",
+                    "odds": "-600",
                     "link": {
                       "rel": [
                         "home",
@@ -9573,7 +9573,7 @@
                     "odds": "+1600"
                   },
                   "close": {
-                    "odds": "+950",
+                    "odds": "+900",
                     "link": {
                       "rel": [
                         "away",
@@ -9619,7 +9619,7 @@
                   }
                 }
               },
-              "details": "MUN -650"
+              "details": "MUN -600"
             }
           ],
           "wasSuspended": false,
@@ -9679,7 +9679,7 @@
           "startDate": "2026-11-28T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+7'",
@@ -10652,7 +10652,7 @@
           "startDate": "2026-11-28T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+2'",
@@ -11449,7 +11449,7 @@
           "startDate": "2026-11-28T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -12136,7 +12136,7 @@
           "startDate": "2026-11-28T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -14442,7 +14442,7 @@
           "startDate": "2026-11-28T17:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",

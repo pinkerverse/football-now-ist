@@ -891,7 +891,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $193",
-              "numberAvailable": 873,
+              "numberAvailable": 867,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fc-barcelona-tickets-spotify-camp-nou-2-7-2027--sports-soccer/production/7236242?wsUser=717"
@@ -5170,7 +5170,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $120",
-              "numberAvailable": 188,
+              "numberAvailable": 194,
               "links": [
                 {
                   "href": "https://www.vividseats.com/sevilla-fc-tickets-estadio-ramon-sanchez-pizjuan-12-6-2026--sports-soccer/production/7236563?wsUser=717"
@@ -13091,7 +13091,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $50",
-              "numberAvailable": 110,
+              "numberAvailable": 92,
               "links": [
                 {
                   "href": "https://www.vividseats.com/real-sociedad-tickets-reale-arena-11-29-2026--sports-soccer/production/7236545?wsUser=717"
@@ -13763,7 +13763,7 @@
                     "odds": "+200"
                   },
                   "close": {
-                    "odds": "+230",
+                    "odds": "+235",
                     "link": {
                       "rel": [
                         "away",
@@ -14749,6 +14749,329 @@
               ]
             }
           ],
+          "headlines": [
+            {
+              "description": "Jude Bellingham was sent off for diving late on as Real Madrid slumped to a shock 2-1 home defeat by Alavés at the Bernabeu.",
+              "type": "Recap",
+              "shortLinkText": "Jude Bellingham sent off as Alavés halt Real Madrid's 10-game winning streak",
+              "video": [
+                {
+                  "source": "espn",
+                  "id": 50625519,
+                  "headline": "Real Madrid vs. Alavés - Game Highlights",
+                  "premium": false,
+                  "tracking": {
+                    "sportName": "soccer",
+                    "leagueName": "Spanish LALIGA",
+                    "coverageType": "Final Game Highlight",
+                    "trackingName": "SOC_One-Play (Real Madrid vs. Alavés - Game Highlights) 2026/11/28 ESHEET",
+                    "trackingId": "dm_20261128_SPANISH_LALIGA_real_madrid_vs_alaves_game_highlights"
+                  },
+                  "deviceRestrictions": {
+                    "type": "whitelist",
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ]
+                  },
+                  "duration": 74,
+                  "categories": [
+                    {
+                      "id": 142464,
+                      "description": "Real Madrid",
+                      "type": "team",
+                      "sportId": 600,
+                      "uid": "s:600~t:86",
+                      "team": {
+                        "id": 86,
+                        "description": "Real Madrid",
+                        "links": {
+                          "mobile": {
+                            "teams": {
+                              "href": "https://www.espn.com/soccer/club/_/id/86/real-madrid"
+                            }
+                          },
+                          "web": {
+                            "teams": {
+                              "href": "https://www.espn.com/soccer/club/_/id/86/real-madrid"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": 648942,
+                      "description": "Carlos Espí",
+                      "type": "athlete",
+                      "sportId": 600,
+                      "uid": "s:600~a:380286",
+                      "athlete": {
+                        "id": 380286,
+                        "description": "Carlos Espí",
+                        "links": {
+                          "mobile": {
+                            "athletes": {
+                              "href": "https://www.espn.com/soccer/player/_/id/380286/carlos-espi"
+                            }
+                          },
+                          "web": {
+                            "athletes": {
+                              "href": "https://www.espn.com/soccer/player/_/id/380286/carlos-espi"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": 711821,
+                      "description": "SC4U - Full Highlight",
+                      "type": "editorialindicator"
+                    },
+                    {
+                      "id": 81497,
+                      "description": "Soccer",
+                      "type": "league",
+                      "sportId": 600,
+                      "leagueId": 600,
+                      "uid": "s:600",
+                      "league": {
+                        "id": 600,
+                        "description": "Soccer",
+                        "links": {
+                          "mobile": {},
+                          "web": {}
+                        }
+                      }
+                    },
+                    {
+                      "id": 249275,
+                      "description": "Toni Martínez",
+                      "type": "athlete",
+                      "sportId": 600,
+                      "uid": "s:600~a:181757",
+                      "athlete": {
+                        "id": 181757,
+                        "description": "Toni Martínez",
+                        "links": {
+                          "mobile": {
+                            "athletes": {
+                              "href": "https://www.espn.com/soccer/player/_/id/181757/toni-martinez"
+                            }
+                          },
+                          "web": {
+                            "athletes": {
+                              "href": "https://www.espn.com/soccer/player/_/id/181757/toni-martinez"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": 233179,
+                      "description": "Kylian Mbappé",
+                      "type": "athlete",
+                      "sportId": 600,
+                      "uid": "s:600~a:231388",
+                      "athlete": {
+                        "id": 231388,
+                        "description": "Kylian Mbappé",
+                        "links": {
+                          "mobile": {
+                            "athletes": {
+                              "href": "https://www.espn.com/soccer/player/_/id/231388/kylian-mbappe"
+                            }
+                          },
+                          "web": {
+                            "athletes": {
+                              "href": "https://www.espn.com/soccer/player/_/id/231388/kylian-mbappe"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": 137787,
+                      "description": "Spanish LALIGA",
+                      "type": "league",
+                      "sportId": 600,
+                      "leagueId": 15,
+                      "uid": "s:600~l:740",
+                      "league": {
+                        "id": 740,
+                        "description": "Spanish LALIGA",
+                        "links": {
+                          "mobile": {},
+                          "web": {}
+                        }
+                      }
+                    },
+                    {
+                      "id": 394847,
+                      "description": "Jude Bellingham",
+                      "type": "athlete",
+                      "sportId": 600,
+                      "uid": "s:600~a:291281",
+                      "athlete": {
+                        "id": 291281,
+                        "description": "Jude Bellingham",
+                        "links": {
+                          "mobile": {
+                            "athletes": {
+                              "href": "https://www.espn.com/soccer/player/_/id/291281/jude-bellingham"
+                            }
+                          },
+                          "web": {
+                            "athletes": {
+                              "href": "https://www.espn.com/soccer/player/_/id/291281/jude-bellingham"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": 711824,
+                      "description": "SC4U  - Eligible",
+                      "type": "editorialindicator"
+                    },
+                    {
+                      "id": 192079,
+                      "description": "Alavés",
+                      "type": "team",
+                      "sportId": 600,
+                      "uid": "s:600~t:96",
+                      "team": {
+                        "id": 96,
+                        "description": "Alavés",
+                        "links": {
+                          "mobile": {
+                            "teams": {
+                              "href": "https://www.espn.com/soccer/club/_/id/96/alaves"
+                            }
+                          },
+                          "web": {
+                            "teams": {
+                              "href": "https://www.espn.com/soccer/club/_/id/96/alaves"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": 703652,
+                      "description": "Ángel Pérez",
+                      "type": "athlete",
+                      "sportId": 600,
+                      "uid": "s:600~a:374621",
+                      "athlete": {
+                        "id": 374621,
+                        "description": "Ángel Pérez",
+                        "links": {
+                          "mobile": {
+                            "athletes": {
+                              "href": "https://www.espn.com/soccer/player/_/id/374621/angel-perez"
+                            }
+                          },
+                          "web": {
+                            "athletes": {
+                              "href": "https://www.espn.com/soccer/player/_/id/374621/angel-perez"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": 711828,
+                      "description": "4 Star Rating",
+                      "type": "editorialindicator"
+                    },
+                    {
+                      "description": "Alavés @ Real Madrid",
+                      "type": "event",
+                      "uid": "s:600~l:740~e:401882789"
+                    }
+                  ],
+                  "gameId": 401882789,
+                  "images": [
+                    {
+                      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb.jpg",
+                      "width": 576,
+                      "height": 324
+                    }
+                  ],
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb.jpg",
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/c73dbc6b-e4de-42f1-b679-7fc72e08bbdc"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50625519"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c73dbc6b-e4de-42f1-b679-7fc72e08bbdc/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50625519/real-madrid-vs-alaves-game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50625519"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c73dbc6b-e4de-42f1-b679-7fc72e08bbdc/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50625519/real-madrid-vs-alaves-game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1128/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/c73dbc6b-e4de-42f1-b679-7fc72e08bbdc/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50625519/real-madrid-vs-alaves-game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1128/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb.mp4",
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1128/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1128/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1128/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb.mp4"
+                      },
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1128/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1128/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb/playlist.m3u8",
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1128/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb/playlist.m3u8"
+                        }
+                      }
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50625519/real-madrid-vs-alaves-game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50625519/real-madrid-vs-alaves-game-highlights"
+                      }
+                    }
+                  },
+                  "geoRestrictions": {
+                    "type": "whitelist",
+                    "countries": [
+                      "AS",
+                      "PR",
+                      "MP",
+                      "VI",
+                      "UM",
+                      "CA",
+                      "US",
+                      "GU"
+                    ]
+                  },
+                  "dataSourceIdentifier": "0946f4af6d24d"
+                }
+              ]
+            }
+          ],
           "odds": [
             null
           ],
@@ -14804,6 +15127,20 @@
         {
           "language": "en-US",
           "rel": [
+            "recap",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/report/_/gameId/401882789",
+          "text": "Report",
+          "shortText": "Report",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
             "team-stats",
             "desktop",
             "event"
@@ -14850,7 +15187,7 @@
           "startDate": "2026-11-28T15:15Z",
           "attendance": 27342,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+6'",
@@ -15880,7 +16217,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $84",
-              "numberAvailable": 289,
+              "numberAvailable": 286,
               "links": [
                 {
                   "href": "https://www.vividseats.com/rcd-espanyol-tickets-rcde-stadium-11-29-2026--sports-soccer/production/7236539?wsUser=717"
@@ -16673,7 +17010,7 @@
           "startDate": "2026-11-28T17:30Z",
           "attendance": 27223,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -18528,7 +18865,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 650,
+                "moneyLine": 700,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -18615,7 +18952,7 @@
                   },
                   "close": {
                     "line": "+2.5",
-                    "odds": "-175",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -18673,7 +19010,7 @@
                     "odds": "+700"
                   },
                   "close": {
-                    "odds": "+900",
+                    "odds": "+950",
                     "link": {
                       "rel": [
                         "home",
@@ -18698,7 +19035,7 @@
                     "odds": "-330"
                   },
                   "close": {
-                    "odds": "-450",
+                    "odds": "-475",
                     "link": {
                       "rel": [
                         "away",
@@ -18723,7 +19060,7 @@
                     "odds": "+475"
                   },
                   "close": {
-                    "odds": "+650",
+                    "odds": "+700",
                     "link": {
                       "rel": [
                         "draw",
@@ -18744,7 +19081,7 @@
                   }
                 }
               },
-              "details": "BAR -450"
+              "details": "BAR -475"
             }
           ],
           "wasSuspended": false,

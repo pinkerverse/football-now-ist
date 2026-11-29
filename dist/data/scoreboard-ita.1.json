@@ -2645,8 +2645,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $123",
-              "numberAvailable": 68,
+              "summary": "Tickets as low as $122",
+              "numberAvailable": 66,
               "links": [
                 {
                   "href": "https://www.vividseats.com/como-1907-tickets-como-stadio-giuseppe-sinigaglia-12-12-2026/production/7145681?wsUser=717"
@@ -3169,7 +3169,7 @@
           "startDate": "2026-11-28T17:00Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",
@@ -8042,7 +8042,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-125",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "over",
@@ -8130,7 +8130,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-125",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -14261,7 +14261,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-140",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "over",
@@ -14289,7 +14289,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+110",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "under",

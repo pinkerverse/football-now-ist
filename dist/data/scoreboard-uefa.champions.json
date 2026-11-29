@@ -3927,7 +3927,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $192",
-              "numberAvailable": 1384,
+              "numberAvailable": 1377,
               "links": [
                 {
                   "href": "https://www.vividseats.com/champions-league-tickets-villa-park-12-8-2026--sports-soccer/production/7514965?wsUser=717"
@@ -9373,7 +9373,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $963",
-              "numberAvailable": 522,
+              "numberAvailable": 414,
               "links": [
                 {
                   "href": "https://www.vividseats.com/champions-league-tickets-emirates-stadium-12-9-2026--sports-soccer/production/7496728?wsUser=717"
@@ -10925,7 +10925,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $258",
-              "numberAvailable": 594,
+              "numberAvailable": 589,
               "links": [
                 {
                   "href": "https://www.vividseats.com/champions-league-tickets-anfield-stadium-12-9-2026--sports-soccer/production/7505279?wsUser=717"
@@ -12986,7 +12986,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "over",
@@ -13014,7 +13014,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "under",
