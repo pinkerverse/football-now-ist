@@ -18,6 +18,7 @@ const GERMANY_CONFIG = { id: 'germany', name: 'Germany Internationals', short: '
 const TABLE_LEAGUES = COMPETITIONS.slice(0, 5);
 const IST = 'Asia/Kolkata';
 const REFRESH_INTERVAL_MS = 5 * 60 * 1000;
+const LIVE_REFRESH_INTERVAL_MS = 60 * 1000;
 const state = {
   events: [],
   selectedDate: dateKey(new Date()),
@@ -93,9 +94,11 @@ function updateRefreshCountdown() {
 
 function scheduleNextRefresh() {
   clearTimeout(state.refreshTimer);
-  state.nextRefreshAt = Date.now() + REFRESH_INTERVAL_MS;
+  const hasLiveMatches = state.events.some(event => event.state === 'in');
+  const interval = hasLiveMatches ? LIVE_REFRESH_INTERVAL_MS : REFRESH_INTERVAL_MS;
+  state.nextRefreshAt = Date.now() + interval;
   updateRefreshCountdown();
-  state.refreshTimer = setTimeout(() => refreshAndReschedule(false), REFRESH_INTERVAL_MS);
+  state.refreshTimer = setTimeout(() => refreshAndReschedule(false), interval);
 }
 
 async function refreshAndReschedule(force = false) {
@@ -127,7 +130,7 @@ async function cachedFetch(url, maxAgeMs = 5 * 60 * 1000) {
   }
 }
 
-function parseEvent(event, config) {
+function parseEvent(event, config, sourceId = config.id) {
   const game = event.competitions?.[0] || {};
   const competitors = game.competitors || [];
   const home = competitors.find(c => c.homeAway === 'home') || competitors[0];
@@ -136,6 +139,7 @@ function parseEvent(event, config) {
   const statusType = event.status?.type || game.status?.type || {};
   return {
     id: event.id,
+    sourceId,
     leagueId: config.id,
     leagueName: config.name,
     date: event.date,
@@ -152,6 +156,25 @@ function parseEvent(event, config) {
     watch: config.watch,
     accent: config.accent
   };
+}
+
+async function scoreboardEvents(leagueId, force = false) {
+  const staticRequest = cachedFetch(`./data/scoreboard-${leagueId}.json`, force ? 0 : 4 * 60 * 1000);
+  const shouldFetchLive = force || state.events.length === 0 || state.events.some(event => event.sourceId === leagueId && event.state === 'in');
+  const requests = [staticRequest];
+  if (shouldFetchLive) {
+    const today = apiDate(new Date());
+    const minute = Math.floor(Date.now() / 60000);
+    requests.push(cachedFetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${leagueId}/scoreboard?dates=${today}&limit=100&v=${minute}`, 0));
+  }
+  const results = await Promise.allSettled(requests);
+  const merged = new Map();
+  for (const result of results) {
+    if (result.status !== 'fulfilled') continue;
+    for (const event of result.value.events || []) merged.set(event.id, event);
+  }
+  if (!merged.size && results.every(result => result.status === 'rejected')) throw results[0].reason;
+  return [...merged.values()];
 }
 
 function teamData(competitor) {
@@ -182,17 +205,13 @@ async function fetchFixtures(force = false) {
   if (force) {
     Object.keys(localStorage).filter(k => k.startsWith('fn-cache:')).forEach(k => localStorage.removeItem(k));
   }
-  const now = new Date();
-  const dates = `${apiDate(addDays(now, -2))}-${apiDate(addDays(now, 15))}`;
   const requests = COMPETITIONS.map(async config => {
-    const url = `./data/scoreboard-${config.id}.json`;
-    const data = await cachedFetch(url, force ? 0 : 4 * 60 * 1000);
-    return (data.events || []).map(e => parseEvent(e, config)).filter(Boolean);
+    const events = await scoreboardEvents(config.id, force);
+    return events.map(e => parseEvent(e, config, config.id)).filter(Boolean);
   });
   requests.push(...GERMANY_COMPETITIONS.map(async source => {
-    const url = `./data/scoreboard-${source.id}.json`;
-    const data = await cachedFetch(url, force ? 0 : 4 * 60 * 1000);
-    return (data.events || []).filter(isGermanyEvent).map(e => parseEvent(e, GERMANY_CONFIG)).filter(Boolean);
+    const events = await scoreboardEvents(source.id, force);
+    return events.filter(isGermanyEvent).map(e => parseEvent(e, GERMANY_CONFIG, source.id)).filter(Boolean);
   }));
 
   const results = await Promise.allSettled(requests);
@@ -201,7 +220,7 @@ async function fetchFixtures(force = false) {
   state.events = [...unique.values()].sort((a, b) => new Date(a.date) - new Date(b.date));
   state.loading = false;
   $('#refreshButton').classList.remove('loading');
-  $('#lastUpdated').textContent = `Updated ${formatTime(new Date())}`;
+  $('#lastUpdated').textContent = `Checked ${formatTime(new Date())}`;
   renderMatches(results.every(r => r.status === 'rejected'));
   updateLiveCount();
   if (force) showToast('Fixtures refreshed');
