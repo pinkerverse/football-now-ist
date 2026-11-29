@@ -274,9 +274,13 @@ function teamLogo(team) {
   return `<img class="team-logo" src="${escapeHtml(team.logo)}" alt="" loading="lazy" onerror="this.outerHTML='<span class=&quot;team-logo-fallback&quot;>${escapeHtml(team.abbreviation || team.name.slice(0, 2).toUpperCase())}</span>'">`;
 }
 
+function teamFavoriteButton(team) {
+  const active = state.favorites.has(String(team.id));
+  return `<button type="button" class="team-name team-favorite" data-favorite-team="${escapeHtml(team.id)}" aria-pressed="${active}" aria-label="Follow ${escapeHtml(team.name)}">${escapeHtml(team.name)} <span aria-hidden="true">${active ? '★' : '☆'}</span></button>`;
+}
+
 function renderMatchCard(event) {
   const status = matchState(event);
-  const favorite = state.favorites.has(event.home.id) || state.favorites.has(event.away.id);
   const scoreContent = status.main === 'score' || status.live
     ? `<div class="score"><span>${escapeHtml(event.home.score)}</span><span>–</span><span>${escapeHtml(event.away.score)}</span></div>`
     : `<div class="kickoff">${escapeHtml(status.main)}</div>`;
@@ -284,12 +288,11 @@ function renderMatchCard(event) {
     <span class="match-accent"></span>
     <div class="match-meta">
       <span class="${status.live ? 'live' : ''}">${status.live ? '● ' : ''}${escapeHtml(status.live ? status.main : formatDateLong(event.dateKey))}</span>
-      <button class="favorite-button ${favorite ? 'active' : ''}" data-favorite-home="${escapeHtml(event.home.id)}" data-favorite-away="${escapeHtml(event.away.id)}" aria-label="Favorite these teams" title="Favorite teams">★</button>
     </div>
     <div class="teams-score">
-      <div class="team">${teamLogo(event.home)}<span class="team-name">${escapeHtml(event.home.name)}</span></div>
+      <div class="team">${teamLogo(event.home)}${teamFavoriteButton(event.home)}</div>
       <div class="score-block">${scoreContent}<span class="match-status">${escapeHtml(status.sub)}</span></div>
-      <div class="team away">${teamLogo(event.away)}<span class="team-name">${escapeHtml(event.away.name)}</span></div>
+      <div class="team away">${teamLogo(event.away)}${teamFavoriteButton(event.away)}</div>
     </div>
     <div class="stream-bar">
       <span class="venue">${escapeHtml(event.venue || 'Venue TBC')}</span>
@@ -309,7 +312,7 @@ function renderMatches(totalFailure = false) {
     return;
   }
   if (!matches.length) {
-    const favoriteText = state.favoritesOnly && state.favorites.size === 0 ? 'Star a team on any match card first.' : 'Try another date or competition.';
+    const favoriteText = state.favoritesOnly && state.favorites.size === 0 ? 'Choose a team using Manage teams.' : 'Try another date or competition.';
     $('#matchesList').innerHTML = `<div class="empty-state"><div><strong>No matching fixtures</strong>${favoriteText}</div></div>`;
     return;
   }
@@ -327,13 +330,53 @@ function renderMatches(totalFailure = false) {
   }).join('');
 }
 
+const directory = new Map();
+
+function renderTeamPicker() {
+  const teams = new Map(directory);
+  for (const {home, away} of state.events) {
+    for (const team of [home, away]) teams.set(String(team.id), team);
+  }
+  const query = $('#teamSearch').value.trim().toLowerCase();
+  const choices = [...teams.values()].filter(team => team.name.toLowerCase().includes(query));
+  choices.sort((a, b) => Number(state.favorites.has(String(b.id))) - Number(state.favorites.has(String(a.id))) || a.name.localeCompare(b.name));
+  $('#teamChoices').innerHTML = choices.length
+    ? choices.map(team => `<li>${teamFavoriteButton(team)}</li>`).join('')
+    : '<li>No teams found.</li>';
+}
+
+async function openTeamPicker() {
+  $('#teamSearch').value = '';
+  renderTeamPicker();
+  $('#teamPicker').showModal();
+  const status = $('#teamDirectoryStatus');
+  status.textContent = 'Loading league teams…';
+  const results = await Promise.allSettled(TABLE_LEAGUES.map(async ({id}) => {
+    const data = await cachedFetch(`./data/standings-${id}.json`, 30 * 60 * 1000);
+    for (const {team} of flattenStandings(data)) {
+      if (!team?.id) continue;
+      const name = team.displayName || team.shortDisplayName || team.name;
+      if (name) directory.set(String(team.id), {id: String(team.id), name});
+    }
+  }));
+  status.textContent = results.some(result => result.status === 'rejected')
+    ? 'Some league teams are unavailable. Fixture teams are still searchable.' : '';
+  renderTeamPicker();
+}
+
 function toggleFavorite(button) {
-  const ids = [button.dataset.favoriteHome, button.dataset.favoriteAway];
-  const shouldAdd = !ids.some(id => state.favorites.has(id));
-  ids.forEach(id => shouldAdd ? state.favorites.add(id) : state.favorites.delete(id));
+  const id = button.dataset.favoriteTeam;
+  const adding = !state.favorites.has(id);
+  if (adding) state.favorites.add(id);
+  else state.favorites.delete(id);
   localStorage.setItem('footballNowFavorites', JSON.stringify([...state.favorites]));
+  const region = button.closest('#teamPicker, #livePanel, #matchesList');
   renderMatches();
-  showToast(shouldAdd ? 'Teams added to My teams' : 'Teams removed from My teams');
+  if (!$('#livePanel').hidden) renderLivePanel();
+  if ($('#teamPicker').open) renderTeamPicker();
+  [...(region?.querySelectorAll('[data-favorite-team]') || [])]
+    .find(choice => choice.dataset.favoriteTeam === id)?.focus();
+  showToast(adding ? 'Team added to My teams' : 'Team removed from My teams');
 }
 
 function updateLiveCount() {
@@ -461,14 +504,19 @@ function setupNavigation() {
   $('#liveButton').addEventListener('click', openLivePanel);
   $('#livePanel').addEventListener('click', event => {
     if (event.target.closest('[data-live-close]') || event.target.closest('#liveClose')) closeLivePanel();
-    const favorite = event.target.closest('[data-favorite-home]');
+    const favorite = event.target.closest('[data-favorite-team]');
     if (favorite) {
       toggleFavorite(favorite);
-      renderLivePanel();
     }
   });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && !$('#livePanel').hidden) closeLivePanel();
+  });
+  $('#manageTeams').addEventListener('click', openTeamPicker);
+  $('#teamSearch').addEventListener('input', renderTeamPicker);
+  $('#teamChoices').addEventListener('click', event => {
+    const button = event.target.closest('[data-favorite-team]');
+    if (button) toggleFavorite(button);
   });
   $('#favoritesToggle').addEventListener('click', event => {
     state.favoritesOnly = !state.favoritesOnly;
@@ -477,7 +525,7 @@ function setupNavigation() {
     renderMatches();
   });
   $('#matchesList').addEventListener('click', event => {
-    const button = event.target.closest('[data-favorite-home]');
+    const button = event.target.closest('[data-favorite-team]');
     if (button) toggleFavorite(button);
   });
 }
