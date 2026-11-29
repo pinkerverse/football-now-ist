@@ -488,6 +488,584 @@
       ]
     },
     {
+      "id": "401930977",
+      "uid": "s:600~l:3922~e:401930977",
+      "date": "2026-12-13T20:30Z",
+      "name": "Jamaica at United States",
+      "shortName": "JAM @ USA",
+      "season": {
+        "year": 2026,
+        "type": 13708,
+        "slug": "2026-international-friendly"
+      },
+      "competitions": [
+        {
+          "id": "401930977",
+          "uid": "s:600~l:3922~e:401930977~c:401930977",
+          "date": "2026-12-13T20:30Z",
+          "startDate": "2026-12-13T20:30Z",
+          "attendance": 0,
+          "timeValid": true,
+          "recent": false,
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0'",
+            "type": {
+              "id": "1",
+              "name": "STATUS_SCHEDULED",
+              "state": "pre",
+              "completed": false,
+              "description": "Scheduled",
+              "detail": "Sun, December 13th at 3:30 PM EST",
+              "shortDetail": "Scheduled"
+            }
+          },
+          "venue": {
+            "id": "1525",
+            "fullName": "Chase Stadium",
+            "address": {
+              "city": "Fort Lauderdale, Florida",
+              "country": "USA"
+            }
+          },
+          "format": {
+            "regulation": {
+              "periods": 2
+            }
+          },
+          "altGameNote": "Men's International Friendly",
+          "notes": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "TNT"
+              },
+              "lang": "en",
+              "region": "us"
+            },
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "HBO Max"
+              },
+              "lang": "en",
+              "region": "us"
+            },
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Tele"
+              },
+              "lang": "en",
+              "region": "us"
+            },
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Universo"
+              },
+              "lang": "en",
+              "region": "us"
+            },
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Peacock"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "TNT",
+                "HBO Max",
+                "Tele",
+                "Universo",
+                "Peacock"
+              ]
+            }
+          ],
+          "broadcast": "",
+          "competitors": [
+            {
+              "id": "660",
+              "uid": "s:600~t:660",
+              "type": "team",
+              "order": 0,
+              "homeAway": "home",
+              "winner": false,
+              "form": "WWWWW",
+              "score": "0",
+              "team": {
+                "id": "660",
+                "uid": "s:600~t:660",
+                "abbreviation": "USA",
+                "displayName": "United States",
+                "shortDisplayName": "USA",
+                "name": "United States",
+                "location": "United States",
+                "color": "213065",
+                "alternateColor": "d42339",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/_/id/660/united-states",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/660/united-states",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:660&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/660/united-states",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:660&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/660/united-states",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:660&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "1525"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "3",
+                      "value": 3.0,
+                      "athlete": {
+                        "id": "288041",
+                        "displayName": "Julian Hall",
+                        "shortName": "J. Hall",
+                        "fullName": "Julian Hall",
+                        "active": true,
+                        "team": {
+                          "id": "660"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/288041/julian-hall",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "660"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "3",
+                      "value": 3.0,
+                      "athlete": {
+                        "id": "288041",
+                        "displayName": "Julian Hall",
+                        "shortName": "J. Hall",
+                        "fullName": "Julian Hall",
+                        "active": true,
+                        "team": {
+                          "id": "660"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/288041/julian-hall",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "660"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "1038",
+              "uid": "s:600~t:1038",
+              "type": "team",
+              "order": 1,
+              "homeAway": "away",
+              "winner": false,
+              "form": "LWDWL",
+              "score": "0",
+              "team": {
+                "id": "1038",
+                "uid": "s:600~t:1038",
+                "abbreviation": "JAM",
+                "displayName": "Jamaica",
+                "shortDisplayName": "Jamaica",
+                "name": "Jamaica",
+                "location": "Jamaica",
+                "color": "348b42",
+                "alternateColor": "f9e032",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/countries/500/jam.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/_/id/1038/jamaica",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/1038/jamaica",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:1038&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/1038/jamaica",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:1038&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/1038/jamaica",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:1038&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "10645"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "0",
+                      "value": 0.0,
+                      "athlete": {
+                        "id": "200139",
+                        "displayName": "Damion Lowe",
+                        "shortName": "D. Lowe",
+                        "fullName": "Damion Lowe",
+                        "jersey": "17",
+                        "active": true,
+                        "team": {
+                          "id": "1038"
+                        },
+                        "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/200139.png",
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/200139/damion-lowe",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "D"
+                        }
+                      },
+                      "team": {
+                        "id": "1038"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "0",
+                      "value": 0.0,
+                      "athlete": {
+                        "id": "200139",
+                        "displayName": "Damion Lowe",
+                        "shortName": "D. Lowe",
+                        "fullName": "Damion Lowe",
+                        "jersey": "17",
+                        "active": true,
+                        "team": {
+                          "id": "1038"
+                        },
+                        "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/200139.png",
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/200139/damion-lowe",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "D"
+                        }
+                      },
+                      "team": {
+                        "id": "1038"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "details": [],
+          "odds": [
+            null
+          ],
+          "wasSuspended": false,
+          "playByPlayAvailable": true,
+          "playByPlayAthletes": true
+        }
+      ],
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Sun, December 13th at 3:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "venue": {
+        "displayName": "Chase Stadium"
+      },
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "summary",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/match/_/gameId/401930977/jamaica-united-states",
+          "text": "Summary",
+          "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        }
+      ]
+    },
+    {
       "id": "401936213",
       "uid": "s:600~l:3922~e:401936213",
       "date": "2026-12-09T23:00Z",
@@ -662,13 +1240,13 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "5",
-                      "value": 5.0,
+                      "displayValue": "1",
+                      "value": 1.0,
                       "athlete": {
-                        "id": "200938",
-                        "displayName": "Jairo Vélez",
-                        "shortName": "J. Vélez",
-                        "fullName": "Jairo Vélez",
+                        "id": "379712",
+                        "displayName": "Maxloren Castro",
+                        "shortName": "M. Castro",
+                        "fullName": "Maxloren Castro",
                         "active": true,
                         "team": {
                           "id": "211"
@@ -680,12 +1258,12 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/soccer/player/_/id/200938/jairo-velez",
+                            "href": "https://www.espn.com/soccer/player/_/id/379712/maxloren-castro",
                             "isHidden": false
                           }
                         ],
                         "position": {
-                          "abbreviation": "M"
+                          "abbreviation": "F"
                         }
                       },
                       "team": {
@@ -701,13 +1279,13 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "5",
-                      "value": 5.0,
+                      "displayValue": "1",
+                      "value": 1.0,
                       "athlete": {
-                        "id": "200938",
-                        "displayName": "Jairo Vélez",
-                        "shortName": "J. Vélez",
-                        "fullName": "Jairo Vélez",
+                        "id": "379712",
+                        "displayName": "Maxloren Castro",
+                        "shortName": "M. Castro",
+                        "fullName": "Maxloren Castro",
                         "active": true,
                         "team": {
                           "id": "211"
@@ -719,12 +1297,12 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/soccer/player/_/id/200938/jairo-velez",
+                            "href": "https://www.espn.com/soccer/player/_/id/379712/maxloren-castro",
                             "isHidden": false
                           }
                         ],
                         "position": {
-                          "abbreviation": "M"
+                          "abbreviation": "F"
                         }
                       },
                       "team": {
