@@ -1,5 +1,5 @@
-const CACHE = 'football-now-v7';
-const SHELL = ['./', './index.html', './styles.css?v=7', './app.js?v=7', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
+const CACHE = 'football-now-v8';
+const SHELL = ['./', './index.html', './styles.css?v=8', './app.js?v=8', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -10,8 +10,6 @@ self.addEventListener('activate', event => {
     const keys = await caches.keys();
     await Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key)));
     await self.clients.claim();
-    const windows = await self.clients.matchAll({ type: 'window' });
-    await Promise.all(windows.map(client => client.navigate(client.url)));
   })());
 });
 

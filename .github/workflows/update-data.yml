@@ -6,7 +6,9 @@ on:
     paths:
       - .github/workflows/update-data.yml
   schedule:
-    - cron: '*/5 * * * *'
+    # Live scores are fetched directly by the app. This job only refreshes
+    # fixture schedules and league tables, so an hourly run is sufficient.
+    - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:
