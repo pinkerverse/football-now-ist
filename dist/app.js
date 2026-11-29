@@ -350,17 +350,17 @@ function renderLivePanel() {
     $('#livePanelList').innerHTML = `<div class="live-empty"><span class="live-empty-ball">●</span><strong>No matches live right now</strong><p>This panel will collect every live fixture across all competitions as soon as play starts.</p></div>`;
     return;
   }
-  $('#livePanelList').innerHTML = liveMatches.map(event => {
-    const config = competitionById(event.leagueId);
-    const status = matchState(event);
-    return `<article class="live-fixture" style="--accent:${event.accent};--provider:${event.providerColor}">
-      <div class="live-fixture-meta"><span><i></i>${escapeHtml(config?.name || event.leagueName)}</span><strong>● ${escapeHtml(status.main)}</strong></div>
-      <div class="live-scoreboard">
-        <div class="live-fixture-team"><span>${teamLogo(event.home)}<b>${escapeHtml(event.home.name)}</b></span><strong>${escapeHtml(event.home.score)}</strong></div>
-        <div class="live-fixture-team"><span>${teamLogo(event.away)}<b>${escapeHtml(event.away.name)}</b></span><strong>${escapeHtml(event.away.score)}</strong></div>
-      </div>
-      <div class="live-fixture-footer"><span>${escapeHtml(status.sub)}</span><a class="live-provider-button" href="${event.watch}" target="_self" aria-label="Open ${escapeHtml(event.provider)} for this match"><i></i>OPEN ${escapeHtml(event.provider.toUpperCase())}</a></div>
-    </article>`;
+  const groups = new Map();
+  liveMatches.forEach(match => {
+    if (!groups.has(match.leagueId)) groups.set(match.leagueId, []);
+    groups.get(match.leagueId).push(match);
+  });
+  $('#livePanelList').innerHTML = [...groups.entries()].map(([leagueId, matches]) => {
+    const config = competitionById(leagueId);
+    return `<section class="league-group" style="--accent:${config.accent}">
+      <div class="league-heading"><span class="league-mark"></span><strong>${escapeHtml(config.name)}</strong><span>${matches.length} live</span></div>
+      ${matches.map(renderMatchCard).join('')}
+    </section>`;
   }).join('');
 }
 
@@ -461,6 +461,11 @@ function setupNavigation() {
   $('#liveButton').addEventListener('click', openLivePanel);
   $('#livePanel').addEventListener('click', event => {
     if (event.target.closest('[data-live-close]') || event.target.closest('#liveClose')) closeLivePanel();
+    const favorite = event.target.closest('[data-favorite-home]');
+    if (favorite) {
+      toggleFavorite(favorite);
+      renderLivePanel();
+    }
   });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && !$('#livePanel').hidden) closeLivePanel();

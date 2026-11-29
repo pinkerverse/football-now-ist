@@ -75,21 +75,7 @@ h1 em { font-style: normal; color: var(--lime); }
 .live-empty-ball { color:var(--pink); font-size:22px; text-shadow:0 0 22px var(--pink); }
 .live-empty strong { margin-top:14px; font-size:19px; }
 .live-empty p { max-width:350px; color:var(--muted); line-height:1.5; margin:8px 0 0; }
-.live-fixture { position:relative; border:1px solid var(--line); border-radius:20px; padding:16px; overflow:hidden; background:linear-gradient(145deg,#191e28,#131720); box-shadow:0 10px 26px rgba(0,0,0,.18); }
-.live-fixture-meta { display:flex; align-items:center; justify-content:space-between; gap:12px; color:var(--muted); font-size:12px; font-weight:800; letter-spacing:.03em; }
-.live-fixture-meta > span { display:flex; align-items:center; gap:7px; min-width:0; }
-.live-fixture-meta i { width:7px; height:7px; flex:0 0 auto; border-radius:50%; background:var(--accent); }
-.live-fixture-meta strong { color:var(--pink); white-space:nowrap; font-size:13px; }
-.live-scoreboard { margin:14px 0 13px; border:1px solid rgba(255,255,255,.07); border-radius:15px; background:rgba(6,8,12,.25); overflow:hidden; }
-.live-fixture-team { display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:49px; padding:9px 12px; }
-.live-fixture-team + .live-fixture-team { border-top:1px solid rgba(255,255,255,.07); }
-.live-fixture-team > span { display:flex; align-items:center; gap:10px; min-width:0; }
-.live-fixture-team b { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:15px; }
-.live-fixture-team .team-logo, .live-fixture-team .team-logo-fallback { width:29px; height:29px; }
-.live-fixture-team > strong { min-width:29px; text-align:center; font-size:22px; color:var(--text); }
-.live-fixture-footer { display:flex; align-items:center; justify-content:space-between; gap:12px; color:var(--muted); font-size:12px; }
-.live-provider-button { min-height:41px; padding:0 14px; display:flex; align-items:center; justify-content:center; gap:9px; border-radius:12px; background:var(--text); color:#0b0e12; font-size:13px; font-weight:950; letter-spacing:.035em; white-space:nowrap; }
-.live-provider-button i { width:9px; height:9px; border-radius:50%; background:var(--provider); box-shadow:0 0 0 4px color-mix(in srgb,var(--provider),transparent 82%); }
+.live-panel-list .league-group { margin-bottom:4px; }
 
 .section-tabs { display: flex; gap: 6px; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
 .section-tab { position: relative; border: 0; background: transparent; padding: 18px 22px; color: var(--muted); font-weight: 750; cursor: pointer; white-space: nowrap; }
