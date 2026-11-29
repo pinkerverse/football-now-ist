@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://site.api.espn.com">
   <link rel="preconnect" href="https://site.web.api.espn.com">
   <title>Football Now · IST</title>
-  <link rel="stylesheet" href="./styles.css?v=9">
+  <link rel="stylesheet" href="./styles.css?v=10">
 </head>
 <body>
   <div class="app-shell">
@@ -42,10 +42,10 @@
           <h1>Every kick.<br><em>On your time.</em></h1>
           <p class="hero-copy">Fixtures, scores and where to stream in India — always shown in Indian Standard Time.</p>
         </div>
-        <div class="live-orbit" aria-hidden="true">
+        <button class="live-orbit" id="liveButton" type="button" aria-label="Show all live matches" aria-haspopup="dialog" aria-expanded="false">
           <div class="orbit-ball"><span></span></div>
           <span class="orbit-label" id="liveCount">LIVE<br>0</span>
-        </div>
+        </button>
       </section>
 
       <nav class="section-tabs" aria-label="Main sections">
@@ -121,12 +121,26 @@
     </footer>
   </div>
 
+  <div class="live-panel" id="livePanel" role="dialog" aria-modal="true" aria-labelledby="livePanelTitle" hidden>
+    <button class="live-panel-backdrop" type="button" data-live-close aria-label="Close live matches"></button>
+    <section class="live-sheet">
+      <header class="live-sheet-header">
+        <div>
+          <p class="eyebrow">ALL COMPETITIONS</p>
+          <h2 id="livePanelTitle">Live right now</h2>
+        </div>
+        <button class="live-close" id="liveClose" type="button" aria-label="Close live matches">×</button>
+      </header>
+      <div class="live-panel-list" id="livePanelList" aria-live="polite"></div>
+    </section>
+  </div>
+
   <button id="installButton" class="install-button" hidden>
     <span class="install-icon">＋</span>
     <span><strong>Install Football Now</strong><small>Add to your home screen</small></span>
   </button>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./app.js?v=9" defer></script>
+  <script src="./app.js?v=10" defer></script>
 </body>
 </html>

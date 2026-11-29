@@ -339,6 +339,42 @@ function toggleFavorite(button) {
 function updateLiveCount() {
   const count = state.events.filter(event => event.state === 'in').length;
   $('#liveCount').innerHTML = `LIVE<br>${count}`;
+  if (!$('#livePanel').hidden) renderLivePanel();
+}
+
+function renderLivePanel() {
+  const liveMatches = state.events
+    .filter(event => event.state === 'in')
+    .sort((a, b) => new Date(a.date) - new Date(b.date));
+  if (!liveMatches.length) {
+    $('#livePanelList').innerHTML = `<div class="live-empty"><span class="live-empty-ball">●</span><strong>No matches live right now</strong><p>This panel will collect every live fixture across all competitions as soon as play starts.</p></div>`;
+    return;
+  }
+  $('#livePanelList').innerHTML = liveMatches.map(event => {
+    const config = competitionById(event.leagueId);
+    const status = matchState(event);
+    return `<article class="live-fixture" style="--accent:${event.accent}">
+      <div class="live-fixture-meta"><span>${escapeHtml(config?.name || event.leagueName)}</span><strong>● ${escapeHtml(status.main)}</strong></div>
+      <div class="live-fixture-team"><span>${teamLogo(event.home)}${escapeHtml(event.home.name)}</span><strong>${escapeHtml(event.home.score)}</strong></div>
+      <div class="live-fixture-team"><span>${teamLogo(event.away)}${escapeHtml(event.away.name)}</span><strong>${escapeHtml(event.away.score)}</strong></div>
+      <div class="live-fixture-footer"><span>${escapeHtml(status.sub)}</span><a href="${event.watch}" target="_blank" rel="noopener">Watch on ${escapeHtml(event.provider)}</a></div>
+    </article>`;
+  }).join('');
+}
+
+function openLivePanel() {
+  renderLivePanel();
+  $('#livePanel').hidden = false;
+  $('#liveButton').setAttribute('aria-expanded', 'true');
+  document.body.classList.add('panel-open');
+  $('#liveClose').focus();
+}
+
+function closeLivePanel() {
+  $('#livePanel').hidden = true;
+  $('#liveButton').setAttribute('aria-expanded', 'false');
+  document.body.classList.remove('panel-open');
+  $('#liveButton').focus();
 }
 
 function flattenStandings(data) {
@@ -420,6 +456,13 @@ function setupNavigation() {
   $('#dateNext').addEventListener('click', () => $('#dateStrip').scrollBy({ left: 230, behavior: 'smooth' }));
   $('#tableLeague').addEventListener('change', event => loadStandings(event.target.value));
   $('#refreshButton').addEventListener('click', () => refreshAndReschedule(true));
+  $('#liveButton').addEventListener('click', openLivePanel);
+  $('#livePanel').addEventListener('click', event => {
+    if (event.target.closest('[data-live-close]') || event.target.closest('#liveClose')) closeLivePanel();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !$('#livePanel').hidden) closeLivePanel();
+  });
   $('#favoritesToggle').addEventListener('click', event => {
     state.favoritesOnly = !state.favoritesOnly;
     event.currentTarget.classList.toggle('active', state.favoritesOnly);
