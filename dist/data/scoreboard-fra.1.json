@@ -12991,7 +12991,7 @@
           "startDate": "2026-11-29T19:45Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+11'",

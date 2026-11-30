@@ -15267,7 +15267,7 @@
           "startDate": "2026-11-29T20:00Z",
           "attendance": 23811,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+8'",
@@ -16814,7 +16814,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 220,
+                "moneyLine": 215,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -16841,7 +16841,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+140",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "over",
@@ -16869,7 +16869,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-170",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "under",
@@ -16901,7 +16901,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-115",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -16929,7 +16929,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-120",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -16959,7 +16959,7 @@
                     "odds": "+115"
                   },
                   "close": {
-                    "odds": "-105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "home",
@@ -16984,7 +16984,7 @@
                     "odds": "+245"
                   },
                   "close": {
-                    "odds": "+340",
+                    "odds": "+290",
                     "link": {
                       "rel": [
                         "away",
@@ -17009,7 +17009,7 @@
                     "odds": "+215"
                   },
                   "close": {
-                    "odds": "+220",
+                    "odds": "+215",
                     "link": {
                       "rel": [
                         "draw",
@@ -17030,7 +17030,7 @@
                   }
                 }
               },
-              "details": "ESP -105"
+              "details": "ESP +110"
             }
           ],
           "wasSuspended": false,
