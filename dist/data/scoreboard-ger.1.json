@@ -11965,7 +11965,7 @@
           "startDate": "2026-11-29T14:30Z",
           "attendance": 32600,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",
@@ -12762,7 +12762,7 @@
           "startDate": "2026-11-29T16:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+2'",
@@ -13559,7 +13559,7 @@
           "startDate": "2026-11-29T18:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
