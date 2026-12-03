@@ -21,10 +21,12 @@ const REFRESH_INTERVAL_MS = 5 * 60 * 1000;
 const LIVE_REFRESH_INTERVAL_MS = 60 * 1000;
 const state = {
   events: [],
+  currentDateKey: dateKey(new Date()),
   selectedDate: dateKey(new Date()),
   selectedLeague: 'all',
   favoritesOnly: false,
   favorites: new Set(JSON.parse(localStorage.getItem('footballNowFavorites') || '[]')),
+  lastSuccessfulRefreshAt: Number(localStorage.getItem('footballNowLastSuccess') || 0),
   loading: false,
   deferredInstall: null,
   nextRefreshAt: null,
@@ -65,6 +67,23 @@ function formatDateLong(key) {
   return new Intl.DateTimeFormat('en-IN', { timeZone: IST, weekday: 'long', day: 'numeric', month: 'long' }).format(date);
 }
 
+function updateTodayLabel() {
+  const today = new Intl.DateTimeFormat('en-IN', { timeZone: IST, weekday: 'long', day: 'numeric', month: 'long' }).format(new Date());
+  $('#todayLabel').textContent = `${today.toUpperCase()} · INDIA`;
+}
+
+function syncCurrentDate() {
+  const today = dateKey(new Date());
+  if (today === state.currentDateKey) return false;
+  const previousToday = state.currentDateKey;
+  const wasFollowingToday = state.selectedDate === previousToday;
+  state.currentDateKey = today;
+  if (wasFollowingToday || state.selectedDate < today) state.selectedDate = today;
+  updateTodayLabel();
+  buildDates();
+  return true;
+}
+
 function showToast(message) {
   const toast = $('#toast');
   toast.textContent = message;
@@ -79,6 +98,7 @@ function updateRefreshCountdown() {
   if (!status || !countdown) return;
   if (state.loading || !state.nextRefreshAt) {
     status.classList.add('updating');
+    status.classList.remove('stale');
     countdown.textContent = 'UPDATING';
     status.setAttribute('aria-label', 'Updating scores now');
     return;
@@ -88,6 +108,17 @@ function updateRefreshCountdown() {
   const minutes = Math.floor(totalSeconds / 60);
   const seconds = String(totalSeconds % 60).padStart(2, '0');
   status.classList.remove('updating');
+  const stale = !state.lastSuccessfulRefreshAt || Date.now() - state.lastSuccessfulRefreshAt > 15 * 60 * 1000;
+  status.classList.toggle('stale', stale);
+  if (stale) {
+    countdown.textContent = 'DATA STALE';
+    status.setAttribute('aria-label', 'Football data may be stale. Tap refresh to try again.');
+    const lastUpdated = $('#lastUpdated');
+    if (lastUpdated) lastUpdated.textContent = state.lastSuccessfulRefreshAt
+      ? `Data stale · last success ${formatTime(state.lastSuccessfulRefreshAt)}`
+      : 'Waiting for live data';
+    return;
+  }
   countdown.textContent = `NEXT ${minutes}:${seconds}`;
   status.setAttribute('aria-label', `Next score update in ${minutes} minutes and ${Number(seconds)} seconds`);
 }
@@ -102,10 +133,11 @@ function scheduleNextRefresh() {
 }
 
 async function refreshAndReschedule(force = false) {
+  const dateChanged = syncCurrentDate();
   clearTimeout(state.refreshTimer);
   state.nextRefreshAt = null;
   updateRefreshCountdown();
-  await fetchFixtures(force);
+  await fetchFixtures(force || dateChanged);
   scheduleNextRefresh();
 }
 
@@ -218,10 +250,15 @@ async function fetchFixtures(force = false) {
   const successful = results.filter(r => r.status === 'fulfilled').flatMap(r => r.value);
   const unique = new Map(successful.map(event => [event.id, event]));
   state.events = [...unique.values()].sort((a, b) => new Date(a.date) - new Date(b.date));
+  const totalFailure = results.every(r => r.status === 'rejected');
   state.loading = false;
   $('#refreshButton').classList.remove('loading');
-  $('#lastUpdated').textContent = `Checked ${formatTime(new Date())}`;
-  renderMatches(results.every(r => r.status === 'rejected'));
+  if (!totalFailure) {
+    state.lastSuccessfulRefreshAt = Date.now();
+    localStorage.setItem('footballNowLastSuccess', String(state.lastSuccessfulRefreshAt));
+    $('#lastUpdated').textContent = `Checked ${formatTime(state.lastSuccessfulRefreshAt)}`;
+  }
+  renderMatches(totalFailure);
   updateLiveCount();
   if (force) showToast('Fixtures refreshed');
 }
@@ -236,7 +273,7 @@ function buildDates() {
     const num = new Intl.DateTimeFormat('en-IN', { timeZone: IST, day: 'numeric' }).format(date);
     return `<button class="date-button ${key === state.selectedDate ? 'active' : ''}" data-date="${key}" role="tab" aria-selected="${key === state.selectedDate}"><span>${day}</span><strong>${num}</strong></button>`;
   }).join('');
-  strip.addEventListener('click', event => {
+  strip.onclick = event => {
     const button = event.target.closest('[data-date]');
     if (!button) return;
     state.selectedDate = button.dataset.date;
@@ -245,7 +282,7 @@ function buildDates() {
       b.setAttribute('aria-selected', String(b === button));
     });
     renderMatches();
-  });
+  };
 }
 
 function buildFilters() {
@@ -536,6 +573,14 @@ function setupPwa() {
       .then(registration => registration.update())
       .catch(() => {});
   }
+  const refreshOnResume = () => {
+    if (document.visibilityState === 'hidden') return;
+    const dateChanged = syncCurrentDate();
+    const needsFreshData = !state.lastSuccessfulRefreshAt || Date.now() - state.lastSuccessfulRefreshAt > 60 * 1000;
+    if (dateChanged || needsFreshData) refreshAndReschedule(true);
+  };
+  document.addEventListener('visibilitychange', refreshOnResume);
+  window.addEventListener('focus', refreshOnResume);
   const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent);
   const isStandalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
   if (isIos && !isStandalone) $('#installButton').hidden = false;
@@ -558,11 +603,10 @@ function setupPwa() {
 }
 
 function init() {
-  const today = new Intl.DateTimeFormat('en-IN', { timeZone: IST, weekday: 'long', day: 'numeric', month: 'long' }).format(new Date());
   const now = new Date();
   const seasonStart = now.getUTCMonth() >= 6 ? now.getUTCFullYear() : now.getUTCFullYear() - 1;
   $('#seasonLabel').textContent = `${seasonStart}/${String(seasonStart + 1).slice(-2)} SEASON`;
-  $('#todayLabel').textContent = `${today.toUpperCase()} · INDIA`;
+  updateTodayLabel();
   buildDates();
   buildFilters();
   buildWatchGuide();
