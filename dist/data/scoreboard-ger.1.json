@@ -1011,7 +1011,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "WWWWL",
+              "form": "LWWWW",
               "score": "0",
               "records": [
                 {
@@ -1757,7 +1757,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "DWWWL",
+              "form": "WDWWW",
               "score": "0",
               "records": [
                 {
@@ -2008,7 +2008,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-125",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "over",
@@ -2068,7 +2068,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-110",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -3266,7 +3266,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "DWDWW",
+              "form": "DDWDW",
               "score": "0",
               "records": [
                 {
@@ -4012,7 +4012,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "DWWWW",
+              "form": "WDWWW",
               "score": "0",
               "records": [
                 {
@@ -4551,8 +4551,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $145",
-              "numberAvailable": 36,
+              "summary": "Tickets as low as $138",
+              "numberAvailable": 35,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tsg-1899-hoffenheim-tickets-snp-arena-12-11-2026--sports-soccer/production/7242599?wsUser=717"
@@ -6087,7 +6087,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "LDWWW",
+              "form": "DLDWW",
               "score": "0",
               "records": [
                 {
@@ -6293,7 +6293,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "WWLLW",
+              "form": "WWWLL",
               "score": "0",
               "records": [
                 {
@@ -6837,8 +6837,31 @@
           },
           "altGameNote": "Bundesliga",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Fandango"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Fandango"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -7583,8 +7606,47 @@
           },
           "altGameNote": "Bundesliga",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "USA Net"
+              },
+              "lang": "en",
+              "region": "us"
+            },
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Fandango"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "USA Net",
+                "Fandango"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -7800,7 +7862,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "LDWWW",
+              "form": "DLDWW",
               "score": "0",
               "records": [
                 {
@@ -8126,7 +8188,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+120",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -8154,7 +8216,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-175",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -8344,8 +8406,31 @@
           },
           "altGameNote": "Bundesliga",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Fandango"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Fandango"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -8827,7 +8912,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "over",
@@ -8915,7 +9000,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-190",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -8945,7 +9030,7 @@
                     "odds": "+145"
                   },
                   "close": {
-                    "odds": "+135",
+                    "odds": "+145",
                     "link": {
                       "rel": [
                         "home",
@@ -9016,7 +9101,7 @@
                   }
                 }
               },
-              "details": "FCU +135"
+              "details": "FCU +145"
             }
           ],
           "wasSuspended": false,
@@ -9105,8 +9190,31 @@
           },
           "altGameNote": "Bundesliga",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Fandango"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Fandango"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -9116,7 +9224,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "WWLLW",
+              "form": "WWWLL",
               "score": "0",
               "records": [
                 {
@@ -9546,7 +9654,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 275,
+                "moneyLine": 280,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -9716,7 +9824,7 @@
                     "odds": "+180"
                   },
                   "close": {
-                    "odds": "+205",
+                    "odds": "+210",
                     "link": {
                       "rel": [
                         "away",
@@ -9741,7 +9849,7 @@
                     "odds": "+285"
                   },
                   "close": {
-                    "odds": "+275",
+                    "odds": "+280",
                     "link": {
                       "rel": [
                         "draw",
@@ -9851,8 +9959,31 @@
           },
           "altGameNote": "Bundesliga",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Fandango"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Fandango"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -9862,7 +9993,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "DWDWW",
+              "form": "DDWDW",
               "score": "0",
               "records": [
                 {
@@ -10292,7 +10423,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 275,
+                "moneyLine": 280,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -10319,7 +10450,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "over",
@@ -10347,7 +10478,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "under",
@@ -10407,7 +10538,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-145",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -10487,7 +10618,7 @@
                     "odds": "+275"
                   },
                   "close": {
-                    "odds": "+275",
+                    "odds": "+280",
                     "link": {
                       "rel": [
                         "draw",
@@ -10597,8 +10728,31 @@
           },
           "altGameNote": "Bundesliga",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Fandango"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Fandango"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -10608,7 +10762,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "DWWWW",
+              "form": "WDWWW",
               "score": "0",
               "records": [
                 {
@@ -11093,7 +11247,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-165",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "under",
@@ -11125,7 +11279,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -11153,7 +11307,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -11183,7 +11337,7 @@
                     "odds": "+105"
                   },
                   "close": {
-                    "odds": "-130",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "home",
@@ -11208,7 +11362,7 @@
                     "odds": "+195"
                   },
                   "close": {
-                    "odds": "+270",
+                    "odds": "+260",
                     "link": {
                       "rel": [
                         "away",
@@ -11254,7 +11408,7 @@
                   }
                 }
               },
-              "details": "SCF -130"
+              "details": "SCF -120"
             }
           ],
           "wasSuspended": false,
@@ -11343,8 +11497,31 @@
           },
           "altGameNote": "Bundesliga",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Fandango"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Fandango"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -11354,7 +11531,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "WWWWL",
+              "form": "LWWWW",
               "score": "0",
               "records": [
                 {
@@ -11813,7 +11990,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "over",
@@ -11841,7 +12018,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "under",
@@ -11873,7 +12050,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-150",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -11931,7 +12108,7 @@
                     "odds": "-390"
                   },
                   "close": {
-                    "odds": "-390",
+                    "odds": "-380",
                     "link": {
                       "rel": [
                         "home",
@@ -12002,7 +12179,7 @@
                   }
                 }
               },
-              "details": "B04 -390"
+              "details": "B04 -380"
             }
           ],
           "wasSuspended": false,
@@ -12091,8 +12268,31 @@
           },
           "altGameNote": "Bundesliga",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Fandango"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Fandango"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -12102,7 +12302,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "DWWWL",
+              "form": "WDWWW",
               "score": "0",
               "records": [
                 {
@@ -12532,7 +12732,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 350,
+                "moneyLine": 370,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -12647,7 +12847,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-175",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -12677,7 +12877,7 @@
                     "odds": "-190"
                   },
                   "close": {
-                    "odds": "-190",
+                    "odds": "-195",
                     "link": {
                       "rel": [
                         "home",
@@ -12702,7 +12902,7 @@
                     "odds": "+350"
                   },
                   "close": {
-                    "odds": "+360",
+                    "odds": "+390",
                     "link": {
                       "rel": [
                         "away",
@@ -12727,7 +12927,7 @@
                     "odds": "+340"
                   },
                   "close": {
-                    "odds": "+350",
+                    "odds": "+370",
                     "link": {
                       "rel": [
                         "draw",
@@ -12748,7 +12948,7 @@
                   }
                 }
               },
-              "details": "RBL -190"
+              "details": "RBL -195"
             }
           ],
           "wasSuspended": false,
@@ -12837,8 +13037,31 @@
           },
           "altGameNote": "Bundesliga",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Fandango"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Fandango"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -13293,7 +13516,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 700,
+                "moneyLine": 750,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -13320,7 +13543,7 @@
                   },
                   "close": {
                     "line": "o4.5",
-                    "odds": "+125",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "over",
@@ -13348,7 +13571,7 @@
                   },
                   "close": {
                     "line": "u4.5",
-                    "odds": "-160",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "under",
@@ -13380,7 +13603,7 @@
                   },
                   "close": {
                     "line": "-2.5",
-                    "odds": "+105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -13408,7 +13631,7 @@
                   },
                   "close": {
                     "line": "+2.5",
-                    "odds": "-145",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -13463,7 +13686,7 @@
                     "odds": "+1600"
                   },
                   "close": {
-                    "odds": "+950",
+                    "odds": "+1000",
                     "link": {
                       "rel": [
                         "away",
@@ -13488,7 +13711,7 @@
                     "odds": "+1000"
                   },
                   "close": {
-                    "odds": "+700",
+                    "odds": "+750",
                     "link": {
                       "rel": [
                         "draw",
