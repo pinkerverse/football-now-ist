@@ -7928,7 +7928,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "3555"
+                  "id": "2271"
                 }
               },
               "statistics": [],
@@ -8110,7 +8110,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-125",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "under",
@@ -8142,7 +8142,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-145",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -8170,7 +8170,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -8200,7 +8200,7 @@
                     "odds": "+425"
                   },
                   "close": {
-                    "odds": "+550",
+                    "odds": "+600",
                     "link": {
                       "rel": [
                         "home",
@@ -8225,7 +8225,7 @@
                     "odds": "-200"
                   },
                   "close": {
-                    "odds": "-230",
+                    "odds": "-250",
                     "link": {
                       "rel": [
                         "away",
@@ -8271,7 +8271,7 @@
                   }
                 }
               },
-              "details": "PSG -230"
+              "details": "PSG -250"
             }
           ],
           "wasSuspended": false,

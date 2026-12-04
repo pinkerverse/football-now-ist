@@ -7492,7 +7492,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 275,
+                "moneyLine": 265,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -7607,7 +7607,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-150",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -7662,7 +7662,7 @@
                     "odds": "-125"
                   },
                   "close": {
-                    "odds": "-145",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "away",
@@ -7687,7 +7687,7 @@
                     "odds": "+265"
                   },
                   "close": {
-                    "odds": "+275",
+                    "odds": "+265",
                     "link": {
                       "rel": [
                         "draw",
@@ -7708,7 +7708,7 @@
                   }
                 }
               },
-              "details": "ROMA -145"
+              "details": "ROMA -140"
             }
           ],
           "wasSuspended": false,
