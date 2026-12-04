@@ -1,2170 +1,6 @@
 {
   "events": [
     {
-      "id": "401882698",
-      "uid": "s:600~l:740~e:401882698",
-      "date": "2026-12-02T18:00Z",
-      "name": "Real Madrid at Real Sociedad",
-      "shortName": "RMA @ RSO",
-      "season": {
-        "year": 2026,
-        "type": 14357,
-        "slug": "2026-27-laliga"
-      },
-      "competitions": [
-        {
-          "id": "401882698",
-          "uid": "s:600~l:740~e:401882698~c:401882698",
-          "date": "2026-12-02T18:00Z",
-          "startDate": "2026-12-02T18:00Z",
-          "attendance": 0,
-          "timeValid": true,
-          "recent": false,
-          "status": {
-            "clock": 5400.0,
-            "displayClock": "90'+3'",
-            "period": 2,
-            "type": {
-              "id": "28",
-              "name": "STATUS_FULL_TIME",
-              "state": "post",
-              "completed": true,
-              "description": "Full Time",
-              "detail": "FT",
-              "shortDetail": "FT"
-            }
-          },
-          "venue": {
-            "id": "10631",
-            "fullName": "Reale Arena",
-            "address": {
-              "city": "San Sebastian",
-              "country": "Spain"
-            }
-          },
-          "format": {
-            "regulation": {
-              "periods": 2
-            }
-          },
-          "altGameNote": "LALIGA",
-          "notes": [],
-          "geoBroadcasts": [
-            {
-              "type": {
-                "id": "1",
-                "shortName": "TV"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "ESPN2",
-                "logo": "https://a.espncdn.com/guid/4bab8fd8-cd13-379f-9558-c3614851bf91/logos/default.png"
-              },
-              "lang": "en",
-              "region": "us"
-            },
-            {
-              "type": {
-                "id": "1",
-                "shortName": "TV"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "ESPN Deportes",
-                "logo": "https://a.espncdn.com/guid/58f5b8d0-704b-35dc-b6a6-b32e0e123050/logos/default.png",
-                "darkLogo": "https://a.espncdn.com/guid/58f5b8d0-704b-35dc-b6a6-b32e0e123050/logos/default-dark.png"
-              },
-              "lang": "en",
-              "region": "us"
-            },
-            {
-              "type": {
-                "id": "4",
-                "shortName": "STREAMING"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "ESPN+",
-                "logo": "https://a.espncdn.com/guid/322a7e47-3cdb-3b5c-ab1b-678e1f2c27e5/logos/default.png",
-                "darkLogo": "https://a.espncdn.com/guid/322a7e47-3cdb-3b5c-ab1b-678e1f2c27e5/logos/default-dark.png"
-              },
-              "lang": "en",
-              "region": "us"
-            }
-          ],
-          "broadcasts": [
-            {
-              "market": "national",
-              "names": [
-                "ESPN2",
-                "ESPN Deportes",
-                "ESPN+"
-              ]
-            }
-          ],
-          "broadcast": "",
-          "competitors": [
-            {
-              "id": "89",
-              "uid": "s:600~t:89",
-              "type": "team",
-              "order": 0,
-              "homeAway": "home",
-              "winner": false,
-              "advance": false,
-              "form": "LLLLW",
-              "score": "0",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "7-1-7",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "89",
-                "uid": "s:600~t:89",
-                "abbreviation": "RSO",
-                "displayName": "Real Sociedad",
-                "shortDisplayName": "Real Sociedad",
-                "name": "Real Sociedad",
-                "location": "Real Sociedad",
-                "color": "3366CC",
-                "alternateColor": "000000",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/89/real-sociedad",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/89/real-sociedad",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:89&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/89/real-sociedad",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:89&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/89/real-sociedad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:89&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "10631"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "10"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "4"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "43.7"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "7"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "3"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "8"
-                }
-              ]
-            },
-            {
-              "id": "86",
-              "uid": "s:600~t:86",
-              "type": "team",
-              "order": 1,
-              "homeAway": "away",
-              "winner": true,
-              "advance": true,
-              "form": "WLWWW",
-              "score": "4",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "12-0-3",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "86",
-                "uid": "s:600~t:86",
-                "abbreviation": "RMA",
-                "displayName": "Real Madrid",
-                "shortDisplayName": "Real Madrid",
-                "name": "Real Madrid",
-                "location": "Real Madrid",
-                "color": "ffffff",
-                "alternateColor": "1B4D3E",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/86/real-madrid",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/86/real-madrid",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:86&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/86/real-madrid",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:86&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/86/real-madrid",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:86&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "10630"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "9"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "12"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "3"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "56.3"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "14"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "9"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "4"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "16"
-                }
-              ]
-            }
-          ],
-          "details": [
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 2137.0,
-                "displayValue": "36'"
-              },
-              "team": {
-                "id": "89"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "363039",
-                  "displayName": "Héctor Fort",
-                  "shortName": "H. Fort",
-                  "fullName": "Héctor Fort",
-                  "jersey": "22",
-                  "team": {
-                    "id": "89"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/363039/hector-fort",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "RB"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "70",
-                "text": "Goal"
-              },
-              "clock": {
-                "value": 3030.0,
-                "displayValue": "51'"
-              },
-              "team": {
-                "id": "86"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "285150",
-                  "displayName": "Eduardo Camavinga",
-                  "shortName": "E. Camavinga",
-                  "fullName": "Eduardo Camavinga",
-                  "jersey": "6",
-                  "team": {
-                    "id": "86"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/285150/eduardo-camavinga",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "LM"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 3535.0,
-                "displayValue": "59'"
-              },
-              "team": {
-                "id": "89"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "235693",
-                  "displayName": "Igor Zubeldia",
-                  "shortName": "I. Zubeldia",
-                  "fullName": "Igor Zubeldia",
-                  "jersey": "5",
-                  "team": {
-                    "id": "89"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/235693/igor-zubeldia",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "SUB"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "137",
-                "text": "Goal - Header"
-              },
-              "clock": {
-                "value": 3865.0,
-                "displayValue": "65'"
-              },
-              "team": {
-                "id": "86"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "169438",
-                  "displayName": "Antonio Rüdiger",
-                  "shortName": "A. Rüdiger",
-                  "fullName": "Antonio Rüdiger",
-                  "jersey": "22",
-                  "team": {
-                    "id": "86"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/169438/antonio-rudiger",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "CD-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 4036.0,
-                "displayValue": "68'"
-              },
-              "team": {
-                "id": "89"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "366885",
-                  "displayName": "Jon Martín",
-                  "shortName": "J. Martín",
-                  "fullName": "Jon Martín",
-                  "jersey": "6",
-                  "team": {
-                    "id": "89"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/366885/jon-martin",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "CD-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "138",
-                "text": "Goal - Free-kick"
-              },
-              "clock": {
-                "value": 4223.0,
-                "displayValue": "71'"
-              },
-              "team": {
-                "id": "86"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "310452",
-                  "displayName": "Arda Güler",
-                  "shortName": "A. Güler",
-                  "fullName": "Arda Güler",
-                  "jersey": "15",
-                  "team": {
-                    "id": "86"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/310452/arda-guler",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "AM"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "70",
-                "text": "Goal"
-              },
-              "clock": {
-                "value": 4560.0,
-                "displayValue": "76'"
-              },
-              "team": {
-                "id": "86"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "252107",
-                  "displayName": "Vinícius Júnior",
-                  "shortName": "Vinícius Júnior",
-                  "fullName": "Vinícius Júnior",
-                  "jersey": "7",
-                  "team": {
-                    "id": "86"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/252107/vinicius-junior",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "AM-L"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 5400.0,
-                "displayValue": "90'+3'"
-              },
-              "team": {
-                "id": "86"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "265919",
-                  "displayName": "Aurélien Tchouaméni",
-                  "shortName": "A. Tchouaméni",
-                  "fullName": "Aurélien Tchouaméni",
-                  "jersey": "14",
-                  "team": {
-                    "id": "86"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/265919/aurelien-tchouameni",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "RM"
-                }
-              ]
-            }
-          ],
-          "headlines": [
-            {
-              "description": "Real Madrid bounced back from Saturday's shock LaLiga defeat to Alaves with a thumping 4-0 win over Real Sociedad in San Sebastian on Wednesday.",
-              "type": "Recap",
-              "shortLinkText": "Güler orchestrates four-goal second half in runaway Real Madrid win",
-              "video": [
-                {
-                  "source": "espn",
-                  "id": 50667329,
-                  "headline": "Real Madrid hit four goals past Real Sociedad",
-                  "premium": false,
-                  "tracking": {
-                    "sportName": "soccer",
-                    "leagueName": "Spanish LALIGA",
-                    "coverageType": "Final Game Highlight",
-                    "trackingName": "COM_SOC Highlight (Real Madrid hit four goals past Real Sociedad) 20261202 UK+Ire ONLY",
-                    "trackingId": "dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY"
-                  },
-                  "deviceRestrictions": {
-                    "type": "whitelist",
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ]
-                  },
-                  "duration": 121,
-                  "categories": [
-                    {
-                      "id": 142464,
-                      "description": "Real Madrid",
-                      "type": "team",
-                      "sportId": 600,
-                      "uid": "s:600~t:86",
-                      "team": {
-                        "id": 86,
-                        "description": "Real Madrid",
-                        "links": {
-                          "mobile": {
-                            "teams": {
-                              "href": "https://www.espn.com/soccer/club/_/id/86/real-madrid"
-                            }
-                          },
-                          "web": {
-                            "teams": {
-                              "href": "https://www.espn.com/soccer/club/_/id/86/real-madrid"
-                            }
-                          }
-                        }
-                      }
-                    },
-                    {
-                      "id": 142469,
-                      "description": "Real Sociedad",
-                      "type": "team",
-                      "sportId": 600,
-                      "uid": "s:600~t:89",
-                      "team": {
-                        "id": 89,
-                        "description": "Real Sociedad",
-                        "links": {
-                          "mobile": {
-                            "teams": {
-                              "href": "https://www.espn.com/soccer/club/_/id/89/real-sociedad"
-                            }
-                          },
-                          "web": {
-                            "teams": {
-                              "href": "https://www.espn.com/soccer/club/_/id/89/real-sociedad"
-                            }
-                          }
-                        }
-                      }
-                    },
-                    {
-                      "id": 81497,
-                      "description": "Soccer",
-                      "type": "league",
-                      "sportId": 600,
-                      "leagueId": 600,
-                      "uid": "s:600",
-                      "league": {
-                        "id": 600,
-                        "description": "Soccer",
-                        "links": {
-                          "mobile": {},
-                          "web": {}
-                        }
-                      }
-                    },
-                    {
-                      "id": 137787,
-                      "description": "Spanish LALIGA",
-                      "type": "league",
-                      "sportId": 600,
-                      "leagueId": 15,
-                      "uid": "s:600~l:740",
-                      "league": {
-                        "id": 740,
-                        "description": "Spanish LALIGA",
-                        "links": {
-                          "mobile": {},
-                          "web": {}
-                        }
-                      }
-                    },
-                    {
-                      "description": "Real Madrid @ Real Sociedad",
-                      "type": "event",
-                      "uid": "s:600~l:740~e:401882698"
-                    }
-                  ],
-                  "gameId": 401882698,
-                  "images": [
-                    {
-                      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY.jpg",
-                      "width": 576,
-                      "height": 324
-                    }
-                  ],
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY.jpg",
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/bb48efb0-7103-4676-9aab-3d813e263ae1"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50667329"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/bb48efb0-7103-4676-9aab-3d813e263ae1/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50667329/real-madrid-hit-four-goals-real-sociedad",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50667329"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/bb48efb0-7103-4676-9aab-3d813e263ae1/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50667329/real-madrid-hit-four-goals-real-sociedad"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1202/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/bb48efb0-7103-4676-9aab-3d813e263ae1/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50667329/real-madrid-hit-four-goals-real-sociedad"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1202/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY.mp4",
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1202/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1202/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1202/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY.mp4"
-                      },
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1202/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/2026/1202/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY/playlist.m3u8",
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/2026/1202/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY/playlist.m3u8"
-                        }
-                      }
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50667329/real-madrid-hit-four-goals-real-sociedad",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50667329/real-madrid-hit-four-goals-real-sociedad"
-                      }
-                    }
-                  },
-                  "geoRestrictions": {
-                    "type": "whitelist",
-                    "countries": [
-                      "UK",
-                      "GB",
-                      "IE"
-                    ]
-                  },
-                  "dataSourceIdentifier": "8a8f73974f9b6"
-                }
-              ]
-            }
-          ],
-          "odds": [
-            null
-          ],
-          "wasSuspended": false,
-          "playByPlayAvailable": true,
-          "playByPlayAthletes": true
-        }
-      ],
-      "status": {
-        "clock": 5400.0,
-        "displayClock": "90'+3'",
-        "period": 2,
-        "type": {
-          "id": "28",
-          "name": "STATUS_FULL_TIME",
-          "state": "post",
-          "completed": true,
-          "description": "Full Time",
-          "detail": "FT",
-          "shortDetail": "FT"
-        }
-      },
-      "venue": {
-        "displayName": "Reale Arena"
-      },
-      "links": [
-        {
-          "language": "en-US",
-          "rel": [
-            "summary",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/match/_/gameId/401882698/real-madrid-real-sociedad",
-          "text": "Summary",
-          "shortText": "Summary",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "highlights",
-            "desktop"
-          ],
-          "href": "https://www.espn.com/soccer/video/_/gameId/401882698",
-          "text": "Highlights",
-          "shortText": "Highlights",
-          "isExternal": false,
-          "isPremium": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "recap",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/report/_/gameId/401882698",
-          "text": "Report",
-          "shortText": "Report",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "team-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401882698/league/esp.1",
-          "text": "Team Stats",
-          "shortText": "Team Stats",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "player-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401882698/league/esp.1",
-          "text": "Player Stats",
-          "shortText": "Player Stats",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        }
-      ]
-    },
-    {
-      "id": "401882700",
-      "uid": "s:600~l:740~e:401882700",
-      "date": "2026-12-02T20:30Z",
-      "name": "Atlético Madrid at Barcelona",
-      "shortName": "ATM @ BAR",
-      "season": {
-        "year": 2026,
-        "type": 14357,
-        "slug": "2026-27-laliga"
-      },
-      "competitions": [
-        {
-          "id": "401882700",
-          "uid": "s:600~l:740~e:401882700~c:401882700",
-          "date": "2026-12-02T20:30Z",
-          "startDate": "2026-12-02T20:30Z",
-          "attendance": 57722,
-          "timeValid": true,
-          "recent": false,
-          "status": {
-            "clock": 5400.0,
-            "displayClock": "90'+7'",
-            "period": 2,
-            "type": {
-              "id": "28",
-              "name": "STATUS_FULL_TIME",
-              "state": "post",
-              "completed": true,
-              "description": "Full Time",
-              "detail": "FT",
-              "shortDetail": "FT"
-            }
-          },
-          "venue": {
-            "id": "1625",
-            "fullName": "Spotify Camp Nou",
-            "address": {
-              "city": "Barcelona",
-              "country": "Spain"
-            }
-          },
-          "format": {
-            "regulation": {
-              "periods": 2
-            }
-          },
-          "altGameNote": "LALIGA",
-          "notes": [],
-          "geoBroadcasts": [
-            {
-              "type": {
-                "id": "1",
-                "shortName": "TV"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "ESPN2",
-                "logo": "https://a.espncdn.com/guid/4bab8fd8-cd13-379f-9558-c3614851bf91/logos/default.png"
-              },
-              "lang": "en",
-              "region": "us"
-            },
-            {
-              "type": {
-                "id": "1",
-                "shortName": "TV"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "ESPN Deportes",
-                "logo": "https://a.espncdn.com/guid/58f5b8d0-704b-35dc-b6a6-b32e0e123050/logos/default.png",
-                "darkLogo": "https://a.espncdn.com/guid/58f5b8d0-704b-35dc-b6a6-b32e0e123050/logos/default-dark.png"
-              },
-              "lang": "en",
-              "region": "us"
-            },
-            {
-              "type": {
-                "id": "4",
-                "shortName": "STREAMING"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "ESPN+",
-                "logo": "https://a.espncdn.com/guid/322a7e47-3cdb-3b5c-ab1b-678e1f2c27e5/logos/default.png",
-                "darkLogo": "https://a.espncdn.com/guid/322a7e47-3cdb-3b5c-ab1b-678e1f2c27e5/logos/default-dark.png"
-              },
-              "lang": "en",
-              "region": "us"
-            }
-          ],
-          "broadcasts": [
-            {
-              "market": "national",
-              "names": [
-                "ESPN2",
-                "ESPN Deportes",
-                "ESPN+"
-              ]
-            }
-          ],
-          "broadcast": "",
-          "competitors": [
-            {
-              "id": "83",
-              "uid": "s:600~t:83",
-              "type": "team",
-              "order": 0,
-              "homeAway": "home",
-              "winner": true,
-              "advance": true,
-              "form": "WWWWW",
-              "score": "2",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "14-0-1",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "83",
-                "uid": "s:600~t:83",
-                "abbreviation": "BAR",
-                "displayName": "Barcelona",
-                "shortDisplayName": "Barcelona",
-                "name": "Barcelona",
-                "location": "Barcelona",
-                "color": "990000",
-                "alternateColor": "FCE38A",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/83/barcelona",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/83/barcelona",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:83&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/83/barcelona",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:83&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/83/barcelona",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:83&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "1625"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "10"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "5"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "1"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "56.9"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "11"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "7"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "2"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "13"
-                }
-              ]
-            },
-            {
-              "id": "1068",
-              "uid": "s:600~t:1068",
-              "type": "team",
-              "order": 1,
-              "homeAway": "away",
-              "winner": false,
-              "advance": false,
-              "form": "LWWWL",
-              "score": "1",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "11-1-3",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "1068",
-                "uid": "s:600~t:1068",
-                "abbreviation": "ATM",
-                "displayName": "Atlético Madrid",
-                "shortDisplayName": "Atlético",
-                "name": "Atlético Madrid",
-                "location": "Atlético Madrid",
-                "color": "ca3624",
-                "alternateColor": "000000",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/1068/atletico-madrid",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/1068/atletico-madrid",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:1068&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/1068/atletico-madrid",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:1068&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/1068/atletico-madrid",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:1068&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "10633"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "11"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "7"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "1"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "43.1"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "8"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "5"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "1"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "10"
-                }
-              ]
-            }
-          ],
-          "details": [
-            {
-              "type": {
-                "id": "98",
-                "text": "Penalty - Scored"
-              },
-              "clock": {
-                "value": 1606.0,
-                "displayValue": "27'"
-              },
-              "team": {
-                "id": "83"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": true,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "231050",
-                  "displayName": "Raphinha",
-                  "shortName": "Raphinha",
-                  "fullName": "Raphinha",
-                  "jersey": "11",
-                  "team": {
-                    "id": "83"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/231050/raphinha",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "F"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 1883.0,
-                "displayValue": "32'"
-              },
-              "team": {
-                "id": "83"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "362150",
-                  "displayName": "Lamine Yamal",
-                  "shortName": "L. Yamal",
-                  "fullName": "Lamine Yamal",
-                  "jersey": "10",
-                  "team": {
-                    "id": "83"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/362150/lamine-yamal",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "AM-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 2832.0,
-                "displayValue": "48'"
-              },
-              "team": {
-                "id": "83"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "312015",
-                  "displayName": "Gerard Martín",
-                  "shortName": "G. Martín",
-                  "fullName": "Gerard Martín",
-                  "jersey": "18",
-                  "team": {
-                    "id": "83"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/312015/gerard-martin",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "LB"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "70",
-                "text": "Goal"
-              },
-              "clock": {
-                "value": 2999.0,
-                "displayValue": "50'"
-              },
-              "team": {
-                "id": "83"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "362150",
-                  "displayName": "Lamine Yamal",
-                  "shortName": "L. Yamal",
-                  "fullName": "Lamine Yamal",
-                  "jersey": "10",
-                  "team": {
-                    "id": "83"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/362150/lamine-yamal",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "AM-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "70",
-                "text": "Goal"
-              },
-              "clock": {
-                "value": 5228.0,
-                "displayValue": "88'"
-              },
-              "team": {
-                "id": "1068"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "273499",
-                  "displayName": "Jonathan David",
-                  "shortName": "J. David",
-                  "fullName": "Jonathan David",
-                  "jersey": "15",
-                  "team": {
-                    "id": "1068"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/273499/jonathan-david",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "SUB"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 5383.0,
-                "displayValue": "90'"
-              },
-              "team": {
-                "id": "1068"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "328289",
-                  "displayName": "Arnau Ortiz",
-                  "shortName": "A. Ortiz",
-                  "fullName": "Arnau Ortiz",
-                  "jersey": "16",
-                  "team": {
-                    "id": "1068"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/328289/arnau-ortiz",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "SUB"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 5389.0,
-                "displayValue": "90'"
-              },
-              "team": {
-                "id": "83"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "368992",
-                  "displayName": "Pau Cubarsí",
-                  "shortName": "P. Cubarsí",
-                  "fullName": "Pau Cubarsí",
-                  "jersey": "5",
-                  "team": {
-                    "id": "83"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/368992/pau-cubarsi",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "CD-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 5400.0,
-                "displayValue": "90'+2'"
-              },
-              "team": {
-                "id": "83"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false
-            }
-          ],
-          "headlines": [
-            {
-              "description": "Barcelona extended their winning streak to seven matches with a hard-fought 2-1 win over Atlético Madrid to strengthen their grip at the top of the LaLiga standings.",
-              "type": "Recap",
-              "shortLinkText": "Barça extend winning streak to seven with 2-1 victory over Atlético",
-              "video": [
-                {
-                  "source": "espn",
-                  "id": 50668805,
-                  "headline": "Yamal and Raphinha give Barcelona win over Atlético Madrid",
-                  "premium": false,
-                  "tracking": {
-                    "sportName": "soccer",
-                    "leagueName": "Spanish LALIGA",
-                    "coverageType": "Final Game Highlight",
-                    "trackingName": "COM_SOC Highlight (Yamal and Raphinha give Barcelona win over Atlético Madrid) 2026/12/02 UK IRE",
-                    "trackingId": "dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE"
-                  },
-                  "deviceRestrictions": {
-                    "type": "whitelist",
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ]
-                  },
-                  "duration": 122,
-                  "categories": [
-                    {
-                      "id": 142480,
-                      "description": "Atlético Madrid",
-                      "type": "team",
-                      "sportId": 600,
-                      "uid": "s:600~t:1068",
-                      "team": {
-                        "id": 1068,
-                        "description": "Atlético Madrid",
-                        "links": {
-                          "mobile": {
-                            "teams": {
-                              "href": "https://www.espn.com/soccer/club/_/id/1068/atletico-madrid"
-                            }
-                          },
-                          "web": {
-                            "teams": {
-                              "href": "https://www.espn.com/soccer/club/_/id/1068/atletico-madrid"
-                            }
-                          }
-                        }
-                      }
-                    },
-                    {
-                      "id": 142473,
-                      "description": "Barcelona",
-                      "type": "team",
-                      "sportId": 600,
-                      "uid": "s:600~t:83",
-                      "team": {
-                        "id": 83,
-                        "description": "Barcelona",
-                        "links": {
-                          "mobile": {
-                            "teams": {
-                              "href": "https://www.espn.com/soccer/club/_/id/83/barcelona"
-                            }
-                          },
-                          "web": {
-                            "teams": {
-                              "href": "https://www.espn.com/soccer/club/_/id/83/barcelona"
-                            }
-                          }
-                        }
-                      }
-                    },
-                    {
-                      "id": 81497,
-                      "description": "Soccer",
-                      "type": "league",
-                      "sportId": 600,
-                      "leagueId": 600,
-                      "uid": "s:600",
-                      "league": {
-                        "id": 600,
-                        "description": "Soccer",
-                        "links": {
-                          "mobile": {},
-                          "web": {}
-                        }
-                      }
-                    },
-                    {
-                      "id": 137787,
-                      "description": "Spanish LALIGA",
-                      "type": "league",
-                      "sportId": 600,
-                      "leagueId": 15,
-                      "uid": "s:600~l:740",
-                      "league": {
-                        "id": 740,
-                        "description": "Spanish LALIGA",
-                        "links": {
-                          "mobile": {},
-                          "web": {}
-                        }
-                      }
-                    },
-                    {
-                      "description": "Atlético Madrid @ Barcelona",
-                      "type": "event",
-                      "uid": "s:600~l:740~e:401882700"
-                    }
-                  ],
-                  "gameId": 401882700,
-                  "images": [
-                    {
-                      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE.jpg",
-                      "width": 576,
-                      "height": 324
-                    }
-                  ],
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE.jpg",
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/3760302e-516a-4294-984c-dac36ac312a6"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50668805"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/3760302e-516a-4294-984c-dac36ac312a6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50668805/yamal-raphinha-give-barcelona-win-atletico-madrid",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50668805"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/3760302e-516a-4294-984c-dac36ac312a6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50668805/yamal-raphinha-give-barcelona-win-atletico-madrid"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1202/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/3760302e-516a-4294-984c-dac36ac312a6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50668805/yamal-raphinha-give-barcelona-win-atletico-madrid"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1202/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE.mp4",
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1202/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1202/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1202/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE.mp4"
-                      },
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1202/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/2026/1202/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/playlist.m3u8",
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/2026/1202/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/playlist.m3u8"
-                        }
-                      }
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50668805/yamal-raphinha-give-barcelona-win-atletico-madrid",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50668805/yamal-raphinha-give-barcelona-win-atletico-madrid"
-                      }
-                    }
-                  },
-                  "geoRestrictions": {
-                    "type": "whitelist",
-                    "countries": [
-                      "UK",
-                      "GB",
-                      "IE"
-                    ]
-                  },
-                  "dataSourceIdentifier": "7a11667cbe655"
-                }
-              ]
-            }
-          ],
-          "odds": [
-            null
-          ],
-          "wasSuspended": false,
-          "playByPlayAvailable": true,
-          "playByPlayAthletes": true
-        }
-      ],
-      "status": {
-        "clock": 5400.0,
-        "displayClock": "90'+7'",
-        "period": 2,
-        "type": {
-          "id": "28",
-          "name": "STATUS_FULL_TIME",
-          "state": "post",
-          "completed": true,
-          "description": "Full Time",
-          "detail": "FT",
-          "shortDetail": "FT"
-        }
-      },
-      "venue": {
-        "displayName": "Spotify Camp Nou"
-      },
-      "links": [
-        {
-          "language": "en-US",
-          "rel": [
-            "summary",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/match/_/gameId/401882700/atletico-madrid-barcelona",
-          "text": "Summary",
-          "shortText": "Summary",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "highlights",
-            "desktop"
-          ],
-          "href": "https://www.espn.com/soccer/video/_/gameId/401882700",
-          "text": "Highlights",
-          "shortText": "Highlights",
-          "isExternal": false,
-          "isPremium": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "recap",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/report/_/gameId/401882700",
-          "text": "Report",
-          "shortText": "Report",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "team-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401882700/league/esp.1",
-          "text": "Team Stats",
-          "shortText": "Team Stats",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "player-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401882700/league/esp.1",
-          "text": "Player Stats",
-          "shortText": "Player Stats",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        }
-      ]
-    },
-    {
       "id": "401882767",
       "uid": "s:600~l:740~e:401882767",
       "date": "2026-12-12T15:15Z",
@@ -2997,7 +833,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $44",
-              "numberAvailable": 145,
+              "numberAvailable": 153,
               "links": [
                 {
                   "href": "https://www.vividseats.com/real-sociedad-tickets-reale-arena-12-13-2026--sports-soccer/production/7236581?wsUser=717"
@@ -3275,7 +1111,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "DLLLL",
+              "form": "LDLLL",
               "score": "0",
               "records": [
                 {
@@ -3526,7 +1362,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "over",
@@ -3554,7 +1390,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "under",
@@ -3968,10 +1804,7 @@
                     "isPremium": false,
                     "isHidden": false
                   }
-                ],
-                "venue": {
-                  "id": "10630"
-                }
+                ]
               },
               "statistics": [],
               "leaders": [
@@ -4064,7 +1897,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "DWDLW",
+              "form": "WDWDL",
               "score": "0",
               "records": [
                 {
@@ -4661,7 +2494,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "DLLLW",
+              "form": "WLLLL",
               "score": "0",
               "records": [
                 {
@@ -4991,8 +2824,8 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "18",
-                      "value": 18.0,
+                      "displayValue": "19",
+                      "value": 19.0,
                       "athlete": {
                         "id": "231050",
                         "displayName": "Raphinha",
@@ -5031,8 +2864,8 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "18",
-                      "value": 18.0,
+                      "displayValue": "19",
+                      "value": 19.0,
                       "athlete": {
                         "id": "231050",
                         "displayName": "Raphinha",
@@ -5118,7 +2951,7 @@
                   },
                   "close": {
                     "line": "o4.5",
-                    "odds": "+115",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "over",
@@ -5146,7 +2979,7 @@
                   },
                   "close": {
                     "line": "u4.5",
-                    "odds": "-155",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "under",
@@ -5178,7 +3011,7 @@
                   },
                   "close": {
                     "line": "+2.5",
-                    "odds": "-135",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -5236,7 +3069,7 @@
                     "odds": "+1000"
                   },
                   "close": {
-                    "odds": "+1100",
+                    "odds": "+1000",
                     "link": {
                       "rel": [
                         "home",
@@ -5261,7 +3094,7 @@
                     "odds": "-650"
                   },
                   "close": {
-                    "odds": "-700",
+                    "odds": "-650",
                     "link": {
                       "rel": [
                         "away",
@@ -5307,7 +3140,7 @@
                   }
                 }
               },
-              "details": "BAR -700"
+              "details": "BAR -650"
             }
           ],
           "wasSuspended": false,
@@ -5981,14 +3814,14 @@
                     "odds": "+140"
                   },
                   "close": {
-                    "line": "-0.5",
-                    "odds": "+140",
+                    "line": "+0.5",
+                    "odds": "-220",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115528%3Foutcomes%3D0HC87486753N50_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115528%3Foutcomes%3D0HC87486753P50_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -5997,7 +3830,7 @@
                           "gameId": 401882771,
                           "betSide": "home",
                           "betType": "straight",
-                          "betDetails": "Spread:LEV-0.5"
+                          "betDetails": "Spread:LEV+0.5"
                         }
                       }
                     }
@@ -6009,14 +3842,14 @@
                     "odds": "-215"
                   },
                   "close": {
-                    "line": "+0.5",
-                    "odds": "-215",
+                    "line": "-0.5",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115528%3Foutcomes%3D0HC87486753P50_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115528%3Foutcomes%3D0HC87486753N50_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -6025,7 +3858,7 @@
                           "gameId": 401882771,
                           "betSide": "away",
                           "betType": "straight",
-                          "betDetails": "Spread:ALA+0.5"
+                          "betDetails": "Spread:ALA-0.5"
                         }
                       }
                     }
@@ -6040,7 +3873,7 @@
                     "odds": "+160"
                   },
                   "close": {
-                    "odds": "+155",
+                    "odds": "+160",
                     "link": {
                       "rel": [
                         "home",
@@ -6065,7 +3898,7 @@
                     "odds": "+165"
                   },
                   "close": {
-                    "odds": "+165",
+                    "odds": "+160",
                     "link": {
                       "rel": [
                         "away",
@@ -6111,7 +3944,7 @@
                   }
                 }
               },
-              "details": "LEV +155"
+              "details": "LEV +160"
             }
           ],
           "wasSuspended": false,
@@ -6699,7 +4532,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 220,
+                "moneyLine": 215,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -6726,7 +4559,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "over",
@@ -6814,7 +4647,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-225",
+                    "odds": "-215",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6844,7 +4677,7 @@
                     "odds": "+165"
                   },
                   "close": {
-                    "odds": "+160",
+                    "odds": "+155",
                     "link": {
                       "rel": [
                         "home",
@@ -6869,7 +4702,7 @@
                     "odds": "+165"
                   },
                   "close": {
-                    "odds": "+170",
+                    "odds": "+175",
                     "link": {
                       "rel": [
                         "away",
@@ -6894,7 +4727,7 @@
                     "odds": "+220"
                   },
                   "close": {
-                    "odds": "+220",
+                    "odds": "+215",
                     "link": {
                       "rel": [
                         "draw",
@@ -6915,7 +4748,7 @@
                   }
                 }
               },
-              "details": "ESP +160"
+              "details": "ESP +155"
             }
           ],
           "wasSuspended": false,
@@ -7170,7 +5003,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "3468"
+                  "id": "6987"
                 }
               },
               "statistics": [],
@@ -7264,7 +5097,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "WDDLW",
+              "form": "DWDDL",
               "score": "0",
               "records": [
                 {
@@ -7503,7 +5336,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 230,
+                "moneyLine": 235,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -7530,7 +5363,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "over",
@@ -7590,7 +5423,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-160",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -7618,7 +5451,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -7648,7 +5481,7 @@
                     "odds": "+225"
                   },
                   "close": {
-                    "odds": "+225",
+                    "odds": "+230",
                     "link": {
                       "rel": [
                         "home",
@@ -7698,7 +5531,7 @@
                     "odds": "+230"
                   },
                   "close": {
-                    "odds": "+230",
+                    "odds": "+235",
                     "link": {
                       "rel": [
                         "draw",
@@ -8292,7 +6125,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 230,
+                "moneyLine": 235,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -8379,7 +6212,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-175",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -8437,7 +6270,7 @@
                     "odds": "+225"
                   },
                   "close": {
-                    "odds": "+205",
+                    "odds": "+215",
                     "link": {
                       "rel": [
                         "home",
@@ -8462,7 +6295,7 @@
                     "odds": "+115"
                   },
                   "close": {
-                    "odds": "+125",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "away",
@@ -8487,7 +6320,7 @@
                     "odds": "+230"
                   },
                   "close": {
-                    "odds": "+230",
+                    "odds": "+235",
                     "link": {
                       "rel": [
                         "draw",
@@ -8508,7 +6341,7 @@
                   }
                 }
               },
-              "details": "ATH +125"
+              "details": "ATH +120"
             }
           ],
           "wasSuspended": false,
@@ -8969,7 +6802,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "10643"
+                  "id": "10068"
                 }
               },
               "statistics": [],
@@ -9108,7 +6941,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-140",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "over",
@@ -9136,7 +6969,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "+105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "under",
@@ -9168,7 +7001,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-120",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -9566,7 +7399,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "10633"
+                  "id": "7405"
                 }
               },
               "statistics": [],
@@ -9660,7 +7493,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "DWWLW",
+              "form": "WDWWL",
               "score": "0",
               "records": [
                 {
@@ -11003,7 +8836,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $107",
-              "numberAvailable": 199,
+              "numberAvailable": 194,
               "links": [
                 {
                   "href": "https://www.vividseats.com/sevilla-fc-tickets-estadio-ramon-sanchez-pizjuan-12-6-2026--sports-soccer/production/7236563?wsUser=717"
@@ -11075,7 +8908,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "WDDLW",
+              "form": "DWDDL",
               "score": "0",
               "records": [
                 {
@@ -11281,7 +9114,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "DLLLW",
+              "form": "WLLLL",
               "score": "0",
               "records": [
                 {
@@ -12454,7 +10287,7 @@
                     "odds": "-125"
                   },
                   "close": {
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "home",
@@ -12479,7 +10312,7 @@
                     "odds": "+300"
                   },
                   "close": {
-                    "odds": "+350",
+                    "odds": "+330",
                     "link": {
                       "rel": [
                         "away",
@@ -12525,7 +10358,7 @@
                   }
                 }
               },
-              "details": "RAY -130"
+              "details": "RAY -125"
             }
           ],
           "wasSuspended": false,
@@ -12780,7 +10613,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "10643"
+                  "id": "10068"
                 }
               },
               "statistics": [],
@@ -13113,7 +10946,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 275,
+                "moneyLine": 270,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -13200,7 +11033,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+120",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -13228,7 +11061,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-165",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -13258,7 +11091,7 @@
                     "odds": "+135"
                   },
                   "close": {
-                    "odds": "+130",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "home",
@@ -13283,7 +11116,7 @@
                     "odds": "+180"
                   },
                   "close": {
-                    "odds": "+190",
+                    "odds": "+180",
                     "link": {
                       "rel": [
                         "away",
@@ -13308,7 +11141,7 @@
                     "odds": "+255"
                   },
                   "close": {
-                    "odds": "+275",
+                    "odds": "+270",
                     "link": {
                       "rel": [
                         "draw",
@@ -13329,7 +11162,7 @@
                   }
                 }
               },
-              "details": "RAC +130"
+              "details": "RAC +135"
             }
           ],
           "wasSuspended": false,
@@ -13472,7 +11305,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "DWDLW",
+              "form": "WDWDL",
               "score": "0",
               "records": [
                 {
@@ -13790,7 +11623,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "3468"
+                  "id": "6987"
                 }
               },
               "statistics": [],
@@ -13917,7 +11750,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 250,
+                "moneyLine": 245,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -13944,7 +11777,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "over",
@@ -13972,7 +11805,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-140",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "under",
@@ -14004,7 +11837,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -14032,7 +11865,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-140",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -14062,7 +11895,7 @@
                     "odds": "+105"
                   },
                   "close": {
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "home",
@@ -14087,7 +11920,7 @@
                     "odds": "+235"
                   },
                   "close": {
-                    "odds": "+250",
+                    "odds": "+260",
                     "link": {
                       "rel": [
                         "away",
@@ -14112,7 +11945,7 @@
                     "odds": "+255"
                   },
                   "close": {
-                    "odds": "+250",
+                    "odds": "+245",
                     "link": {
                       "rel": [
                         "draw",
@@ -14133,7 +11966,7 @@
                   }
                 }
               },
-              "details": "OSA +105"
+              "details": "OSA +110"
             }
           ],
           "wasSuspended": false,
@@ -14290,7 +12123,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "DLLLL",
+              "form": "LDLLL",
               "score": "0",
               "records": [
                 {
@@ -14496,7 +12329,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "DWWLW",
+              "form": "WDWWL",
               "score": "0",
               "records": [
                 {
@@ -14747,7 +12580,7 @@
                   },
                   "close": {
                     "line": "o1.5",
-                    "odds": "-180",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "over",
@@ -14775,7 +12608,7 @@
                   },
                   "close": {
                     "line": "u1.5",
-                    "odds": "+140",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "under",
@@ -14807,7 +12640,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+130",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -14835,7 +12668,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-190",
+                    "odds": "-195",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -14865,7 +12698,7 @@
                     "odds": "+135"
                   },
                   "close": {
-                    "odds": "+145",
+                    "odds": "+155",
                     "link": {
                       "rel": [
                         "home",
@@ -14936,7 +12769,7 @@
                   }
                 }
               },
-              "details": "GET +145"
+              "details": "GET +155"
             }
           ],
           "wasSuspended": false,
@@ -15203,8 +13036,8 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "18",
-                      "value": 18.0,
+                      "displayValue": "19",
+                      "value": 19.0,
                       "athlete": {
                         "id": "231050",
                         "displayName": "Raphinha",
@@ -15243,8 +13076,8 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "18",
-                      "value": 18.0,
+                      "displayValue": "19",
+                      "value": 19.0,
                       "athlete": {
                         "id": "231050",
                         "displayName": "Raphinha",
@@ -15488,7 +13321,7 @@
           "details": [],
           "odds": [
             {
-              "overUnder": 4.5,
+              "overUnder": 3.5,
               "link": {
                 "language": "en-US",
                 "rel": [
@@ -15509,7 +13342,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 900,
+                "moneyLine": 850,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -15535,14 +13368,14 @@
                     "odds": "+110"
                   },
                   "close": {
-                    "line": "o4.5",
-                    "odds": "+130",
+                    "line": "o3.5",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "over",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35092368%3Foutcomes%3D0OU87429270O450_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35092368%3Foutcomes%3D0OU87429270O350_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -15551,7 +13384,7 @@
                           "gameId": 401882783,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:4.5"
+                          "betDetails": "Over:3.5"
                         }
                       }
                     }
@@ -15563,14 +13396,14 @@
                     "odds": "-150"
                   },
                   "close": {
-                    "line": "u4.5",
-                    "odds": "-165",
+                    "line": "u3.5",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "under",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35092368%3Foutcomes%3D0OU87429270U450_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35092368%3Foutcomes%3D0OU87429270U350_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -15579,7 +13412,7 @@
                           "gameId": 401882783,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:4.5"
+                          "betDetails": "Under:3.5"
                         }
                       }
                     }
@@ -15596,7 +13429,7 @@
                   },
                   "close": {
                     "line": "-2.5",
-                    "odds": "-105",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -15624,7 +13457,7 @@
                   },
                   "close": {
                     "line": "+2.5",
-                    "odds": "-135",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -15654,7 +13487,7 @@
                     "odds": "-1100"
                   },
                   "close": {
-                    "odds": "-700",
+                    "odds": "-650",
                     "link": {
                       "rel": [
                         "home",
@@ -15679,7 +13512,7 @@
                     "odds": "+1500"
                   },
                   "close": {
-                    "odds": "+1300",
+                    "odds": "+1200",
                     "link": {
                       "rel": [
                         "away",
@@ -15704,7 +13537,7 @@
                     "odds": "+1000"
                   },
                   "close": {
-                    "odds": "+900",
+                    "odds": "+850",
                     "link": {
                       "rel": [
                         "draw",
@@ -15725,7 +13558,7 @@
                   }
                 }
               },
-              "details": "BAR -700"
+              "details": "BAR -650"
             }
           ],
           "wasSuspended": false,
@@ -15980,7 +13813,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "10633"
+                  "id": "7405"
                 }
               },
               "statistics": [],
@@ -16298,7 +14131,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 320,
+                "moneyLine": 340,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -16353,7 +14186,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-165",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "under",
@@ -16413,7 +14246,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+115",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -16468,7 +14301,7 @@
                     "odds": "+360"
                   },
                   "close": {
-                    "odds": "+360",
+                    "odds": "+380",
                     "link": {
                       "rel": [
                         "away",
@@ -16493,7 +14326,7 @@
                     "odds": "+320"
                   },
                   "close": {
-                    "odds": "+320",
+                    "odds": "+340",
                     "link": {
                       "rel": [
                         "draw",
@@ -16973,10 +14806,7 @@
                     "isPremium": false,
                     "isHidden": false
                   }
-                ],
-                "venue": {
-                  "id": "10630"
-                }
+                ]
               },
               "statistics": [],
               "leaders": [
@@ -17087,7 +14917,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 350,
+                "moneyLine": 360,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -17142,7 +14972,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-155",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "under",
@@ -17174,7 +15004,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+125",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -17202,7 +15032,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-185",
+                    "odds": "-190",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -17232,7 +15062,7 @@
                     "odds": "+360"
                   },
                   "close": {
-                    "odds": "+380",
+                    "odds": "+400",
                     "link": {
                       "rel": [
                         "home",
@@ -17257,7 +15087,7 @@
                     "odds": "-160"
                   },
                   "close": {
-                    "odds": "-165",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "away",
@@ -17282,7 +15112,7 @@
                     "odds": "+320"
                   },
                   "close": {
-                    "odds": "+350",
+                    "odds": "+360",
                     "link": {
                       "rel": [
                         "draw",
@@ -17303,7 +15133,7 @@
                   }
                 }
               },
-              "details": "RMA -165"
+              "details": "RMA -175"
             }
           ],
           "wasSuspended": false,

@@ -398,10 +398,7 @@
                     "isPremium": false,
                     "isHidden": false
                   }
-                ],
-                "venue": {
-                  "id": "1810"
-                }
+                ]
               },
               "statistics": [],
               "leaders": [
@@ -599,7 +596,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-180",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -627,7 +624,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+125",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -2364,7 +2361,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $133",
-              "numberAvailable": 898,
+              "numberAvailable": 891,
               "links": [
                 {
                   "href": "https://www.vividseats.com/champions-league-tickets-allianz-arena-12-8-2026--sports-soccer/production/7514978?wsUser=717"
@@ -2528,7 +2525,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "1935"
+                  "id": "10297"
                 }
               },
               "statistics": [],
@@ -2988,7 +2985,7 @@
                     "odds": "-650"
                   },
                   "close": {
-                    "odds": "-650",
+                    "odds": "-600",
                     "link": {
                       "rel": [
                         "home",
@@ -3013,7 +3010,7 @@
                     "odds": "+1100"
                   },
                   "close": {
-                    "odds": "+1200",
+                    "odds": "+1100",
                     "link": {
                       "rel": [
                         "away",
@@ -3059,7 +3056,7 @@
                   }
                 }
               },
-              "details": "MUN -650"
+              "details": "MUN -600"
             }
           ],
           "wasSuspended": false,
@@ -3144,7 +3141,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $540",
-              "numberAvailable": 650,
+              "numberAvailable": 642,
               "links": [
                 {
                   "href": "https://www.vividseats.com/champions-league-tickets-spotify-camp-nou-12-8-2026--sports-soccer/production/7505325?wsUser=717"
@@ -3514,7 +3511,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "4036"
+                  "id": "1279"
                 }
               },
               "statistics": [],
@@ -3713,7 +3710,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-145",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -3741,7 +3738,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+100",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -3771,7 +3768,7 @@
                     "odds": "-130"
                   },
                   "close": {
-                    "odds": "-130",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "home",
@@ -3796,7 +3793,7 @@
                     "odds": "+250"
                   },
                   "close": {
-                    "odds": "+265",
+                    "odds": "+245",
                     "link": {
                       "rel": [
                         "away",
@@ -3842,7 +3839,7 @@
                   }
                 }
               },
-              "details": "BAR -130"
+              "details": "BAR -120"
             }
           ],
           "wasSuspended": false,
@@ -3926,8 +3923,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $169",
-              "numberAvailable": 1333,
+              "summary": "Tickets as low as $168",
+              "numberAvailable": 1370,
               "links": [
                 {
                   "href": "https://www.vividseats.com/champions-league-tickets-villa-park-12-8-2026--sports-soccer/production/7514965?wsUser=717"
@@ -4297,7 +4294,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "2271"
+                  "id": "3555"
                 }
               },
               "statistics": [],
@@ -4496,7 +4493,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-115",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -4524,7 +4521,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-125",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -4860,7 +4857,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "10717"
+                  "id": "9651"
                 }
               },
               "statistics": [],
@@ -5064,10 +5061,7 @@
                     "isPremium": false,
                     "isHidden": false
                   }
-                ],
-                "venue": {
-                  "id": "600"
-                }
+                ]
               },
               "statistics": [],
               "leaders": [
@@ -7805,7 +7799,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $105",
-              "numberAvailable": 57,
+              "numberAvailable": 52,
               "links": [
                 {
                   "href": "https://www.vividseats.com/champions-league-tickets-mhp-arena-12-9-2026--sports-soccer/production/7510962?wsUser=717"
@@ -8173,10 +8167,7 @@
                     "isPremium": false,
                     "isHidden": false
                   }
-                ],
-                "venue": {
-                  "id": "4947"
-                }
+                ]
               },
               "statistics": [],
               "leaders": [
@@ -8588,7 +8579,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $545",
-              "numberAvailable": 18,
+              "numberAvailable": 22,
               "links": [
                 {
                   "href": "https://www.vividseats.com/champions-league-tickets-philips-stadion-12-9-2026--sports-soccer/production/7515041?wsUser=717"
@@ -8960,7 +8951,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "10633"
+                  "id": "7405"
                 }
               },
               "statistics": [],
@@ -9372,8 +9363,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $1,150",
-              "numberAvailable": 513,
+              "summary": "Tickets as low as $863",
+              "numberAvailable": 667,
               "links": [
                 {
                   "href": "https://www.vividseats.com/champions-league-tickets-emirates-stadium-12-9-2026--sports-soccer/production/7496728?wsUser=717"
@@ -9741,10 +9732,7 @@
                     "isPremium": false,
                     "isHidden": false
                   }
-                ],
-                "venue": {
-                  "id": "10630"
-                }
+                ]
               },
               "statistics": [],
               "leaders": [
@@ -10510,10 +10498,7 @@
                     "isPremium": false,
                     "isHidden": false
                   }
-                ],
-                "venue": {
-                  "id": "26"
-                }
+                ]
               },
               "statistics": [],
               "leaders": [
@@ -10924,8 +10909,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $253",
-              "numberAvailable": 425,
+              "summary": "Tickets as low as $249",
+              "numberAvailable": 414,
               "links": [
                 {
                   "href": "https://www.vividseats.com/champions-league-tickets-anfield-stadium-12-9-2026--sports-soccer/production/7505279?wsUser=717"
@@ -11522,7 +11507,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-170",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -11552,7 +11537,7 @@
                     "odds": "-210"
                   },
                   "close": {
-                    "odds": "-205",
+                    "odds": "-200",
                     "link": {
                       "rel": [
                         "home",
@@ -11623,7 +11608,7 @@
                   }
                 }
               },
-              "details": "LIV -205"
+              "details": "LIV -200"
             }
           ],
           "wasSuspended": false,
@@ -12476,8 +12461,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $112",
-              "numberAvailable": 3808,
+              "summary": "Tickets as low as $106",
+              "numberAvailable": 3854,
               "links": [
                 {
                   "href": "https://www.vividseats.com/champions-league-tickets-old-trafford-football-ground-12-8-2026--sports-soccer/production/7505341?wsUser=717"
@@ -12641,7 +12626,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "250"
+                  "id": "11120"
                 }
               },
               "statistics": [],
@@ -12845,10 +12830,7 @@
                     "isPremium": false,
                     "isHidden": false
                   }
-                ],
-                "venue": {
-                  "id": "4237"
-                }
+                ]
               },
               "statistics": [],
               "leaders": [
@@ -12959,7 +12941,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 320,
+                "moneyLine": 310,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -13046,7 +13028,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -13074,7 +13056,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-125",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -13104,7 +13086,7 @@
                     "odds": "-140"
                   },
                   "close": {
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "home",
@@ -13129,7 +13111,7 @@
                     "odds": "+285"
                   },
                   "close": {
-                    "odds": "+225",
+                    "odds": "+215",
                     "link": {
                       "rel": [
                         "away",
@@ -13154,7 +13136,7 @@
                     "odds": "+340"
                   },
                   "close": {
-                    "odds": "+320",
+                    "odds": "+310",
                     "link": {
                       "rel": [
                         "draw",
@@ -13175,7 +13157,7 @@
                   }
                 }
               },
-              "details": "MAN -105"
+              "details": "MAN +100"
             }
           ],
           "wasSuspended": false,
