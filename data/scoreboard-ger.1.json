@@ -8884,7 +8884,7 @@
           "startDate": "2026-12-05T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
             "clock": 0.0,
             "displayClock": "0'",
@@ -9062,7 +9062,53 @@
                   "id": "4305"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -9268,7 +9314,53 @@
                   "id": "10662"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -9392,7 +9484,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 230,
+                "moneyLine": 235,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -9419,7 +9511,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-120",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "over",
@@ -9447,7 +9539,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "under",
@@ -9537,7 +9629,7 @@
                     "odds": "+145"
                   },
                   "close": {
-                    "odds": "+140",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "home",
@@ -9562,7 +9654,7 @@
                     "odds": "+160"
                   },
                   "close": {
-                    "odds": "+180",
+                    "odds": "+190",
                     "link": {
                       "rel": [
                         "away",
@@ -9587,7 +9679,7 @@
                     "odds": "+230"
                   },
                   "close": {
-                    "odds": "+230",
+                    "odds": "+235",
                     "link": {
                       "rel": [
                         "draw",
@@ -9608,7 +9700,7 @@
                   }
                 }
               },
-              "details": "FCU +140"
+              "details": "FCU +130"
             }
           ],
           "wasSuspended": false,
@@ -9668,7 +9760,7 @@
           "startDate": "2026-12-05T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
             "clock": 0.0,
             "displayClock": "0'",
@@ -9846,7 +9938,53 @@
                   "id": "9608"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -10052,7 +10190,53 @@
                   "id": "3857"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -10161,7 +10345,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 280,
+                "moneyLine": 275,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -10188,7 +10372,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+105",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "over",
@@ -10216,7 +10400,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-135",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "under",
@@ -10331,7 +10515,7 @@
                     "odds": "+180"
                   },
                   "close": {
-                    "odds": "+225",
+                    "odds": "+230",
                     "link": {
                       "rel": [
                         "away",
@@ -10356,7 +10540,7 @@
                     "odds": "+285"
                   },
                   "close": {
-                    "odds": "+280",
+                    "odds": "+275",
                     "link": {
                       "rel": [
                         "draw",
@@ -10930,7 +11114,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 280,
+                "moneyLine": 285,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -10957,7 +11141,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+100",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "over",
@@ -10985,7 +11169,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-130",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "under",
@@ -11017,7 +11201,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+100",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -11045,7 +11229,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -11075,7 +11259,7 @@
                     "odds": "+100"
                   },
                   "close": {
-                    "odds": "+105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "home",
@@ -11100,7 +11284,7 @@
                     "odds": "+195"
                   },
                   "close": {
-                    "odds": "+205",
+                    "odds": "+215",
                     "link": {
                       "rel": [
                         "away",
@@ -11125,7 +11309,7 @@
                     "odds": "+275"
                   },
                   "close": {
-                    "odds": "+280",
+                    "odds": "+285",
                     "link": {
                       "rel": [
                         "draw",
@@ -11146,7 +11330,7 @@
                   }
                 }
               },
-              "details": "SGE +105"
+              "details": "SGE +100"
             }
           ],
           "wasSuspended": false,
@@ -11206,7 +11390,7 @@
           "startDate": "2026-12-05T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
             "clock": 0.0,
             "displayClock": "0'",
@@ -11384,7 +11568,53 @@
                   "id": "8842"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -11590,7 +11820,53 @@
                   "id": "3697"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -11699,7 +11975,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 290,
+                "moneyLine": 280,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -11726,7 +12002,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+130",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "over",
@@ -11814,7 +12090,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -11844,7 +12120,7 @@
                     "odds": "+105"
                   },
                   "close": {
-                    "odds": "-125",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "home",
@@ -11869,7 +12145,7 @@
                     "odds": "+195"
                   },
                   "close": {
-                    "odds": "+265",
+                    "odds": "+270",
                     "link": {
                       "rel": [
                         "away",
@@ -11894,7 +12170,7 @@
                     "odds": "+265"
                   },
                   "close": {
-                    "odds": "+290",
+                    "odds": "+280",
                     "link": {
                       "rel": [
                         "draw",
@@ -11915,7 +12191,7 @@
                   }
                 }
               },
-              "details": "SCF -125"
+              "details": "SCF -120"
             }
           ],
           "wasSuspended": false,
@@ -11975,7 +12251,7 @@
           "startDate": "2026-12-05T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
             "clock": 0.0,
             "displayClock": "0'",
@@ -12153,7 +12429,53 @@
                   "id": "112"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -12359,7 +12681,53 @@
                   "id": "1541"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -12470,7 +12838,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 500,
+                "moneyLine": 425,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -12497,7 +12865,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-135",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "over",
@@ -12525,7 +12893,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "+105",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "under",
@@ -12557,7 +12925,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-140",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -12585,7 +12953,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "+100",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -12615,7 +12983,7 @@
                     "odds": "-390"
                   },
                   "close": {
-                    "odds": "-360",
+                    "odds": "-290",
                     "link": {
                       "rel": [
                         "home",
@@ -12640,7 +13008,7 @@
                     "odds": "+650"
                   },
                   "close": {
-                    "odds": "+650",
+                    "odds": "+550",
                     "link": {
                       "rel": [
                         "away",
@@ -12665,7 +13033,7 @@
                     "odds": "+475"
                   },
                   "close": {
-                    "odds": "+500",
+                    "odds": "+425",
                     "link": {
                       "rel": [
                         "draw",
@@ -12686,7 +13054,7 @@
                   }
                 }
               },
-              "details": "B04 -360"
+              "details": "B04 -290"
             }
           ],
           "wasSuspended": false,
@@ -12746,7 +13114,7 @@
           "startDate": "2026-12-05T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
             "clock": 0.0,
             "displayClock": "0'",
@@ -12924,7 +13292,53 @@
                   "id": "4237"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -13130,7 +13544,53 @@
                   "id": "4450"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -13239,7 +13699,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 360,
+                "moneyLine": 300,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -13266,7 +13726,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-125",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "over",
@@ -13294,7 +13754,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "+100",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "under",
@@ -13325,14 +13785,14 @@
                     "odds": "+125"
                   },
                   "close": {
-                    "line": "-1.5",
-                    "odds": "+125",
+                    "line": "-0.5",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35077260%3Foutcomes%3D0HC87390537N150_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35077260%3Foutcomes%3D0HC87390537N50_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -13341,7 +13801,7 @@
                           "gameId": 401884717,
                           "betSide": "home",
                           "betType": "straight",
-                          "betDetails": "Spread:RBL-1.5"
+                          "betDetails": "Spread:RBL-0.5"
                         }
                       }
                     }
@@ -13353,14 +13813,14 @@
                     "odds": "-195"
                   },
                   "close": {
-                    "line": "+1.5",
-                    "odds": "-175",
+                    "line": "+0.5",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35077260%3Foutcomes%3D0HC87390537P150_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35077260%3Foutcomes%3D0HC87390537P50_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -13369,7 +13829,7 @@
                           "gameId": 401884717,
                           "betSide": "away",
                           "betType": "straight",
-                          "betDetails": "Spread:M05+1.5"
+                          "betDetails": "Spread:M05+0.5"
                         }
                       }
                     }
@@ -13384,7 +13844,7 @@
                     "odds": "-190"
                   },
                   "close": {
-                    "odds": "-190",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "home",
@@ -13409,7 +13869,7 @@
                     "odds": "+350"
                   },
                   "close": {
-                    "odds": "+390",
+                    "odds": "+285",
                     "link": {
                       "rel": [
                         "away",
@@ -13434,7 +13894,7 @@
                     "odds": "+340"
                   },
                   "close": {
-                    "odds": "+360",
+                    "odds": "+300",
                     "link": {
                       "rel": [
                         "draw",
@@ -13455,7 +13915,7 @@
                   }
                 }
               },
-              "details": "RBL -190"
+              "details": "RBL -135"
             }
           ],
           "wasSuspended": false,
