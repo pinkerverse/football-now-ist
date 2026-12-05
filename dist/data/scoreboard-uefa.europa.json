@@ -2389,7 +2389,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "DWWWW",
+              "form": "LDWWW",
               "score": "0",
               "records": [
                 {
@@ -3924,7 +3924,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "LLLLW",
+              "form": "LLLLL",
               "score": "0",
               "records": [
                 {
@@ -4690,7 +4690,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "WLWWW",
+              "form": "WWLWW",
               "score": "0",
               "records": [
                 {
@@ -5463,7 +5463,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "LWWWW",
+              "form": "DLWWW",
               "score": "0",
               "records": [
                 {
@@ -7001,7 +7001,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "DWWWL",
+              "form": "LDWWW",
               "score": "0",
               "records": [
                 {
@@ -7433,7 +7433,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 390,
+                "moneyLine": 400,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -7488,7 +7488,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-160",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "under",
@@ -7520,7 +7520,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+105",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -7548,7 +7548,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-155",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -7578,7 +7578,7 @@
                     "odds": "-220"
                   },
                   "close": {
-                    "odds": "-225",
+                    "odds": "-250",
                     "link": {
                       "rel": [
                         "home",
@@ -7603,7 +7603,7 @@
                     "odds": "+500"
                   },
                   "close": {
-                    "odds": "+500",
+                    "odds": "+600",
                     "link": {
                       "rel": [
                         "away",
@@ -7628,7 +7628,7 @@
                     "odds": "+370"
                   },
                   "close": {
-                    "odds": "+390",
+                    "odds": "+400",
                     "link": {
                       "rel": [
                         "draw",
@@ -7649,7 +7649,7 @@
                   }
                 }
               },
-              "details": "AZ -225"
+              "details": "AZ -250"
             }
           ],
           "wasSuspended": false,
@@ -7978,7 +7978,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "LLLLW",
+              "form": "LLLLL",
               "score": "0",
               "records": [
                 {
@@ -8746,7 +8746,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "DLWLL",
+              "form": "DLLWL",
               "score": "0",
               "records": [
                 {
@@ -8856,7 +8856,10 @@
                     "isPremium": false,
                     "isHidden": false
                   }
-                ]
+                ],
+                "venue": {
+                  "id": "135"
+                }
               },
               "statistics": [],
               "leaders": [
@@ -10278,7 +10281,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "DLWWW",
+              "form": "WWLWW",
               "score": "0",
               "records": [
                 {
@@ -11813,7 +11816,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "LWLWW",
+              "form": "WLWLW",
               "score": "0",
               "records": [
                 {
@@ -13347,7 +13350,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "LWLWD",
+              "form": "DLWLW",
               "score": "0",
               "records": [
                 {
