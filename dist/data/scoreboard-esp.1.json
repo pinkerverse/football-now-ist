@@ -10181,7 +10181,7 @@
           "startDate": "2026-12-05T17:30Z",
           "attendance": 17577,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",
@@ -11786,7 +11786,7 @@
           "startDate": "2026-12-05T15:15Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+8'",
@@ -13801,7 +13801,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 250,
+                "moneyLine": 245,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -13916,7 +13916,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -13971,7 +13971,7 @@
                     "odds": "+235"
                   },
                   "close": {
-                    "odds": "+275",
+                    "odds": "+285",
                     "link": {
                       "rel": [
                         "away",
@@ -13996,7 +13996,7 @@
                     "odds": "+255"
                   },
                   "close": {
-                    "odds": "+250",
+                    "odds": "+245",
                     "link": {
                       "rel": [
                         "draw",
@@ -14719,7 +14719,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-210",
+                    "odds": "-215",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -14878,7 +14878,7 @@
           "uid": "s:600~l:740~e:401882783~c:401882783",
           "date": "2026-12-05T20:00Z",
           "startDate": "2026-12-05T20:00Z",
-          "attendance": 0,
+          "attendance": 54176,
           "timeValid": true,
           "recent": true,
           "status": {
@@ -15786,6 +15786,194 @@
               ]
             }
           ],
+          "headlines": [
+            {
+              "description": "Raphinha reached 100 goals for Barcelona after scoring twice as Barcelona beat Celta Vigo 4-1 to extend their advantage at the top of LaLiga.",
+              "type": "Recap",
+              "shortLinkText": "Raphinha reaches 100 Barcelona goals to lead emphatic win without Yamal",
+              "video": [
+                {
+                  "source": "espn",
+                  "id": 50696213,
+                  "headline": "Gordon stunner and Raphinha double as Barcelona hit four vs. Celta Vigo",
+                  "premium": false,
+                  "tracking": {
+                    "sportName": "soccer",
+                    "leagueName": "Spanish LALIGA",
+                    "coverageType": "Final Game Highlight",
+                    "trackingName": "COM_SOC Highlights (Gordon stunner and Raphinha double as Barcelona hit four vs. Celta Vigo) 26/12/05",
+                    "trackingId": "dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo"
+                  },
+                  "deviceRestrictions": {
+                    "type": "whitelist",
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ]
+                  },
+                  "duration": 104,
+                  "categories": [
+                    {
+                      "id": 142473,
+                      "description": "Barcelona",
+                      "type": "team",
+                      "sportId": 600,
+                      "uid": "s:600~t:83",
+                      "team": {
+                        "id": 83,
+                        "description": "Barcelona",
+                        "links": {
+                          "mobile": {
+                            "teams": {
+                              "href": "https://www.espn.com/soccer/club/_/id/83/barcelona"
+                            }
+                          },
+                          "web": {
+                            "teams": {
+                              "href": "https://www.espn.com/soccer/club/_/id/83/barcelona"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": 142466,
+                      "description": "Celta Vigo",
+                      "type": "team",
+                      "sportId": 600,
+                      "uid": "s:600~t:85",
+                      "team": {
+                        "id": 85,
+                        "description": "Celta Vigo",
+                        "links": {
+                          "mobile": {
+                            "teams": {
+                              "href": "https://www.espn.com/soccer/club/_/id/85/celta-vigo"
+                            }
+                          },
+                          "web": {
+                            "teams": {
+                              "href": "https://www.espn.com/soccer/club/_/id/85/celta-vigo"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": 81497,
+                      "description": "Soccer",
+                      "type": "league",
+                      "sportId": 600,
+                      "leagueId": 600,
+                      "uid": "s:600",
+                      "league": {
+                        "id": 600,
+                        "description": "Soccer",
+                        "links": {
+                          "mobile": {},
+                          "web": {}
+                        }
+                      }
+                    },
+                    {
+                      "id": 137787,
+                      "description": "Spanish LALIGA",
+                      "type": "league",
+                      "sportId": 600,
+                      "leagueId": 15,
+                      "uid": "s:600~l:740",
+                      "league": {
+                        "id": 740,
+                        "description": "Spanish LALIGA",
+                        "links": {
+                          "mobile": {},
+                          "web": {}
+                        }
+                      }
+                    },
+                    {
+                      "description": "Celta Vigo @ Barcelona",
+                      "type": "event",
+                      "uid": "s:600~l:740~e:401882783"
+                    }
+                  ],
+                  "gameId": 401882783,
+                  "images": [
+                    {
+                      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo.jpg",
+                      "width": 576,
+                      "height": 324
+                    }
+                  ],
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo.jpg",
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/62e6e5cb-97ab-4ed3-b421-64506d874a20"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50696213"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/62e6e5cb-97ab-4ed3-b421-64506d874a20/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50696213/gordon-stunner-raphinha-double-barcelona-hit-four-vs-celta-vigo",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50696213"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/62e6e5cb-97ab-4ed3-b421-64506d874a20/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50696213/gordon-stunner-raphinha-double-barcelona-hit-four-vs-celta-vigo"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1205/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/62e6e5cb-97ab-4ed3-b421-64506d874a20/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50696213/gordon-stunner-raphinha-double-barcelona-hit-four-vs-celta-vigo"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1205/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo.mp4",
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1205/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1205/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1205/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo.mp4"
+                      },
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1205/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/2026/1205/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/playlist.m3u8",
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/2026/1205/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/playlist.m3u8"
+                        }
+                      }
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50696213/gordon-stunner-raphinha-double-barcelona-hit-four-vs-celta-vigo",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50696213/gordon-stunner-raphinha-double-barcelona-hit-four-vs-celta-vigo"
+                      }
+                    }
+                  },
+                  "geoRestrictions": {
+                    "type": "whitelist",
+                    "countries": [
+                      "UK",
+                      "GB",
+                      "IE"
+                    ]
+                  },
+                  "dataSourceIdentifier": "ccb08d63d7720"
+                }
+              ]
+            }
+          ],
           "odds": [
             null
           ],
@@ -15837,6 +16025,20 @@
           "shortText": "Highlights",
           "isExternal": false,
           "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "recap",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/report/_/gameId/401882783",
+          "text": "Report",
+          "shortText": "Report",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
         },
         {
           "language": "en-US",
@@ -16487,7 +16689,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-180",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -16545,7 +16747,7 @@
                     "odds": "-160"
                   },
                   "close": {
-                    "odds": "-165",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "home",
@@ -16570,7 +16772,7 @@
                     "odds": "+360"
                   },
                   "close": {
-                    "odds": "+390",
+                    "odds": "+400",
                     "link": {
                       "rel": [
                         "away",
@@ -16616,7 +16818,7 @@
                   }
                 }
               },
-              "details": "ATM -165"
+              "details": "ATM -170"
             }
           ],
           "wasSuspended": false,
@@ -17276,7 +17478,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-180",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -17304,7 +17506,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+130",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "awaySpread",

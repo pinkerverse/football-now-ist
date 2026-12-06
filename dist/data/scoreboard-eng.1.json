@@ -5195,7 +5195,7 @@
           "startDate": "2026-12-05T17:30Z",
           "attendance": 30571,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -5857,7 +5857,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $277",
-              "numberAvailable": 107,
+              "numberAvailable": 105,
               "links": [
                 {
                   "href": "https://www.vividseats.com/newcastle-united-fc-tickets-st-james-park-12-5-2026--sports-soccer/production/7188669?wsUser=717"
@@ -6339,7 +6339,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 265,
+                "moneyLine": 270,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -6426,7 +6426,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-135",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -6454,7 +6454,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6484,7 +6484,7 @@
                     "odds": "-110"
                   },
                   "close": {
-                    "odds": "-120",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "home",
@@ -6509,7 +6509,7 @@
                     "odds": "+280"
                   },
                   "close": {
-                    "odds": "+340",
+                    "odds": "+370",
                     "link": {
                       "rel": [
                         "away",
@@ -6534,7 +6534,7 @@
                     "odds": "+265"
                   },
                   "close": {
-                    "odds": "+265",
+                    "odds": "+270",
                     "link": {
                       "rel": [
                         "draw",
@@ -6555,7 +6555,7 @@
                   }
                 }
               },
-              "details": "NEW -120"
+              "details": "NEW -130"
             }
           ],
           "wasSuspended": false,
@@ -12130,8 +12130,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $317",
-              "numberAvailable": 580,
+              "summary": "Tickets as low as $322",
+              "numberAvailable": 576,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tottenham-hotspur-fc-tickets-tottenham-hotspur-stadium-12-5-2026--sports-soccer/production/7188673?wsUser=717"
@@ -12656,7 +12656,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-110",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "over",
@@ -12716,7 +12716,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-125",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -12905,7 +12905,7 @@
           "startDate": "2026-12-05T16:35Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",
@@ -13757,7 +13757,7 @@
           "startDate": "2026-12-05T15:00Z",
           "attendance": 36724,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -14645,8 +14645,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $69",
-              "numberAvailable": 954,
+              "summary": "Tickets as low as $84",
+              "numberAvailable": 701,
               "links": [
                 {
                   "href": "https://www.vividseats.com/everton-fc-tickets-goodison-park-12-5-2026--sports-soccer/production/7188663?wsUser=717"
@@ -17099,6 +17099,18 @@
         {
           "language": "en-US",
           "rel": [
+            "highlights",
+            "desktop"
+          ],
+          "href": "https://www.espn.com/soccer/video/_/gameId/401879214",
+          "text": "Highlights",
+          "shortText": "Highlights",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
             "recap",
             "desktop",
             "event"
@@ -17159,7 +17171,7 @@
           "startDate": "2026-12-05T15:00Z",
           "attendance": 36212,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+7'",
@@ -18197,7 +18209,7 @@
           "startDate": "2026-12-05T15:00Z",
           "attendance": 12081,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+7'",

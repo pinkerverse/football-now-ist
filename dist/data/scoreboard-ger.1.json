@@ -11230,7 +11230,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+125",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -11258,7 +11258,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-175",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -11288,7 +11288,7 @@
                     "odds": "+310"
                   },
                   "close": {
-                    "odds": "+370",
+                    "odds": "+380",
                     "link": {
                       "rel": [
                         "home",
@@ -11313,7 +11313,7 @@
                     "odds": "-145"
                   },
                   "close": {
-                    "odds": "-165",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "away",
@@ -11359,7 +11359,7 @@
                   }
                 }
               },
-              "details": "DOR -165"
+              "details": "DOR -170"
             }
           ],
           "wasSuspended": false,
@@ -11419,7 +11419,7 @@
           "startDate": "2026-12-05T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+6'",
@@ -12174,7 +12174,7 @@
           "startDate": "2026-12-05T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -12949,7 +12949,7 @@
           "startDate": "2026-12-05T17:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -13748,7 +13748,7 @@
           "startDate": "2026-12-05T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+7'",
@@ -14501,7 +14501,7 @@
           "startDate": "2026-12-05T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+7'",
@@ -15256,7 +15256,7 @@
           "startDate": "2026-12-05T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+6'",

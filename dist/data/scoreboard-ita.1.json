@@ -3112,7 +3112,7 @@
           "startDate": "2026-12-05T19:45Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+6'",
@@ -8310,7 +8310,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-160",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -8338,7 +8338,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "+115",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -12412,7 +12412,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 205,
+                "moneyLine": 200,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -12439,7 +12439,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+125",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "over",
@@ -12467,7 +12467,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-155",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "under",
@@ -12557,7 +12557,7 @@
                     "odds": "+120"
                   },
                   "close": {
-                    "odds": "+120",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "home",
@@ -12582,7 +12582,7 @@
                     "odds": "+210"
                   },
                   "close": {
-                    "odds": "+230",
+                    "odds": "+235",
                     "link": {
                       "rel": [
                         "away",
@@ -12607,7 +12607,7 @@
                     "odds": "+210"
                   },
                   "close": {
-                    "odds": "+205",
+                    "odds": "+200",
                     "link": {
                       "rel": [
                         "draw",
@@ -12628,7 +12628,7 @@
                   }
                 }
               },
-              "details": "GEN +120"
+              "details": "GEN +125"
             }
           ],
           "wasSuspended": false,
@@ -12688,7 +12688,7 @@
           "startDate": "2026-12-05T17:00Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+6'",
