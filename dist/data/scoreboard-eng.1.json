@@ -5832,7 +5832,7 @@
           "startDate": "2026-12-06T14:00Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
             "clock": 0.0,
             "displayClock": "0'",
@@ -5856,8 +5856,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $277",
-              "numberAvailable": 105,
+              "summary": "Tickets as low as $295",
+              "numberAvailable": 79,
               "links": [
                 {
                   "href": "https://www.vividseats.com/newcastle-united-fc-tickets-st-james-park-12-5-2026--sports-soccer/production/7188669?wsUser=717"
@@ -6024,7 +6024,53 @@
                   "id": "152"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -6230,7 +6276,53 @@
                   "id": "194"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -6366,7 +6458,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-110",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "over",
@@ -6394,7 +6486,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-110",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "under",
@@ -6426,7 +6518,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-140",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -6454,7 +6546,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6484,7 +6576,7 @@
                     "odds": "-110"
                   },
                   "close": {
-                    "odds": "-130",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "home",
@@ -6509,7 +6601,7 @@
                     "odds": "+280"
                   },
                   "close": {
-                    "odds": "+370",
+                    "odds": "+400",
                     "link": {
                       "rel": [
                         "away",
@@ -6555,7 +6647,7 @@
                   }
                 }
               },
-              "details": "NEW -130"
+              "details": "NEW -135"
             }
           ],
           "wasSuspended": false,
@@ -12131,7 +12223,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $322",
-              "numberAvailable": 576,
+              "numberAvailable": 577,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tottenham-hotspur-fc-tickets-tottenham-hotspur-stadium-12-5-2026--sports-soccer/production/7188673?wsUser=717"
@@ -12629,7 +12721,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 255,
+                "moneyLine": 250,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -12684,7 +12776,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "under",
@@ -12744,7 +12836,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-115",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -12774,7 +12866,7 @@
                     "odds": "+245"
                   },
                   "close": {
-                    "odds": "+295",
+                    "odds": "+310",
                     "link": {
                       "rel": [
                         "home",
@@ -12799,7 +12891,7 @@
                     "odds": "+105"
                   },
                   "close": {
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "away",
@@ -12824,7 +12916,7 @@
                     "odds": "+260"
                   },
                   "close": {
-                    "odds": "+255",
+                    "odds": "+250",
                     "link": {
                       "rel": [
                         "draw",
@@ -12845,7 +12937,7 @@
                   }
                 }
               },
-              "details": "ARS -105"
+              "details": "ARS -110"
             }
           ],
           "wasSuspended": false,
@@ -14621,7 +14713,7 @@
           "startDate": "2026-12-06T14:00Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
             "clock": 0.0,
             "displayClock": "0'",
@@ -14646,7 +14738,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $84",
-              "numberAvailable": 701,
+              "numberAvailable": 519,
               "links": [
                 {
                   "href": "https://www.vividseats.com/everton-fc-tickets-goodison-park-12-5-2026--sports-soccer/production/7188663?wsUser=717"
@@ -14813,7 +14905,53 @@
                   "id": "10318"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -15019,7 +15157,53 @@
                   "id": "279"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -15143,7 +15327,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 240,
+                "moneyLine": 225,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -15170,7 +15354,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-105",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "over",
@@ -15198,7 +15382,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-120",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "under",
@@ -15230,7 +15414,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+125",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -15258,7 +15442,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-175",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -15288,7 +15472,7 @@
                     "odds": "+130"
                   },
                   "close": {
-                    "odds": "+135",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "home",
@@ -15313,7 +15497,7 @@
                     "odds": "+200"
                   },
                   "close": {
-                    "odds": "+205",
+                    "odds": "+235",
                     "link": {
                       "rel": [
                         "away",
@@ -15338,7 +15522,7 @@
                     "odds": "+245"
                   },
                   "close": {
-                    "odds": "+240",
+                    "odds": "+225",
                     "link": {
                       "rel": [
                         "draw",
@@ -15359,7 +15543,7 @@
                   }
                 }
               },
-              "details": "EVE +135"
+              "details": "EVE +125"
             }
           ],
           "wasSuspended": false,
@@ -16473,7 +16657,7 @@
           "startDate": "2026-12-05T20:00Z",
           "attendance": 17190,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+7'",
