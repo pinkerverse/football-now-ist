@@ -8134,7 +8134,7 @@
           "startDate": "2026-12-06T19:45Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+6'",
@@ -11403,7 +11403,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 230,
+                "moneyLine": 220,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -11430,7 +11430,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "over",
@@ -11458,7 +11458,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-110",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "under",
@@ -11490,7 +11490,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+115",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -11518,7 +11518,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-160",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -11548,7 +11548,7 @@
                     "odds": "+120"
                   },
                   "close": {
-                    "odds": "+120",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "home",
@@ -11598,7 +11598,7 @@
                     "odds": "+235"
                   },
                   "close": {
-                    "odds": "+230",
+                    "odds": "+220",
                     "link": {
                       "rel": [
                         "draw",
@@ -11619,7 +11619,7 @@
                   }
                 }
               },
-              "details": "VEN +120"
+              "details": "VEN +125"
             }
           ],
           "wasSuspended": false,
@@ -17105,7 +17105,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 280,
+                "moneyLine": 275,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -17132,7 +17132,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "over",
@@ -17300,7 +17300,7 @@
                     "odds": "+280"
                   },
                   "close": {
-                    "odds": "+280",
+                    "odds": "+275",
                     "link": {
                       "rel": [
                         "draw",

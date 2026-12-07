@@ -12865,8 +12865,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $116",
-              "numberAvailable": 66,
+              "summary": "Tickets as low as $212",
+              "numberAvailable": 56,
               "links": [
                 {
                   "href": "https://www.vividseats.com/sevilla-fc-tickets-estadio-ramon-sanchez-pizjuan-12-6-2026--sports-soccer/production/7236563?wsUser=717"
@@ -13383,7 +13383,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 360,
+                "moneyLine": 350,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -13498,7 +13498,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-170",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -13553,7 +13553,7 @@
                     "odds": "+550"
                   },
                   "close": {
-                    "odds": "+600",
+                    "odds": "+650",
                     "link": {
                       "rel": [
                         "away",
@@ -13578,7 +13578,7 @@
                     "odds": "+340"
                   },
                   "close": {
-                    "odds": "+360",
+                    "odds": "+350",
                     "link": {
                       "rel": [
                         "draw",
@@ -15233,7 +15233,7 @@
           "startDate": "2026-12-06T20:00Z",
           "attendance": 67006,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+10'",
