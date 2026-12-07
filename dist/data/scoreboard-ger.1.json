@@ -11373,7 +11373,7 @@
           "startDate": "2026-12-06T16:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -12393,7 +12393,7 @@
           "startDate": "2026-12-06T14:30Z",
           "attendance": 61531,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",

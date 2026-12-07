@@ -8712,6 +8712,13 @@
               ]
             }
           ],
+          "headlines": [
+            {
+              "description": "AC Milan moved level on points with rivals Inter after substitute Ardon Jashari's late overhead kick saw them beat strugglers Parma 1-0 at San Siro on Sunday for a fifth straight Serie A win.",
+              "type": "Recap",
+              "shortLinkText": "Jashari's overhead strike seals 5th straight Serie A win for AC Milan"
+            }
+          ],
           "odds": [
             null
           ],
@@ -8748,6 +8755,20 @@
           "href": "https://www.espn.com/soccer/match/_/gameId/401874995/parma-ac-milan",
           "text": "Summary",
           "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "recap",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/report/_/gameId/401874995",
+          "text": "Report",
+          "shortText": "Report",
           "isExternal": false,
           "isPremium": false,
           "isHidden": false
@@ -9331,7 +9352,7 @@
           "startDate": "2026-12-06T17:00Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+1'",
@@ -11409,7 +11430,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-120",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "over",
@@ -11437,7 +11458,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "under",
@@ -11469,7 +11490,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+110",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -11497,7 +11518,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-155",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -13800,7 +13821,7 @@
           "startDate": "2026-12-06T14:00Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+8'",
