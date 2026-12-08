@@ -946,17 +946,19 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "2",
-                      "value": 2.0,
+                      "displayValue": "1",
+                      "value": 1.0,
                       "athlete": {
-                        "id": "411290",
-                        "displayName": "José Kadir",
-                        "shortName": "J. Kadir",
-                        "fullName": "José Kadir",
+                        "id": "285452",
+                        "displayName": "Carlos Harvey",
+                        "shortName": "C. Harvey",
+                        "fullName": "Carlos Harvey",
+                        "jersey": "14",
                         "active": true,
                         "team": {
                           "id": "2659"
                         },
+                        "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/285452.png",
                         "links": [
                           {
                             "rel": [
@@ -964,12 +966,12 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/soccer/player/_/id/411290/jose-kadir",
+                            "href": "https://www.espn.com/soccer/player/_/id/285452/carlos-harvey",
                             "isHidden": false
                           }
                         ],
                         "position": {
-                          "abbreviation": "F"
+                          "abbreviation": "M"
                         }
                       },
                       "team": {
@@ -985,17 +987,19 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "2",
-                      "value": 2.0,
+                      "displayValue": "1",
+                      "value": 1.0,
                       "athlete": {
-                        "id": "411290",
-                        "displayName": "José Kadir",
-                        "shortName": "J. Kadir",
-                        "fullName": "José Kadir",
+                        "id": "285452",
+                        "displayName": "Carlos Harvey",
+                        "shortName": "C. Harvey",
+                        "fullName": "Carlos Harvey",
+                        "jersey": "14",
                         "active": true,
                         "team": {
                           "id": "2659"
                         },
+                        "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/285452.png",
                         "links": [
                           {
                             "rel": [
@@ -1003,12 +1007,12 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/soccer/player/_/id/411290/jose-kadir",
+                            "href": "https://www.espn.com/soccer/player/_/id/285452/carlos-harvey",
                             "isHidden": false
                           }
                         ],
                         "position": {
-                          "abbreviation": "F"
+                          "abbreviation": "M"
                         }
                       },
                       "team": {
