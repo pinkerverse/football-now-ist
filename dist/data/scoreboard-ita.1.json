@@ -412,14 +412,14 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "4",
-                      "value": 4.0,
+                      "displayValue": "6",
+                      "value": 6.0,
                       "athlete": {
-                        "id": "376473",
-                        "displayName": "Franco Mastantuono",
-                        "shortName": "F. Mastantuono",
-                        "fullName": "Franco Mastantuono",
-                        "jersey": "30",
+                        "id": "312757",
+                        "displayName": "Mateo Pellegrino",
+                        "shortName": "M. Pellegrino",
+                        "fullName": "Mateo Pellegrino",
+                        "jersey": "32",
                         "active": true,
                         "team": {
                           "id": "109"
@@ -431,7 +431,7 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/soccer/player/_/id/376473/franco-mastantuono",
+                            "href": "https://www.espn.com/soccer/player/_/id/312757/mateo-pellegrino",
                             "isHidden": false
                           }
                         ],
@@ -452,14 +452,14 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "4",
-                      "value": 4.0,
+                      "displayValue": "6",
+                      "value": 6.0,
                       "athlete": {
-                        "id": "376473",
-                        "displayName": "Franco Mastantuono",
-                        "shortName": "F. Mastantuono",
-                        "fullName": "Franco Mastantuono",
-                        "jersey": "30",
+                        "id": "312757",
+                        "displayName": "Mateo Pellegrino",
+                        "shortName": "M. Pellegrino",
+                        "fullName": "Mateo Pellegrino",
+                        "jersey": "32",
                         "active": true,
                         "team": {
                           "id": "109"
@@ -471,7 +471,7 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/soccer/player/_/id/376473/franco-mastantuono",
+                            "href": "https://www.espn.com/soccer/player/_/id/312757/mateo-pellegrino",
                             "isHidden": false
                           }
                         ],
@@ -512,7 +512,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 280,
+                "moneyLine": 295,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -539,7 +539,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-135",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "over",
@@ -599,7 +599,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+115",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -627,7 +627,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-165",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -657,7 +657,7 @@
                     "odds": "+350"
                   },
                   "close": {
-                    "odds": "+360",
+                    "odds": "+390",
                     "link": {
                       "rel": [
                         "home",
@@ -682,7 +682,7 @@
                     "odds": "-170"
                   },
                   "close": {
-                    "odds": "-155",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "away",
@@ -707,7 +707,7 @@
                     "odds": "+295"
                   },
                   "close": {
-                    "odds": "+280",
+                    "odds": "+295",
                     "link": {
                       "rel": [
                         "draw",
@@ -728,7 +728,7 @@
                   }
                 }
               },
-              "details": "FIO -155"
+              "details": "FIO -170"
             }
           ],
           "wasSuspended": false,
@@ -2067,7 +2067,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 270,
+                "moneyLine": 275,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -2094,7 +2094,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+115",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "over",
@@ -2122,7 +2122,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-155",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "under",
@@ -2182,7 +2182,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -2262,7 +2262,7 @@
                     "odds": "+260"
                   },
                   "close": {
-                    "odds": "+270",
+                    "odds": "+275",
                     "link": {
                       "rel": [
                         "draw",
@@ -2626,7 +2626,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "LDDWD",
+              "form": "WLDDW",
               "score": "0",
               "records": [
                 {
@@ -3619,7 +3619,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 350,
+                "moneyLine": 360,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -3764,7 +3764,7 @@
                     "odds": "-330"
                   },
                   "close": {
-                    "odds": "-255",
+                    "odds": "-265",
                     "link": {
                       "rel": [
                         "home",
@@ -3814,7 +3814,7 @@
                     "odds": "+390"
                   },
                   "close": {
-                    "odds": "+350",
+                    "odds": "+360",
                     "link": {
                       "rel": [
                         "draw",
@@ -3835,7 +3835,7 @@
                   }
                 }
               },
-              "details": "JUV -255"
+              "details": "JUV -265"
             }
           ],
           "wasSuspended": false,
@@ -4688,8 +4688,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $151",
-              "numberAvailable": 701,
+              "summary": "Tickets as low as $148",
+              "numberAvailable": 676,
               "links": [
                 {
                   "href": "https://www.vividseats.com/as-roma-tickets-rome-stadio-olimpico-12-19-2026/production/7145709?wsUser=717"
@@ -4741,7 +4741,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "LWDWW",
+              "form": "DLWDW",
               "score": "0",
               "records": [
                 {
@@ -6044,7 +6044,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+135",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -6072,7 +6072,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-200",
+                    "odds": "-205",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6771,7 +6771,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "over",
@@ -7207,14 +7207,14 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "4",
-                      "value": 4.0,
+                      "displayValue": "6",
+                      "value": 6.0,
                       "athlete": {
-                        "id": "376473",
-                        "displayName": "Franco Mastantuono",
-                        "shortName": "F. Mastantuono",
-                        "fullName": "Franco Mastantuono",
-                        "jersey": "30",
+                        "id": "312757",
+                        "displayName": "Mateo Pellegrino",
+                        "shortName": "M. Pellegrino",
+                        "fullName": "Mateo Pellegrino",
+                        "jersey": "32",
                         "active": true,
                         "team": {
                           "id": "109"
@@ -7226,7 +7226,7 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/soccer/player/_/id/376473/franco-mastantuono",
+                            "href": "https://www.espn.com/soccer/player/_/id/312757/mateo-pellegrino",
                             "isHidden": false
                           }
                         ],
@@ -7247,14 +7247,14 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "4",
-                      "value": 4.0,
+                      "displayValue": "6",
+                      "value": 6.0,
                       "athlete": {
-                        "id": "376473",
-                        "displayName": "Franco Mastantuono",
-                        "shortName": "F. Mastantuono",
-                        "fullName": "Franco Mastantuono",
-                        "jersey": "30",
+                        "id": "312757",
+                        "displayName": "Mateo Pellegrino",
+                        "shortName": "M. Pellegrino",
+                        "fullName": "Mateo Pellegrino",
+                        "jersey": "32",
                         "active": true,
                         "team": {
                           "id": "109"
@@ -7266,7 +7266,7 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/soccer/player/_/id/376473/franco-mastantuono",
+                            "href": "https://www.espn.com/soccer/player/_/id/312757/mateo-pellegrino",
                             "isHidden": false
                           }
                         ],
@@ -9170,7 +9170,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+135",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -9198,7 +9198,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-195",
+                    "odds": "-210",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -9228,7 +9228,7 @@
                     "odds": "+160"
                   },
                   "close": {
-                    "odds": "+140",
+                    "odds": "+150",
                     "link": {
                       "rel": [
                         "home",
@@ -9253,7 +9253,7 @@
                     "odds": "+135"
                   },
                   "close": {
-                    "odds": "+165",
+                    "odds": "+160",
                     "link": {
                       "rel": [
                         "away",
@@ -9299,7 +9299,7 @@
                   }
                 }
               },
-              "details": "LEC +140"
+              "details": "LEC +150"
             }
           ],
           "wasSuspended": false,
@@ -10399,7 +10399,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "LWDWW",
+              "form": "DLWDW",
               "score": "0",
               "records": [
                 {
@@ -10695,7 +10695,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+125",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "under",
@@ -10755,7 +10755,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -10891,982 +10891,6 @@
           "href": "https://www.espn.com/soccer/match/_/gameId/401875007/as-roma-lazio",
           "text": "Summary",
           "shortText": "Summary",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        }
-      ]
-    },
-    {
-      "id": "401875011",
-      "uid": "s:600~l:730~e:401875011",
-      "date": "2026-12-07T17:30Z",
-      "name": "Sassuolo at Venezia",
-      "shortName": "SAS @ VEN",
-      "season": {
-        "year": 2026,
-        "type": 14240,
-        "slug": "2026-27-italian-serie-a"
-      },
-      "competitions": [
-        {
-          "id": "401875011",
-          "uid": "s:600~l:730~e:401875011~c:401875011",
-          "date": "2026-12-07T17:30Z",
-          "startDate": "2026-12-07T17:30Z",
-          "attendance": 0,
-          "timeValid": true,
-          "recent": false,
-          "status": {
-            "clock": 5400.0,
-            "displayClock": "90'+8'",
-            "period": 2,
-            "type": {
-              "id": "28",
-              "name": "STATUS_FULL_TIME",
-              "state": "post",
-              "completed": true,
-              "description": "Full Time",
-              "detail": "FT",
-              "shortDetail": "FT"
-            }
-          },
-          "venue": {
-            "id": "10688",
-            "fullName": "Stadio Pier Luigi Penzo",
-            "address": {
-              "city": "Venezia",
-              "country": "Italy"
-            }
-          },
-          "format": {
-            "regulation": {
-              "periods": 2
-            }
-          },
-          "altGameNote": "Serie A",
-          "notes": [],
-          "geoBroadcasts": [
-            {
-              "type": {
-                "id": "4",
-                "shortName": "STREAMING"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "Paramount+"
-              },
-              "lang": "en",
-              "region": "us"
-            }
-          ],
-          "broadcasts": [
-            {
-              "market": "national",
-              "names": [
-                "Paramount+"
-              ]
-            }
-          ],
-          "broadcast": "",
-          "competitors": [
-            {
-              "id": "17530",
-              "uid": "s:600~t:17530",
-              "type": "team",
-              "order": 0,
-              "homeAway": "home",
-              "winner": true,
-              "advance": true,
-              "form": "WDLWL",
-              "score": "2",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "3-1-10",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "17530",
-                "uid": "s:600~t:17530",
-                "abbreviation": "VEN",
-                "displayName": "Venezia",
-                "shortDisplayName": "Venezia",
-                "name": "Venezia",
-                "location": "Venezia",
-                "color": "000000",
-                "alternateColor": "ffffff",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/17530/venezia",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/17530/venezia",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:17530&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/17530/venezia",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:17530&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/17530/venezia",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:17530&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "10688"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "15"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "8"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "1"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "65.5"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "21"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "8"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "2"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "30"
-                }
-              ]
-            },
-            {
-              "id": "3997",
-              "uid": "s:600~t:3997",
-              "type": "team",
-              "order": 1,
-              "homeAway": "away",
-              "winner": false,
-              "advance": false,
-              "form": "LLDLL",
-              "score": "1",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "2-3-9",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "3997",
-                "uid": "s:600~t:3997",
-                "abbreviation": "SAS",
-                "displayName": "Sassuolo",
-                "shortDisplayName": "Sassuolo",
-                "name": "Sassuolo",
-                "location": "Sassuolo",
-                "color": "0fa653",
-                "alternateColor": "ADAEB0",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/3997/sassuolo",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/3997/sassuolo",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:3997&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/3997/sassuolo",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:3997&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/3997/sassuolo",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:3997&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "5275"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "10"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "3"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "34.5"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "7"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "3"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "1"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "10"
-                }
-              ]
-            }
-          ],
-          "details": [
-            {
-              "type": {
-                "id": "70",
-                "text": "Goal"
-              },
-              "clock": {
-                "value": 606.0,
-                "displayValue": "11'"
-              },
-              "team": {
-                "id": "3997"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "283375",
-                  "displayName": "Kieron Bowie",
-                  "shortName": "K. Bowie",
-                  "fullName": "Kieron Bowie",
-                  "jersey": "9",
-                  "team": {
-                    "id": "3997"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/283375/kieron-bowie",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "F"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "93",
-                "text": "Red Card"
-              },
-              "clock": {
-                "value": 1079.0,
-                "displayValue": "18'"
-              },
-              "team": {
-                "id": "3997"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": true,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "283375",
-                  "displayName": "Kieron Bowie",
-                  "shortName": "K. Bowie",
-                  "fullName": "Kieron Bowie",
-                  "jersey": "9",
-                  "team": {
-                    "id": "3997"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/283375/kieron-bowie",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "F"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 1292.0,
-                "displayValue": "22'"
-              },
-              "team": {
-                "id": "17530"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "275015",
-                  "displayName": "Simon Sohm",
-                  "shortName": "S. Sohm",
-                  "fullName": "Simon Sohm",
-                  "jersey": "19",
-                  "team": {
-                    "id": "17530"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/275015/simon-sohm",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "AM"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 2695.0,
-                "displayValue": "45'"
-              },
-              "team": {
-                "id": "17530"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "186457",
-                  "displayName": "Matías Moreno",
-                  "shortName": "M. Moreno",
-                  "fullName": "Matías Moreno",
-                  "jersey": "2",
-                  "team": {
-                    "id": "17530"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/186457/matias-moreno",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "CD"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "70",
-                "text": "Goal"
-              },
-              "clock": {
-                "value": 2859.0,
-                "displayValue": "48'"
-              },
-              "team": {
-                "id": "17530"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "286317",
-                  "displayName": "Andrea Adorante",
-                  "shortName": "A. Adorante",
-                  "fullName": "Andrea Adorante",
-                  "jersey": "9",
-                  "team": {
-                    "id": "17530"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/286317/andrea-adorante",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "SUB"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 2923.0,
-                "displayValue": "49'"
-              },
-              "team": {
-                "id": "17530"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "276636",
-                  "displayName": "Enrique Perez",
-                  "shortName": "E. Perez",
-                  "fullName": "Enrique Perez",
-                  "jersey": "71",
-                  "team": {
-                    "id": "17530"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/276636/enrique-perez",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "CM-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 3810.0,
-                "displayValue": "64'"
-              },
-              "team": {
-                "id": "3997"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "272719",
-                  "displayName": "Armand Laurienté",
-                  "shortName": "A. Laurienté",
-                  "fullName": "Armand Laurienté",
-                  "jersey": "45",
-                  "team": {
-                    "id": "3997"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/272719/armand-lauriente",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "LF"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 3910.0,
-                "displayValue": "66'"
-              },
-              "team": {
-                "id": "17530"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "263705",
-                  "displayName": "Gianluca Busio",
-                  "shortName": "G. Busio",
-                  "fullName": "Gianluca Busio",
-                  "jersey": "6",
-                  "team": {
-                    "id": "17530"
-                  },
-                  "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/263705.png",
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/263705/gianluca-busio",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "CM-L"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "137",
-                "text": "Goal - Header"
-              },
-              "clock": {
-                "value": 4334.0,
-                "displayValue": "73'"
-              },
-              "team": {
-                "id": "17530"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "286317",
-                  "displayName": "Andrea Adorante",
-                  "shortName": "A. Adorante",
-                  "fullName": "Andrea Adorante",
-                  "jersey": "9",
-                  "team": {
-                    "id": "17530"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/286317/andrea-adorante",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "SUB"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 4718.0,
-                "displayValue": "79'"
-              },
-              "team": {
-                "id": "3997"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "194766",
-                  "displayName": "Duje Caleta-Car",
-                  "shortName": "D. Caleta-Car",
-                  "fullName": "Duje Caleta-Car",
-                  "jersey": "15",
-                  "team": {
-                    "id": "3997"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/194766/duje-caleta-car",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "CD-L"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 5400.0,
-                "displayValue": "90'+6'"
-              },
-              "team": {
-                "id": "17530"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "346916",
-                  "displayName": "Antoine Hainaut",
-                  "shortName": "A. Hainaut",
-                  "fullName": "Antoine Hainaut",
-                  "jersey": "18",
-                  "team": {
-                    "id": "17530"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/346916/antoine-hainaut",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "RM"
-                }
-              ]
-            }
-          ],
-          "odds": [
-            null
-          ],
-          "wasSuspended": false,
-          "playByPlayAvailable": true,
-          "playByPlayAthletes": true
-        }
-      ],
-      "status": {
-        "clock": 5400.0,
-        "displayClock": "90'+8'",
-        "period": 2,
-        "type": {
-          "id": "28",
-          "name": "STATUS_FULL_TIME",
-          "state": "post",
-          "completed": true,
-          "description": "Full Time",
-          "detail": "FT",
-          "shortDetail": "FT"
-        }
-      },
-      "venue": {
-        "displayName": "Stadio Pier Luigi Penzo"
-      },
-      "links": [
-        {
-          "language": "en-US",
-          "rel": [
-            "summary",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/match/_/gameId/401875011/sassuolo-venezia",
-          "text": "Summary",
-          "shortText": "Summary",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "team-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401875011/league/ita.1",
-          "text": "Team Stats",
-          "shortText": "Team Stats",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "player-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401875011/league/ita.1",
-          "text": "Player Stats",
-          "shortText": "Player Stats",
           "isExternal": false,
           "isPremium": false,
           "isHidden": false
@@ -12741,7 +11765,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "LDDWD",
+              "form": "WLDDW",
               "score": "0",
               "records": [
                 {
@@ -14255,8 +13279,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $72",
-              "numberAvailable": 1494,
+              "summary": "Tickets as low as $65",
+              "numberAvailable": 1385,
               "links": [
                 {
                   "href": "https://www.vividseats.com/ac-milan-tickets-san-siro---milan-12-19-2026--sports-soccer/production/7148351?wsUser=717"
@@ -15762,849 +14786,6 @@
           "href": "https://www.espn.com/soccer/match/_/gameId/401875045/udinese-genoa",
           "text": "Summary",
           "shortText": "Summary",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        }
-      ]
-    },
-    {
-      "id": "401875107",
-      "uid": "s:600~l:730~e:401875107",
-      "date": "2026-12-07T19:45Z",
-      "name": "Cagliari at Fiorentina",
-      "shortName": "CAG @ FIO",
-      "season": {
-        "year": 2026,
-        "type": 14240,
-        "slug": "2026-27-italian-serie-a"
-      },
-      "competitions": [
-        {
-          "id": "401875107",
-          "uid": "s:600~l:730~e:401875107~c:401875107",
-          "date": "2026-12-07T19:45Z",
-          "startDate": "2026-12-07T19:45Z",
-          "attendance": 0,
-          "timeValid": true,
-          "recent": false,
-          "status": {
-            "clock": 5400.0,
-            "displayClock": "90'+5'",
-            "period": 2,
-            "type": {
-              "id": "28",
-              "name": "STATUS_FULL_TIME",
-              "state": "post",
-              "completed": true,
-              "description": "Full Time",
-              "detail": "FT",
-              "shortDetail": "FT"
-            }
-          },
-          "venue": {
-            "id": "10720",
-            "fullName": "Stadio Artemio Franchi",
-            "address": {
-              "city": "Firenze",
-              "country": "Italy"
-            }
-          },
-          "format": {
-            "regulation": {
-              "periods": 2
-            }
-          },
-          "altGameNote": "Serie A",
-          "notes": [],
-          "geoBroadcasts": [
-            {
-              "type": {
-                "id": "4",
-                "shortName": "STREAMING"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "Paramount+"
-              },
-              "lang": "en",
-              "region": "us"
-            }
-          ],
-          "broadcasts": [
-            {
-              "market": "national",
-              "names": [
-                "Paramount+"
-              ]
-            }
-          ],
-          "broadcast": "",
-          "competitors": [
-            {
-              "id": "109",
-              "uid": "s:600~t:109",
-              "type": "team",
-              "order": 0,
-              "homeAway": "home",
-              "winner": true,
-              "advance": true,
-              "form": "WLLDW",
-              "score": "3",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "3-3-8",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "109",
-                "uid": "s:600~t:109",
-                "abbreviation": "FIO",
-                "displayName": "Fiorentina",
-                "shortDisplayName": "Fiorentina",
-                "name": "Fiorentina",
-                "location": "Fiorentina",
-                "color": "4c1d84",
-                "alternateColor": "ffffff",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/109/fiorentina",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/109/fiorentina",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:109&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/109/fiorentina",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:109&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/109/fiorentina",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:109&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "10720"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "13"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "8"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "2"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "56.4"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "22"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "11"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "3"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "27"
-                }
-              ]
-            },
-            {
-              "id": "2925",
-              "uid": "s:600~t:2925",
-              "type": "team",
-              "order": 1,
-              "homeAway": "away",
-              "winner": false,
-              "advance": false,
-              "form": "LLLWL",
-              "score": "1",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "5-1-8",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "2925",
-                "uid": "s:600~t:2925",
-                "abbreviation": "CAG",
-                "displayName": "Cagliari",
-                "shortDisplayName": "Cagliari",
-                "name": "Cagliari",
-                "location": "Cagliari",
-                "color": "282846",
-                "alternateColor": "ffffff",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/2925/cagliari",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/2925/cagliari",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:2925&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/2925/cagliari",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:2925&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/2925/cagliari",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:2925&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "7400"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "11"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "3"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "1"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "43.6"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "4"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "3"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "1"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "5"
-                }
-              ]
-            }
-          ],
-          "details": [
-            {
-              "type": {
-                "id": "70",
-                "text": "Goal"
-              },
-              "clock": {
-                "value": 788.0,
-                "displayValue": "14'"
-              },
-              "team": {
-                "id": "2925"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "272745",
-                  "displayName": "Michel Adopo",
-                  "shortName": "M. Adopo",
-                  "fullName": "Michel Adopo",
-                  "jersey": "8",
-                  "team": {
-                    "id": "2925"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/272745/michel-adopo",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "CM-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "137",
-                "text": "Goal - Header"
-              },
-              "clock": {
-                "value": 2332.0,
-                "displayValue": "39'"
-              },
-              "team": {
-                "id": "109"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "312757",
-                  "displayName": "Mateo Pellegrino",
-                  "shortName": "M. Pellegrino",
-                  "fullName": "Mateo Pellegrino",
-                  "jersey": "32",
-                  "team": {
-                    "id": "109"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/312757/mateo-pellegrino",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "F"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "70",
-                "text": "Goal"
-              },
-              "clock": {
-                "value": 2601.0,
-                "displayValue": "44'"
-              },
-              "team": {
-                "id": "109"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "312757",
-                  "displayName": "Mateo Pellegrino",
-                  "shortName": "M. Pellegrino",
-                  "fullName": "Mateo Pellegrino",
-                  "jersey": "32",
-                  "team": {
-                    "id": "109"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/312757/mateo-pellegrino",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "F"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 3080.0,
-                "displayValue": "52'"
-              },
-              "team": {
-                "id": "2925"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "186437",
-                  "displayName": "Alessandro Deiola",
-                  "shortName": "A. Deiola",
-                  "fullName": "Alessandro Deiola",
-                  "jersey": "14",
-                  "team": {
-                    "id": "2925"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/186437/alessandro-deiola",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "CD-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 3877.0,
-                "displayValue": "65'"
-              },
-              "team": {
-                "id": "109"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "262591",
-                  "displayName": "Pedro Gonçalves",
-                  "shortName": "P. Gonçalves",
-                  "fullName": "Pedro Gonçalves",
-                  "jersey": "28",
-                  "team": {
-                    "id": "109"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/262591/pedro-goncalves",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "LF"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 4148.0,
-                "displayValue": "70'"
-              },
-              "team": {
-                "id": "2925"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "6729",
-                  "displayName": "Alessandro Romano",
-                  "shortName": "A. Romano",
-                  "fullName": "Alessandro Romano",
-                  "jersey": "4",
-                  "team": {
-                    "id": "2925"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/6729/alessandro-romano",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "CM-L"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "93",
-                "text": "Red Card"
-              },
-              "clock": {
-                "value": 5219.0,
-                "displayValue": "87'"
-              },
-              "team": {
-                "id": "2925"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": true,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "418819",
-                  "displayName": "Paul Mendy",
-                  "shortName": "P. Mendy",
-                  "fullName": "Paul Mendy",
-                  "jersey": "31",
-                  "team": {
-                    "id": "2925"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/418819/paul-mendy",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "F"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "70",
-                "text": "Goal"
-              },
-              "clock": {
-                "value": 5400.0,
-                "displayValue": "90'+2'"
-              },
-              "team": {
-                "id": "109"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "386989",
-                  "displayName": "Christ Inao Oulaï",
-                  "shortName": "C. Inao Oulaï",
-                  "fullName": "Christ Inao Oulaï",
-                  "jersey": "42",
-                  "team": {
-                    "id": "109"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/386989/christ-inao-oulai",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "CM"
-                }
-              ]
-            }
-          ],
-          "odds": [
-            null
-          ],
-          "wasSuspended": false,
-          "playByPlayAvailable": true,
-          "playByPlayAthletes": true
-        }
-      ],
-      "status": {
-        "clock": 5400.0,
-        "displayClock": "90'+5'",
-        "period": 2,
-        "type": {
-          "id": "28",
-          "name": "STATUS_FULL_TIME",
-          "state": "post",
-          "completed": true,
-          "description": "Full Time",
-          "detail": "FT",
-          "shortDetail": "FT"
-        }
-      },
-      "venue": {
-        "displayName": "Stadio Artemio Franchi"
-      },
-      "links": [
-        {
-          "language": "en-US",
-          "rel": [
-            "summary",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/match/_/gameId/401875107/cagliari-fiorentina",
-          "text": "Summary",
-          "shortText": "Summary",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "team-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401875107/league/ita.1",
-          "text": "Team Stats",
-          "shortText": "Team Stats",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "player-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401875107/league/ita.1",
-          "text": "Player Stats",
-          "shortText": "Player Stats",
           "isExternal": false,
           "isPremium": false,
           "isHidden": false

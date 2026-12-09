@@ -51,6 +51,21 @@
           "geoBroadcasts": [
             {
               "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "CBSSN"
+              },
+              "lang": "en",
+              "region": "us"
+            },
+            {
+              "type": {
                 "id": "4",
                 "shortName": "STREAMING"
               },
@@ -69,6 +84,7 @@
             {
               "market": "national",
               "names": [
+                "CBSSN",
                 "Paramount+"
               ]
             }
@@ -599,7 +615,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -627,7 +643,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-150",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -682,7 +698,7 @@
                     "odds": "+220"
                   },
                   "close": {
-                    "odds": "+225",
+                    "odds": "+220",
                     "link": {
                       "rel": [
                         "away",
@@ -1426,7 +1442,7 @@
                     "odds": "+155"
                   },
                   "close": {
-                    "odds": "+175",
+                    "odds": "+180",
                     "link": {
                       "rel": [
                         "home",
@@ -1451,7 +1467,7 @@
                     "odds": "+160"
                   },
                   "close": {
-                    "odds": "+150",
+                    "odds": "+145",
                     "link": {
                       "rel": [
                         "away",
@@ -1497,7 +1513,7 @@
                   }
                 }
               },
-              "details": "FER +150"
+              "details": "FER +145"
             }
           ],
           "wasSuspended": false,
@@ -2137,7 +2153,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-195",
+                    "odds": "-190",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -2165,7 +2181,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+140",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -2816,7 +2832,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 650,
+                "moneyLine": 600,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -2843,7 +2859,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "over",
@@ -2903,7 +2919,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-180",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -2931,7 +2947,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "+130",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -2961,7 +2977,7 @@
                     "odds": "-600"
                   },
                   "close": {
-                    "odds": "-500",
+                    "odds": "-450",
                     "link": {
                       "rel": [
                         "home",
@@ -2986,7 +3002,7 @@
                     "odds": "+1100"
                   },
                   "close": {
-                    "odds": "+1100",
+                    "odds": "+1000",
                     "link": {
                       "rel": [
                         "away",
@@ -3011,7 +3027,7 @@
                     "odds": "+700"
                   },
                   "close": {
-                    "odds": "+650",
+                    "odds": "+600",
                     "link": {
                       "rel": [
                         "draw",
@@ -3032,7 +3048,7 @@
                   }
                 }
               },
-              "details": "BOU -500"
+              "details": "BOU -450"
             }
           ],
           "wasSuspended": false,
@@ -4351,7 +4367,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 550,
+                "moneyLine": 700,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -4378,7 +4394,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-120",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "over",
@@ -4438,7 +4454,7 @@
                   },
                   "close": {
                     "line": "-2.5",
-                    "odds": "+115",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -4466,7 +4482,7 @@
                   },
                   "close": {
                     "line": "+2.5",
-                    "odds": "-165",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -4496,7 +4512,7 @@
                     "odds": "-650"
                   },
                   "close": {
-                    "odds": "-500",
+                    "odds": "-600",
                     "link": {
                       "rel": [
                         "home",
@@ -4546,7 +4562,7 @@
                     "odds": "+700"
                   },
                   "close": {
-                    "odds": "+550",
+                    "odds": "+700",
                     "link": {
                       "rel": [
                         "draw",
@@ -4567,7 +4583,7 @@
                   }
                 }
               },
-              "details": "RSO -500"
+              "details": "RSO -600"
             }
           ],
           "wasSuspended": false,
@@ -5980,7 +5996,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+125",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -6008,7 +6024,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-175",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6038,7 +6054,7 @@
                     "odds": "-180"
                   },
                   "close": {
-                    "odds": "-180",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "home",
@@ -6063,7 +6079,7 @@
                     "odds": "+400"
                   },
                   "close": {
-                    "odds": "+400",
+                    "odds": "+425",
                     "link": {
                       "rel": [
                         "away",
@@ -6109,7 +6125,7 @@
                   }
                 }
               },
-              "details": "B04 -180"
+              "details": "B04 -185"
             }
           ],
           "wasSuspended": false,
@@ -6832,7 +6848,7 @@
                     "odds": "+265"
                   },
                   "close": {
-                    "odds": "+340",
+                    "odds": "+350",
                     "link": {
                       "rel": [
                         "away",
@@ -7460,7 +7476,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+125",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "over",
@@ -7488,7 +7504,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-155",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "under",
@@ -7548,7 +7564,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-130",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -7578,7 +7594,7 @@
                     "odds": "-220"
                   },
                   "close": {
-                    "odds": "-245",
+                    "odds": "-250",
                     "link": {
                       "rel": [
                         "home",
@@ -7649,7 +7665,7 @@
                   }
                 }
               },
-              "details": "AZ -245"
+              "details": "AZ -250"
             }
           ],
           "wasSuspended": false,
@@ -7741,6 +7757,21 @@
           "geoBroadcasts": [
             {
               "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "CBSSN"
+              },
+              "lang": "en",
+              "region": "us"
+            },
+            {
+              "type": {
                 "id": "4",
                 "shortName": "STREAMING"
               },
@@ -7759,6 +7790,7 @@
             {
               "market": "national",
               "names": [
+                "CBSSN",
                 "Paramount+"
               ]
             }
@@ -8202,7 +8234,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 245,
+                "moneyLine": 260,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -8229,7 +8261,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+100",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "over",
@@ -8257,7 +8289,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-120",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "under",
@@ -8289,7 +8321,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+125",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -8317,7 +8349,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-170",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -8347,7 +8379,7 @@
                     "odds": "+120"
                   },
                   "close": {
-                    "odds": "+135",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "home",
@@ -8372,7 +8404,7 @@
                     "odds": "+220"
                   },
                   "close": {
-                    "odds": "+200",
+                    "odds": "+210",
                     "link": {
                       "rel": [
                         "away",
@@ -8397,7 +8429,7 @@
                     "odds": "+230"
                   },
                   "close": {
-                    "odds": "+245",
+                    "odds": "+260",
                     "link": {
                       "rel": [
                         "draw",
@@ -8418,7 +8450,7 @@
                   }
                 }
               },
-              "details": "OLM +135"
+              "details": "OLM +125"
             }
           ],
           "wasSuspended": false,
@@ -9057,7 +9089,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+115",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -9085,7 +9117,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-160",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -10532,7 +10564,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-170",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "over",
@@ -11361,7 +11393,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -11389,7 +11421,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-130",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -11419,7 +11451,7 @@
                     "odds": "+650"
                   },
                   "close": {
-                    "odds": "+750",
+                    "odds": "+800",
                     "link": {
                       "rel": [
                         "home",
@@ -11444,7 +11476,7 @@
                     "odds": "-310"
                   },
                   "close": {
-                    "odds": "-330",
+                    "odds": "-350",
                     "link": {
                       "rel": [
                         "away",
@@ -11490,7 +11522,7 @@
                   }
                 }
               },
-              "details": "JUV -330"
+              "details": "JUV -350"
             }
           ],
           "wasSuspended": false,
@@ -12042,7 +12074,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 450,
+                "moneyLine": 425,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -12212,7 +12244,7 @@
                     "odds": "-260"
                   },
                   "close": {
-                    "odds": "-245",
+                    "odds": "-240",
                     "link": {
                       "rel": [
                         "away",
@@ -12237,7 +12269,7 @@
                     "odds": "+450"
                   },
                   "close": {
-                    "odds": "+450",
+                    "odds": "+425",
                     "link": {
                       "rel": [
                         "draw",
@@ -12258,7 +12290,7 @@
                   }
                 }
               },
-              "details": "NEC -245"
+              "details": "NEC -240"
             }
           ],
           "wasSuspended": false,
