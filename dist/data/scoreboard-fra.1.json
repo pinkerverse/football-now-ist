@@ -48,8 +48,31 @@
           },
           "altGameNote": "Ligue 1",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "beIn Sports"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "beIn Sports"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -489,7 +512,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 265,
+                "moneyLine": 260,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -516,7 +539,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-150",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "over",
@@ -544,7 +567,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+115",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "under",
@@ -576,7 +599,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -604,7 +627,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-145",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -634,7 +657,7 @@
                     "odds": "+105"
                   },
                   "close": {
-                    "odds": "+105",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "home",
@@ -659,7 +682,7 @@
                     "odds": "+225"
                   },
                   "close": {
-                    "odds": "+230",
+                    "odds": "+210",
                     "link": {
                       "rel": [
                         "away",
@@ -684,7 +707,7 @@
                     "odds": "+260"
                   },
                   "close": {
-                    "odds": "+265",
+                    "odds": "+260",
                     "link": {
                       "rel": [
                         "draw",
@@ -705,7 +728,7 @@
                   }
                 }
               },
-              "details": "LYON +105"
+              "details": "LYON +120"
             }
           ],
           "wasSuspended": false,
@@ -1262,7 +1285,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-165",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "over",
@@ -1540,8 +1563,31 @@
           },
           "altGameNote": "Ligue 1",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "beIn Sports"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "beIn Sports"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -1996,7 +2042,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 400,
+                "moneyLine": 425,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -2023,7 +2069,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+115",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "over",
@@ -2051,7 +2097,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-155",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "under",
@@ -2083,7 +2129,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -2111,7 +2157,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-150",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -2141,7 +2187,7 @@
                     "odds": "-210"
                   },
                   "close": {
-                    "odds": "-235",
+                    "odds": "-230",
                     "link": {
                       "rel": [
                         "home",
@@ -2166,7 +2212,7 @@
                     "odds": "+450"
                   },
                   "close": {
-                    "odds": "+500",
+                    "odds": "+550",
                     "link": {
                       "rel": [
                         "away",
@@ -2191,7 +2237,7 @@
                     "odds": "+380"
                   },
                   "close": {
-                    "odds": "+400",
+                    "odds": "+425",
                     "link": {
                       "rel": [
                         "draw",
@@ -2212,7 +2258,7 @@
                   }
                 }
               },
-              "details": "PSG -235"
+              "details": "PSG -230"
             }
           ],
           "wasSuspended": false,
@@ -2301,8 +2347,31 @@
           },
           "altGameNote": "Ligue 1",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "beIn Sports"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "beIn Sports"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -2518,7 +2587,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "LWLDL",
+              "form": "WLWLD",
               "score": "0",
               "records": [
                 {
@@ -2742,7 +2811,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 260,
+                "moneyLine": 265,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -2769,7 +2838,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-170",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "over",
@@ -2797,7 +2866,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+125",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "under",
@@ -2829,7 +2898,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+125",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -2857,7 +2926,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-180",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -2887,7 +2956,7 @@
                     "odds": "+135"
                   },
                   "close": {
-                    "odds": "+140",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "home",
@@ -2912,7 +2981,7 @@
                     "odds": "+180"
                   },
                   "close": {
-                    "odds": "+180",
+                    "odds": "+190",
                     "link": {
                       "rel": [
                         "away",
@@ -2937,7 +3006,7 @@
                     "odds": "+245"
                   },
                   "close": {
-                    "odds": "+260",
+                    "odds": "+265",
                     "link": {
                       "rel": [
                         "draw",
@@ -2958,7 +3027,7 @@
                   }
                 }
               },
-              "details": "NICE +140"
+              "details": "NICE +135"
             }
           ],
           "wasSuspended": false,
@@ -3047,8 +3116,31 @@
           },
           "altGameNote": "Ligue 1",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "beIn Sports"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "beIn Sports"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -3264,7 +3356,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "DLWLW",
+              "form": "WDLWL",
               "score": "0",
               "records": [
                 {
@@ -3530,7 +3622,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+130",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "over",
@@ -3558,7 +3650,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-175",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "under",
@@ -3590,7 +3682,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-190",
+                    "odds": "-195",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -3648,7 +3740,7 @@
                     "odds": "+215"
                   },
                   "close": {
-                    "odds": "+205",
+                    "odds": "+200",
                     "link": {
                       "rel": [
                         "home",
@@ -3673,7 +3765,7 @@
                     "odds": "+130"
                   },
                   "close": {
-                    "odds": "+145",
+                    "odds": "+150",
                     "link": {
                       "rel": [
                         "away",
@@ -3719,7 +3811,7 @@
                   }
                 }
               },
-              "details": "LILL +145"
+              "details": "LILL +150"
             }
           ],
           "wasSuspended": false,
@@ -4249,7 +4341,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 240,
+                "moneyLine": 245,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -4276,7 +4368,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-135",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "over",
@@ -4364,7 +4456,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+135",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -4419,7 +4511,7 @@
                     "odds": "+170"
                   },
                   "close": {
-                    "odds": "+150",
+                    "odds": "+155",
                     "link": {
                       "rel": [
                         "away",
@@ -4444,7 +4536,7 @@
                     "odds": "+245"
                   },
                   "close": {
-                    "odds": "+240",
+                    "odds": "+245",
                     "link": {
                       "rel": [
                         "draw",
@@ -4465,7 +4557,7 @@
                   }
                 }
               },
-              "details": "MNS +150"
+              "details": "MNS +155"
             }
           ],
           "wasSuspended": false,
@@ -4995,7 +5087,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 280,
+                "moneyLine": 285,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -5050,7 +5142,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "under",
@@ -5082,7 +5174,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-145",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -5190,7 +5282,7 @@
                     "odds": "+265"
                   },
                   "close": {
-                    "odds": "+280",
+                    "odds": "+285",
                     "link": {
                       "rel": [
                         "draw",
@@ -5300,8 +5392,31 @@
           },
           "altGameNote": "Ligue 1",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "beIn Sports"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "beIn Sports"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -5843,7 +5958,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -5871,7 +5986,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-125",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6502,7 +6617,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 275,
+                "moneyLine": 285,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -6529,7 +6644,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-155",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "over",
@@ -6557,7 +6672,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+115",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "under",
@@ -6589,7 +6704,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-110",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -6617,7 +6732,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-130",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6647,7 +6762,7 @@
                     "odds": "+310"
                   },
                   "close": {
-                    "odds": "+290",
+                    "odds": "+280",
                     "link": {
                       "rel": [
                         "home",
@@ -6672,7 +6787,7 @@
                     "odds": "-130"
                   },
                   "close": {
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "away",
@@ -6697,7 +6812,7 @@
                     "odds": "+275"
                   },
                   "close": {
-                    "odds": "+275",
+                    "odds": "+285",
                     "link": {
                       "rel": [
                         "draw",
@@ -6718,7 +6833,7 @@
                   }
                 }
               },
-              "details": "STR -115"
+              "details": "STR -110"
             }
           ],
           "wasSuspended": false,

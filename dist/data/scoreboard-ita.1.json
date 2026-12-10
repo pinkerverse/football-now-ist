@@ -512,7 +512,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 295,
+                "moneyLine": 300,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -599,7 +599,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+125",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -627,7 +627,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-180",
+                    "odds": "-195",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -657,7 +657,7 @@
                     "odds": "+350"
                   },
                   "close": {
-                    "odds": "+390",
+                    "odds": "+425",
                     "link": {
                       "rel": [
                         "home",
@@ -682,7 +682,7 @@
                     "odds": "-170"
                   },
                   "close": {
-                    "odds": "-170",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "away",
@@ -707,7 +707,7 @@
                     "odds": "+295"
                   },
                   "close": {
-                    "odds": "+295",
+                    "odds": "+300",
                     "link": {
                       "rel": [
                         "draw",
@@ -728,7 +728,7 @@
                   }
                 }
               },
-              "details": "FIO -170"
+              "details": "FIO -185"
             }
           ],
           "wasSuspended": false,
@@ -820,6 +820,21 @@
           "geoBroadcasts": [
             {
               "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "CBSSN"
+              },
+              "lang": "en",
+              "region": "us"
+            },
+            {
+              "type": {
                 "id": "4",
                 "shortName": "STREAMING"
               },
@@ -838,6 +853,7 @@
             {
               "market": "national",
               "names": [
+                "CBSSN",
                 "Paramount+"
               ]
             }
@@ -851,7 +867,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "DWWWD",
+              "form": "LDWWW",
               "score": "0",
               "records": [
                 {
@@ -2122,7 +2138,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-150",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "under",
@@ -2367,8 +2383,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $195",
-              "numberAvailable": 20,
+              "summary": "Tickets as low as $193",
+              "numberAvailable": 16,
               "links": [
                 {
                   "href": "https://www.vividseats.com/atalanta-bc-tickets-gewiss-stadium-12-19-2026--sports-soccer/production/7154448?wsUser=717"
@@ -4688,8 +4704,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $148",
-              "numberAvailable": 676,
+              "summary": "Tickets as low as $146",
+              "numberAvailable": 669,
               "links": [
                 {
                   "href": "https://www.vividseats.com/as-roma-tickets-rome-stadio-olimpico-12-19-2026/production/7145709?wsUser=717"
@@ -5957,7 +5973,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 210,
+                "moneyLine": 220,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -6012,7 +6028,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "under",
@@ -6044,7 +6060,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+140",
+                    "odds": "+150",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -6072,7 +6088,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-205",
+                    "odds": "-210",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6102,7 +6118,7 @@
                     "odds": "+135"
                   },
                   "close": {
-                    "odds": "+145",
+                    "odds": "+155",
                     "link": {
                       "rel": [
                         "home",
@@ -6127,7 +6143,7 @@
                     "odds": "+175"
                   },
                   "close": {
-                    "odds": "+175",
+                    "odds": "+165",
                     "link": {
                       "rel": [
                         "away",
@@ -6152,7 +6168,7 @@
                     "odds": "+210"
                   },
                   "close": {
-                    "odds": "+210",
+                    "odds": "+220",
                     "link": {
                       "rel": [
                         "draw",
@@ -6173,7 +6189,7 @@
                   }
                 }
               },
-              "details": "CAG +145"
+              "details": "CAG +155"
             }
           ],
           "wasSuspended": false,
@@ -6257,8 +6273,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $178",
-              "numberAvailable": 34,
+              "summary": "Tickets as low as $172",
+              "numberAvailable": 36,
               "links": [
                 {
                   "href": "https://www.vividseats.com/como-1907-tickets-como-stadio-giuseppe-sinigaglia-12-12-2026/production/7145681?wsUser=717"
@@ -6310,7 +6326,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "LLWWW",
+              "form": "DLLWW",
               "score": "0",
               "records": [
                 {
@@ -6744,7 +6760,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 285,
+                "moneyLine": 290,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -6831,7 +6847,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-190",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -6859,7 +6875,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+130",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6914,7 +6930,7 @@
                     "odds": "+425"
                   },
                   "close": {
-                    "odds": "+425",
+                    "odds": "+450",
                     "link": {
                       "rel": [
                         "away",
@@ -6939,7 +6955,7 @@
                     "odds": "+300"
                   },
                   "close": {
-                    "odds": "+285",
+                    "odds": "+290",
                     "link": {
                       "rel": [
                         "draw",
@@ -7617,7 +7633,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+120",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -7645,7 +7661,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-185",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -7675,7 +7691,7 @@
                     "odds": "+125"
                   },
                   "close": {
-                    "odds": "+130",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "home",
@@ -7700,7 +7716,7 @@
                     "odds": "+190"
                   },
                   "close": {
-                    "odds": "+185",
+                    "odds": "+195",
                     "link": {
                       "rel": [
                         "away",
@@ -7746,7 +7762,7 @@
                   }
                 }
               },
-              "details": "FIO +130"
+              "details": "FIO +125"
             }
           ],
           "wasSuspended": false,
@@ -9083,7 +9099,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 230,
+                "moneyLine": 235,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -9110,7 +9126,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "over",
@@ -9138,7 +9154,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "under",
@@ -9170,7 +9186,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+140",
+                    "odds": "+145",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -9198,7 +9214,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-210",
+                    "odds": "-200",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -9278,7 +9294,7 @@
                     "odds": "+235"
                   },
                   "close": {
-                    "odds": "+230",
+                    "odds": "+235",
                     "link": {
                       "rel": [
                         "draw",
@@ -9628,7 +9644,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "DWWWD",
+              "form": "LDWWW",
               "score": "0",
               "records": [
                 {
@@ -13280,7 +13296,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $65",
-              "numberAvailable": 1385,
+              "numberAvailable": 1691,
               "links": [
                 {
                   "href": "https://www.vividseats.com/ac-milan-tickets-san-siro---milan-12-19-2026--sports-soccer/production/7148351?wsUser=717"
@@ -13538,7 +13554,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "LLWWW",
+              "form": "DLLWW",
               "score": "0",
               "records": [
                 {
