@@ -19,7 +19,7 @@
           "startDate": "2026-12-10T20:00Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -1007,9 +1007,9 @@
           "uid": "s:600~l:776~e:401915486~c:401915486",
           "date": "2026-12-10T20:00Z",
           "startDate": "2026-12-10T20:00Z",
-          "attendance": 0,
+          "attendance": 21314,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -1208,7 +1208,7 @@
                 {
                   "name": "goalAssists",
                   "abbreviation": "A",
-                  "displayValue": "1"
+                  "displayValue": "0"
                 },
                 {
                   "name": "possessionPct",
@@ -1218,12 +1218,12 @@
                 {
                   "name": "shotAssists",
                   "abbreviation": "SHAST",
-                  "displayValue": "7"
+                  "displayValue": "6"
                 },
                 {
                   "name": "shotsOnTarget",
                   "abbreviation": "SOG",
-                  "displayValue": "2"
+                  "displayValue": "1"
                 },
                 {
                   "name": "totalGoals",
@@ -1233,7 +1233,7 @@
                 {
                   "name": "totalShots",
                   "abbreviation": "SHOT",
-                  "displayValue": "10"
+                  "displayValue": "9"
                 }
               ]
             },
@@ -1412,8 +1412,8 @@
           "details": [
             {
               "type": {
-                "id": "137",
-                "text": "Goal - Header"
+                "id": "97",
+                "text": "Own Goal"
               },
               "clock": {
                 "value": 296.0,
@@ -1427,17 +1427,17 @@
               "redCard": false,
               "yellowCard": false,
               "penaltyKick": false,
-              "ownGoal": false,
+              "ownGoal": true,
               "shootout": false,
               "athletesInvolved": [
                 {
-                  "id": "329971",
-                  "displayName": "Yannick Agnero",
-                  "shortName": "M. Agnero",
-                  "fullName": "Yannick Agnero",
-                  "jersey": "7",
+                  "id": "304742",
+                  "displayName": "Nathan Zohoré",
+                  "shortName": "N. Zohoré",
+                  "fullName": "Nathan Zohoré",
+                  "jersey": "5",
                   "team": {
-                    "id": "2990"
+                    "id": "622"
                   },
                   "links": [
                     {
@@ -1446,11 +1446,11 @@
                         "desktop",
                         "athlete"
                       ],
-                      "href": "https://www.espn.com/soccer/player/_/id/329971/yannick-agnero",
+                      "href": "https://www.espn.com/soccer/player/_/id/304742/nathan-zohore",
                       "isHidden": false
                     }
                   ],
-                  "position": "F"
+                  "position": "CD-L"
                 }
               ]
             },
@@ -1538,7 +1538,7 @@
                       "isHidden": false
                     }
                   ],
-                  "position": "F"
+                  "position": "CF-L"
                 }
               ]
             },
@@ -1608,9 +1608,9 @@
               "athletesInvolved": [
                 {
                   "id": "329971",
-                  "displayName": "Yannick Agnero",
-                  "shortName": "M. Agnero",
-                  "fullName": "Yannick Agnero",
+                  "displayName": "Yannick",
+                  "shortName": "Yannick",
+                  "fullName": "Yannick",
                   "jersey": "7",
                   "team": {
                     "id": "2990"
@@ -1622,7 +1622,7 @@
                         "desktop",
                         "athlete"
                       ],
-                      "href": "https://www.espn.com/soccer/player/_/id/329971/yannick-agnero",
+                      "href": "https://www.espn.com/soccer/player/_/id/329971/yannick",
                       "isHidden": false
                     }
                   ],
@@ -1636,7 +1636,7 @@
                 "text": "Red Card"
               },
               "clock": {
-                "value": 3751.0,
+                "value": 3750.0,
                 "displayValue": "63'"
               },
               "team": {
@@ -1680,7 +1680,7 @@
                 "text": "Yellow Card"
               },
               "clock": {
-                "value": 4772.0,
+                "value": 4770.0,
                 "displayValue": "80'"
               },
               "team": {
@@ -1724,7 +1724,7 @@
                 "text": "Yellow Card"
               },
               "clock": {
-                "value": 4780.0,
+                "value": 4782.0,
                 "displayValue": "80'"
               },
               "team": {
@@ -1758,7 +1758,7 @@
                       "isHidden": false
                     }
                   ],
-                  "position": "CM"
+                  "position": "CM-R"
                 }
               ]
             },
@@ -1768,7 +1768,7 @@
                 "text": "Yellow Card"
               },
               "clock": {
-                "value": 4786.0,
+                "value": 4783.0,
                 "displayValue": "80'"
               },
               "team": {
@@ -1980,7 +1980,7 @@
           "startDate": "2026-12-10T17:45Z",
           "attendance": 6040,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+3'",
@@ -2777,7 +2777,7 @@
           "startDate": "2026-12-10T20:00Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+13'",
@@ -3638,7 +3638,7 @@
           "startDate": "2026-12-10T20:00Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",
@@ -4347,9 +4347,9 @@
           "uid": "s:600~l:776~e:401915490~c:401915490",
           "date": "2026-12-10T20:00Z",
           "startDate": "2026-12-10T20:00Z",
-          "attendance": 0,
+          "attendance": 20126,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",
@@ -4548,12 +4548,12 @@
                 {
                   "name": "goalAssists",
                   "abbreviation": "A",
-                  "displayValue": "3"
+                  "displayValue": "2"
                 },
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "67.3"
+                  "displayValue": "67.2"
                 },
                 {
                   "name": "shotAssists",
@@ -4563,7 +4563,7 @@
                 {
                   "name": "shotsOnTarget",
                   "abbreviation": "SOG",
-                  "displayValue": "8"
+                  "displayValue": "7"
                 },
                 {
                   "name": "totalGoals",
@@ -4721,7 +4721,7 @@
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "32.7"
+                  "displayValue": "32.8"
                 },
                 {
                   "name": "shotAssists",
@@ -4929,7 +4929,7 @@
                 "text": "Goal"
               },
               "clock": {
-                "value": 3993.0,
+                "value": 3994.0,
                 "displayValue": "67'"
               },
               "team": {
@@ -4969,8 +4969,8 @@
             },
             {
               "type": {
-                "id": "70",
-                "text": "Goal"
+                "id": "97",
+                "text": "Own Goal"
               },
               "clock": {
                 "value": 4328.0,
@@ -4984,17 +4984,17 @@
               "redCard": false,
               "yellowCard": false,
               "penaltyKick": false,
-              "ownGoal": false,
+              "ownGoal": true,
               "shootout": false,
               "athletesInvolved": [
                 {
-                  "id": "256587",
-                  "displayName": "Takefusa Kubo",
-                  "shortName": "T. Kubo",
-                  "fullName": "Takefusa Kubo",
-                  "jersey": "14",
+                  "id": "269654",
+                  "displayName": "Lucas Paes",
+                  "shortName": "L. Paes",
+                  "fullName": "Lucas Paes",
+                  "jersey": "1",
                   "team": {
-                    "id": "89"
+                    "id": "21615"
                   },
                   "links": [
                     {
@@ -5003,11 +5003,11 @@
                         "desktop",
                         "athlete"
                       ],
-                      "href": "https://www.espn.com/soccer/player/_/id/256587/takefusa-kubo",
+                      "href": "https://www.espn.com/soccer/player/_/id/269654/lucas-paes",
                       "isHidden": false
                     }
                   ],
-                  "position": "AM-R"
+                  "position": "G"
                 }
               ]
             },
@@ -5017,7 +5017,7 @@
                 "text": "Yellow Card"
               },
               "clock": {
-                "value": 4435.0,
+                "value": 4432.0,
                 "displayValue": "74'"
               },
               "team": {
@@ -5277,7 +5277,7 @@
           "startDate": "2026-12-10T20:00Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+3'",
@@ -6167,7 +6167,7 @@
           "startDate": "2026-12-10T20:00Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -6966,7 +6966,7 @@
           "startDate": "2026-12-10T20:00Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+3'",
@@ -7654,7 +7654,7 @@
           "startDate": "2026-12-10T17:45Z",
           "attendance": 17942,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+3'",
@@ -8502,7 +8502,7 @@
           "startDate": "2026-12-10T17:45Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -9184,7 +9184,7 @@
           "startDate": "2026-12-10T17:45Z",
           "attendance": 17641,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -9957,7 +9957,7 @@
           "startDate": "2026-12-10T17:45Z",
           "attendance": 22604,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+9'",
@@ -10885,7 +10885,7 @@
           "startDate": "2026-12-10T17:45Z",
           "attendance": 10619,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+3'",
@@ -11684,7 +11684,7 @@
           "startDate": "2026-12-10T17:45Z",
           "attendance": 5922,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+3'",
@@ -12483,7 +12483,7 @@
           "startDate": "2026-12-10T17:45Z",
           "attendance": 3550,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+6'",
@@ -13372,7 +13372,7 @@
           "startDate": "2026-12-10T20:00Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",
@@ -14298,7 +14298,7 @@
           "startDate": "2026-12-10T17:45Z",
           "attendance": 14721,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
