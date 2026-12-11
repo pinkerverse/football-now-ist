@@ -82,7 +82,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "WLDWL",
+              "form": "DWLDW",
               "score": "0",
               "records": [
                 {
@@ -288,7 +288,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "WWWLW",
+              "form": "DWWWL",
               "score": "0",
               "records": [
                 {
@@ -512,7 +512,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 260,
+                "moneyLine": 265,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -567,7 +567,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "under",
@@ -599,7 +599,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -682,7 +682,7 @@
                     "odds": "+225"
                   },
                   "close": {
-                    "odds": "+210",
+                    "odds": "+215",
                     "link": {
                       "rel": [
                         "away",
@@ -707,7 +707,7 @@
                     "odds": "+260"
                   },
                   "close": {
-                    "odds": "+260",
+                    "odds": "+265",
                     "link": {
                       "rel": [
                         "draw",
@@ -828,7 +828,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "WLLDL",
+              "form": "WWLLD",
               "score": "0",
               "records": [
                 {
@@ -1034,7 +1034,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "WWWDD",
+              "form": "DWWWD",
               "score": "0",
               "records": [
                 {
@@ -1258,7 +1258,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 260,
+                "moneyLine": 270,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -1285,7 +1285,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-170",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "over",
@@ -1313,7 +1313,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+125",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "under",
@@ -1345,7 +1345,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+130",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -1373,7 +1373,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-190",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -1403,7 +1403,7 @@
                     "odds": "+130"
                   },
                   "close": {
-                    "odds": "+145",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "home",
@@ -1428,7 +1428,7 @@
                     "odds": "+180"
                   },
                   "close": {
-                    "odds": "+170",
+                    "odds": "+180",
                     "link": {
                       "rel": [
                         "away",
@@ -1453,7 +1453,7 @@
                     "odds": "+255"
                   },
                   "close": {
-                    "odds": "+260",
+                    "odds": "+270",
                     "link": {
                       "rel": [
                         "draw",
@@ -1474,7 +1474,7 @@
                   }
                 }
               },
-              "details": "REN +145"
+              "details": "REN +140"
             }
           ],
           "wasSuspended": false,
@@ -2838,7 +2838,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-165",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "over",
@@ -3650,7 +3650,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-180",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "under",
@@ -3682,7 +3682,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-195",
+                    "odds": "-190",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -3710,7 +3710,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+130",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -4396,7 +4396,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+100",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "under",
@@ -5871,7 +5871,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 275,
+                "moneyLine": 280,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -5898,7 +5898,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-130",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "over",
@@ -5926,7 +5926,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "under",
@@ -5958,7 +5958,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -5986,7 +5986,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6016,7 +6016,7 @@
                     "odds": "+235"
                   },
                   "close": {
-                    "odds": "+310",
+                    "odds": "+295",
                     "link": {
                       "rel": [
                         "home",
@@ -6066,7 +6066,7 @@
                     "odds": "+255"
                   },
                   "close": {
-                    "odds": "+275",
+                    "odds": "+280",
                     "link": {
                       "rel": [
                         "draw",

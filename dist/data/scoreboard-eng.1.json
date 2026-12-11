@@ -43,8 +43,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $97",
-              "numberAvailable": 126,
+              "summary": "Tickets as low as $92",
+              "numberAvailable": 123,
               "links": [
                 {
                   "href": "https://www.vividseats.com/sunderland-fc-tickets-stadium-of-light-12-19-2026--sports-soccer/production/7188705?wsUser=717"
@@ -73,7 +73,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "WLLDD",
+              "form": "LWLLD",
               "score": "0",
               "records": [
                 {
@@ -279,7 +279,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "DLLWL",
+              "form": "DDLLW",
               "score": "0",
               "records": [
                 {
@@ -833,7 +833,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "DDLWL",
+              "form": "DDDLW",
               "score": "0",
               "records": [
                 {
@@ -1608,7 +1608,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "LDWWW",
+              "form": "LLDWW",
               "score": "0",
               "records": [
                 {
@@ -2339,7 +2339,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $62",
-              "numberAvailable": 106,
+              "numberAvailable": 86,
               "links": [
                 {
                   "href": "https://www.vividseats.com/sunderland-fc-tickets-stadium-of-light-12-12-2026--sports-soccer/production/7188689?wsUser=717"
@@ -2391,7 +2391,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "WLLDD",
+              "form": "LWLLD",
               "score": "0",
               "records": [
                 {
@@ -2821,7 +2821,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 210,
+                "moneyLine": 215,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -2848,7 +2848,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+130",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "over",
@@ -2908,7 +2908,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-185",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -2936,7 +2936,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+125",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -2966,7 +2966,7 @@
                     "odds": "+195"
                   },
                   "close": {
-                    "odds": "+215",
+                    "odds": "+265",
                     "link": {
                       "rel": [
                         "home",
@@ -2991,7 +2991,7 @@
                     "odds": "+140"
                   },
                   "close": {
-                    "odds": "+140",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "away",
@@ -3016,7 +3016,7 @@
                     "odds": "+225"
                   },
                   "close": {
-                    "odds": "+210",
+                    "odds": "+215",
                     "link": {
                       "rel": [
                         "draw",
@@ -3037,7 +3037,7 @@
                   }
                 }
               },
-              "details": "NFO +140"
+              "details": "NFO +120"
             }
           ],
           "wasSuspended": false,
@@ -3122,7 +3122,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $88",
-              "numberAvailable": 1318,
+              "numberAvailable": 880,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-city-fc-tickets-etihad-stadium-12-12-2026--sports-soccer/production/7188397?wsUser=717"
@@ -3647,7 +3647,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "over",
@@ -3707,7 +3707,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+130",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -3735,7 +3735,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-185",
+                    "odds": "-190",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -3920,8 +3920,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $260",
-              "numberAvailable": 487,
+              "summary": "Tickets as low as $180",
+              "numberAvailable": 475,
               "links": [
                 {
                   "href": "https://www.vividseats.com/liverpool-fc-tickets-anfield-stadium-12-12-2026--sports-soccer/production/7188687?wsUser=717"
@@ -4446,7 +4446,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-140",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "over",
@@ -4719,8 +4719,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $130",
-              "numberAvailable": 44,
+              "summary": "Tickets as low as $120",
+              "numberAvailable": 33,
               "links": [
                 {
                   "href": "https://www.vividseats.com/ipswich-town-fc-tickets-portman-road-stadium-12-12-2026--sports-soccer/production/7188685?wsUser=717"
@@ -5229,7 +5229,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-155",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "over",
@@ -5257,7 +5257,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+125",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "under",
@@ -5289,7 +5289,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-130",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -5555,7 +5555,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "DDLWL",
+              "form": "DDDLW",
               "score": "0",
               "records": [
                 {
@@ -6012,7 +6012,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-145",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "over",
@@ -6072,7 +6072,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-170",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -6100,7 +6100,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+115",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6130,7 +6130,7 @@
                     "odds": "-165"
                   },
                   "close": {
-                    "odds": "-155",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "home",
@@ -6155,7 +6155,7 @@
                     "odds": "+400"
                   },
                   "close": {
-                    "odds": "+390",
+                    "odds": "+380",
                     "link": {
                       "rel": [
                         "away",
@@ -6201,7 +6201,7 @@
                   }
                 }
               },
-              "details": "BHA -155"
+              "details": "BHA -145"
             }
           ],
           "wasSuspended": false,
@@ -6285,8 +6285,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $199",
-              "numberAvailable": 4935,
+              "summary": "Tickets as low as $175",
+              "numberAvailable": 4898,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arsenal-fc-tickets-emirates-stadium-12-12-2026--sports-soccer/production/7188357?wsUser=717"
@@ -6544,7 +6544,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "LDWWW",
+              "form": "LLDWW",
               "score": "0",
               "records": [
                 {
@@ -6810,7 +6810,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-135",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "over",
@@ -6838,7 +6838,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "under",
@@ -6870,7 +6870,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-190",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -6898,7 +6898,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+130",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6928,7 +6928,7 @@
                     "odds": "-185"
                   },
                   "close": {
-                    "odds": "-170",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "home",
@@ -6953,7 +6953,7 @@
                     "odds": "+450"
                   },
                   "close": {
-                    "odds": "+425",
+                    "odds": "+450",
                     "link": {
                       "rel": [
                         "away",
@@ -6999,7 +6999,7 @@
                   }
                 }
               },
-              "details": "ARS -170"
+              "details": "ARS -160"
             }
           ],
           "wasSuspended": false,
@@ -7843,8 +7843,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $85",
-              "numberAvailable": 972,
+              "summary": "Tickets as low as $93",
+              "numberAvailable": 961,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-city-fc-tickets-etihad-stadium-12-19-2026--sports-soccer/production/7188399?wsUser=717"
@@ -9363,8 +9363,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $164",
-              "numberAvailable": 91,
+              "summary": "Tickets as low as $127",
+              "numberAvailable": 92,
               "links": [
                 {
                   "href": "https://www.vividseats.com/leeds-united-fc-tickets-elland-road-12-19-2026--sports-soccer/production/7188699?wsUser=717"
@@ -10123,8 +10123,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $220",
-              "numberAvailable": 590,
+              "summary": "Tickets as low as $218",
+              "numberAvailable": 612,
               "links": [
                 {
                   "href": "https://www.vividseats.com/chelsea-fc-tickets-stamford-bridge-12-19-2026--sports-soccer/production/7188697?wsUser=717"
@@ -10898,8 +10898,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $368",
-              "numberAvailable": 72,
+              "summary": "Tickets as low as $354",
+              "numberAvailable": 71,
               "links": [
                 {
                   "href": "https://www.vividseats.com/brentford-fc-tickets-gtech-community-stadium-12-19-2026--sports-soccer/production/7188693?wsUser=717"
@@ -11673,8 +11673,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $383",
-              "numberAvailable": 2785,
+              "summary": "Tickets as low as $385",
+              "numberAvailable": 2780,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arsenal-fc-tickets-emirates-stadium-12-19-2026--sports-soccer/production/7188359?wsUser=717"
@@ -12974,7 +12974,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-120",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "over",
@@ -13002,7 +13002,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "under",
@@ -13062,7 +13062,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-150",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -13247,8 +13247,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $134",
-              "numberAvailable": 668,
+              "summary": "Tickets as low as $125",
+              "numberAvailable": 501,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fulham-fc-tickets-craven-cottage-12-12-2026--sports-soccer/production/7188681?wsUser=717"
@@ -13800,7 +13800,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+110",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "under",
@@ -14046,7 +14046,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $146",
-              "numberAvailable": 1133,
+              "numberAvailable": 901,
               "links": [
                 {
                   "href": "https://www.vividseats.com/crystal-palace-fc-tickets-selhurst-park-stadium-12-12-2026--sports-soccer/production/7188679?wsUser=717"
@@ -14098,7 +14098,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "DLLWL",
+              "form": "DDLLW",
               "score": "0",
               "records": [
                 {
@@ -14528,7 +14528,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 280,
+                "moneyLine": 285,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -14583,7 +14583,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-175",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "under",
@@ -14615,7 +14615,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-140",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -14643,7 +14643,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -14673,7 +14673,7 @@
                     "odds": "+230"
                   },
                   "close": {
-                    "odds": "+225",
+                    "odds": "+230",
                     "link": {
                       "rel": [
                         "home",
@@ -14723,7 +14723,7 @@
                     "odds": "+270"
                   },
                   "close": {
-                    "odds": "+280",
+                    "odds": "+285",
                     "link": {
                       "rel": [
                         "draw",
@@ -14828,7 +14828,7 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $144",
+              "summary": "Tickets as low as $129",
               "numberAvailable": 11,
               "links": [
                 {
@@ -15327,7 +15327,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 245,
+                "moneyLine": 250,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -15354,7 +15354,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-160",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "over",
@@ -15414,7 +15414,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -15472,7 +15472,7 @@
                     "odds": "+265"
                   },
                   "close": {
-                    "odds": "+270",
+                    "odds": "+275",
                     "link": {
                       "rel": [
                         "home",
@@ -15497,7 +15497,7 @@
                     "odds": "-115"
                   },
                   "close": {
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "away",
@@ -15522,7 +15522,7 @@
                     "odds": "+275"
                   },
                   "close": {
-                    "odds": "+245",
+                    "odds": "+250",
                     "link": {
                       "rel": [
                         "draw",
@@ -15543,7 +15543,7 @@
                   }
                 }
               },
-              "details": "AVL +100"
+              "details": "AVL +105"
             }
           ],
           "wasSuspended": false,
