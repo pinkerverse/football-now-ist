@@ -397,16 +397,15 @@
                       "displayValue": "0",
                       "value": 0.0,
                       "athlete": {
-                        "id": "200139",
-                        "displayName": "Damion Lowe",
-                        "shortName": "D. Lowe",
-                        "fullName": "Damion Lowe",
-                        "jersey": "17",
+                        "id": "329260",
+                        "displayName": "Brandon Cover",
+                        "shortName": "B. Cover",
+                        "fullName": "Brandon Cover",
+                        "jersey": "3",
                         "active": true,
                         "team": {
                           "id": "1038"
                         },
-                        "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/200139.png",
                         "links": [
                           {
                             "rel": [
@@ -414,7 +413,7 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/soccer/player/_/id/200139/damion-lowe",
+                            "href": "https://www.espn.com/soccer/player/_/id/329260/brandon-cover",
                             "isHidden": false
                           }
                         ],
@@ -438,16 +437,15 @@
                       "displayValue": "0",
                       "value": 0.0,
                       "athlete": {
-                        "id": "200139",
-                        "displayName": "Damion Lowe",
-                        "shortName": "D. Lowe",
-                        "fullName": "Damion Lowe",
-                        "jersey": "17",
+                        "id": "329260",
+                        "displayName": "Brandon Cover",
+                        "shortName": "B. Cover",
+                        "fullName": "Brandon Cover",
+                        "jersey": "3",
                         "active": true,
                         "team": {
                           "id": "1038"
                         },
-                        "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/200139.png",
                         "links": [
                           {
                             "rel": [
@@ -455,7 +453,7 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/soccer/player/_/id/200139/damion-lowe",
+                            "href": "https://www.espn.com/soccer/player/_/id/329260/brandon-cover",
                             "isHidden": false
                           }
                         ],

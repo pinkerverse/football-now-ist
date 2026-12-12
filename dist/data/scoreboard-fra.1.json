@@ -512,7 +512,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 265,
+                "moneyLine": 255,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -627,7 +627,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-155",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -682,7 +682,7 @@
                     "odds": "+225"
                   },
                   "close": {
-                    "odds": "+215",
+                    "odds": "+220",
                     "link": {
                       "rel": [
                         "away",
@@ -707,7 +707,7 @@
                     "odds": "+260"
                   },
                   "close": {
-                    "odds": "+265",
+                    "odds": "+255",
                     "link": {
                       "rel": [
                         "draw",
@@ -1345,7 +1345,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+125",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -1373,7 +1373,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-175",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -1403,7 +1403,7 @@
                     "odds": "+130"
                   },
                   "close": {
-                    "odds": "+140",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "home",
@@ -1428,7 +1428,7 @@
                     "odds": "+180"
                   },
                   "close": {
-                    "odds": "+180",
+                    "odds": "+185",
                     "link": {
                       "rel": [
                         "away",
@@ -1474,7 +1474,7 @@
                   }
                 }
               },
-              "details": "REN +140"
+              "details": "REN +135"
             }
           ],
           "wasSuspended": false,
@@ -2042,7 +2042,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 425,
+                "moneyLine": 380,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -2069,7 +2069,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+120",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "over",
@@ -2097,7 +2097,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-150",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "under",
@@ -2129,7 +2129,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+105",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -2157,7 +2157,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-145",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -2187,7 +2187,7 @@
                     "odds": "-210"
                   },
                   "close": {
-                    "odds": "-230",
+                    "odds": "-200",
                     "link": {
                       "rel": [
                         "home",
@@ -2212,7 +2212,7 @@
                     "odds": "+450"
                   },
                   "close": {
-                    "odds": "+550",
+                    "odds": "+475",
                     "link": {
                       "rel": [
                         "away",
@@ -2237,7 +2237,7 @@
                     "odds": "+380"
                   },
                   "close": {
-                    "odds": "+425",
+                    "odds": "+380",
                     "link": {
                       "rel": [
                         "draw",
@@ -2258,7 +2258,7 @@
                   }
                 }
               },
-              "details": "PSG -230"
+              "details": "PSG -200"
             }
           ],
           "wasSuspended": false,
@@ -2866,7 +2866,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+130",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "under",
@@ -2898,7 +2898,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+120",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -2926,7 +2926,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-170",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -3622,7 +3622,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+135",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "over",
@@ -3650,7 +3650,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-170",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "under",
@@ -4341,7 +4341,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 245,
+                "moneyLine": 230,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -4368,7 +4368,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-125",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "over",
@@ -4396,7 +4396,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-105",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "under",
@@ -4427,14 +4427,14 @@
                     "odds": "+125"
                   },
                   "close": {
-                    "line": "+0.5",
-                    "odds": "-195",
+                    "line": "-0.5",
+                    "odds": "+145",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116327%3Foutcomes%3D0HC87489057P50_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116327%3Foutcomes%3D0HC87489057N50_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -4443,7 +4443,7 @@
                           "gameId": 401876373,
                           "betSide": "home",
                           "betType": "straight",
-                          "betDetails": "Spread:HAC+0.5"
+                          "betDetails": "Spread:HAC-0.5"
                         }
                       }
                     }
@@ -4455,14 +4455,14 @@
                     "odds": "-195"
                   },
                   "close": {
-                    "line": "-0.5",
-                    "odds": "+140",
+                    "line": "+0.5",
+                    "odds": "-205",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116327%3Foutcomes%3D0HC87489057N50_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116327%3Foutcomes%3D0HC87489057P50_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -4471,7 +4471,7 @@
                           "gameId": 401876373,
                           "betSide": "away",
                           "betType": "straight",
-                          "betDetails": "Spread:MNS-0.5"
+                          "betDetails": "Spread:MNS+0.5"
                         }
                       }
                     }
@@ -4486,7 +4486,7 @@
                     "odds": "+145"
                   },
                   "close": {
-                    "odds": "+175",
+                    "odds": "+165",
                     "link": {
                       "rel": [
                         "home",
@@ -4511,7 +4511,7 @@
                     "odds": "+170"
                   },
                   "close": {
-                    "odds": "+155",
+                    "odds": "+175",
                     "link": {
                       "rel": [
                         "away",
@@ -4536,7 +4536,7 @@
                     "odds": "+245"
                   },
                   "close": {
-                    "odds": "+245",
+                    "odds": "+230",
                     "link": {
                       "rel": [
                         "draw",
@@ -4557,7 +4557,7 @@
                   }
                 }
               },
-              "details": "MNS +155"
+              "details": "HAC +165"
             }
           ],
           "wasSuspended": false,
@@ -5087,7 +5087,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 285,
+                "moneyLine": 290,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -5114,7 +5114,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-125",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "over",
@@ -5142,7 +5142,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+100",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "under",
@@ -5174,7 +5174,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-140",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -5202,7 +5202,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -5232,7 +5232,7 @@
                     "odds": "-125"
                   },
                   "close": {
-                    "odds": "-130",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "home",
@@ -5257,7 +5257,7 @@
                     "odds": "+320"
                   },
                   "close": {
-                    "odds": "+340",
+                    "odds": "+360",
                     "link": {
                       "rel": [
                         "away",
@@ -5282,7 +5282,7 @@
                     "odds": "+265"
                   },
                   "close": {
-                    "odds": "+285",
+                    "odds": "+290",
                     "link": {
                       "rel": [
                         "draw",
@@ -5303,7 +5303,7 @@
                   }
                 }
               },
-              "details": "BRE -130"
+              "details": "BRE -135"
             }
           ],
           "wasSuspended": false,
@@ -5365,16 +5365,17 @@
           "timeValid": true,
           "recent": false,
           "status": {
-            "clock": 0.0,
-            "displayClock": "0'",
+            "clock": 5400.0,
+            "displayClock": "90'+4'",
+            "period": 2,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Fri, December 11th at 2:45 PM EST",
-              "shortDetail": "Scheduled"
+              "id": "28",
+              "name": "STATUS_FULL_TIME",
+              "state": "post",
+              "completed": true,
+              "description": "Full Time",
+              "detail": "FT",
+              "shortDetail": "FT"
             }
           },
           "venue": {
@@ -5426,13 +5427,13 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "DLDLL",
-              "score": "0",
+              "form": "DDLDL",
+              "score": "1",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "3-3-7",
+                  "summary": "3-4-7",
                   "abbreviation": "Total"
                 }
               ],
@@ -5541,87 +5542,51 @@
                   "id": "4617"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "7",
-                      "value": 7.0,
-                      "athlete": {
-                        "id": "293347",
-                        "displayName": "Cameron Archer",
-                        "shortName": "C. Archer",
-                        "fullName": "Cameron Archer",
-                        "jersey": "9",
-                        "active": true,
-                        "team": {
-                          "id": "172"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/293347/cameron-archer",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "172"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "17"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "4"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "45.5"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "9"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "3"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "7",
-                      "value": 7.0,
-                      "athlete": {
-                        "id": "293347",
-                        "displayName": "Cameron Archer",
-                        "shortName": "C. Archer",
-                        "fullName": "Cameron Archer",
-                        "jersey": "9",
-                        "active": true,
-                        "team": {
-                          "id": "172"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/293347/cameron-archer",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "172"
-                      }
-                    }
-                  ]
+                  "displayValue": "1"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "10"
                 }
               ]
             },
@@ -5632,13 +5597,13 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "LWDWL",
-              "score": "0",
+              "form": "DLWDW",
+              "score": "1",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "4-5-4",
+                  "summary": "4-6-4",
                   "abbreviation": "Total"
                 }
               ],
@@ -5747,348 +5712,324 @@
                   "id": "10379"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "6",
-                      "value": 6.0,
-                      "athlete": {
-                        "id": "306664",
-                        "displayName": "Casper Tengstedt",
-                        "shortName": "C. Tengstedt",
-                        "fullName": "Casper Tengstedt",
-                        "jersey": "20",
-                        "active": true,
-                        "team": {
-                          "id": "179"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/306664/casper-tengstedt",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "179"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "15"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "8"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "54.5"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "12"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "5"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "6",
-                      "value": 6.0,
-                      "athlete": {
-                        "id": "306664",
-                        "displayName": "Casper Tengstedt",
-                        "shortName": "C. Tengstedt",
-                        "fullName": "Casper Tengstedt",
-                        "jersey": "20",
-                        "active": true,
-                        "team": {
-                          "id": "179"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/306664/casper-tengstedt",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "179"
-                      }
-                    }
-                  ]
+                  "displayValue": "1"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "16"
                 }
               ]
             }
           ],
-          "details": [],
-          "odds": [
+          "details": [
             {
-              "overUnder": 2.5,
-              "link": {
-                "language": "en-US",
-                "rel": [
-                  "game",
-                  "desktop",
-                  "bets"
-                ],
-                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116324",
-                "text": "Game",
-                "shortText": "Game",
-                "isExternal": true,
-                "isPremium": false,
-                "isHidden": false
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "provider": {
-                "id": "100",
-                "name": "DraftKings",
-                "priority": 1,
-                "displayName": "DraftKings",
-                "logos": [
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
-                    "rel": [
-                      "light"
-                    ]
+              "clock": {
+                "value": 2481.0,
+                "displayValue": "42'"
+              },
+              "team": {
+                "id": "172"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "415461",
+                  "displayName": "Mamoudou Cissokho",
+                  "shortName": "M. Cissokho",
+                  "fullName": "Mamoudou Cissokho",
+                  "jersey": "44",
+                  "team": {
+                    "id": "172"
                   },
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
-                    "rel": [
-                      "dark"
-                    ]
-                  }
-                ]
-              },
-              "drawOdds": {
-                "moneyLine": 280,
-                "link": {
-                  "language": "en-US",
-                  "rel": [
-                    "draw",
-                    "desktop",
-                    "bets",
-                    "draftkings"
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/415461/mamoudou-cissokho",
+                      "isHidden": false
+                    }
                   ],
-                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116324%3Foutcomes%3D0ML87488763_2",
-                  "text": "Draw Bet",
-                  "shortText": "Draw Bet",
-                  "isExternal": true,
-                  "isPremium": false,
-                  "isHidden": false
+                  "position": "AM-R"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
               },
-              "total": {
-                "displayName": "Total",
-                "shortDisplayName": "Total",
-                "over": {
-                  "open": {
-                    "line": "o2.5",
-                    "odds": "-135"
+              "clock": {
+                "value": 2917.0,
+                "displayValue": "49'"
+              },
+              "team": {
+                "id": "179"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "397384",
+                  "displayName": "Ismail Diallo",
+                  "shortName": "I. Diallo",
+                  "fullName": "Ismail Diallo",
+                  "jersey": "94",
+                  "team": {
+                    "id": "179"
                   },
-                  "close": {
-                    "line": "o2.5",
-                    "odds": "-130",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "over",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116324%3Foutcomes%3D0OU87488950O250_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876375,
-                          "betSide": "over",
-                          "betType": "straight",
-                          "betDetails": "Over:2.5"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/397384/ismail-diallo",
+                      "isHidden": false
                     }
-                  }
-                },
-                "under": {
-                  "open": {
-                    "line": "u2.5",
-                    "odds": "-105"
-                  },
-                  "close": {
-                    "line": "u2.5",
-                    "odds": "+105",
-                    "link": {
-                      "rel": [
-                        "under",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116324%3Foutcomes%3D0OU87488950U250_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876375,
-                          "betSide": "under",
-                          "betType": "straight",
-                          "betDetails": "Under:2.5"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "RB"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "pointSpread": {
-                "displayName": "Spread",
-                "shortDisplayName": "Spread",
-                "home": {
-                  "open": {
-                    "line": "+0.5",
-                    "odds": "-145"
+              "clock": {
+                "value": 3806.0,
+                "displayValue": "64'"
+              },
+              "team": {
+                "id": "179"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "362777",
+                  "displayName": "Thomas Jørgensen",
+                  "shortName": "T. Jørgensen",
+                  "fullName": "Thomas Jørgensen",
+                  "jersey": "8",
+                  "team": {
+                    "id": "179"
                   },
-                  "close": {
-                    "line": "+0.5",
-                    "odds": "-110",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "homeSpread",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116324%3Foutcomes%3D0HC87488955P50_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876375,
-                          "betSide": "home",
-                          "betType": "straight",
-                          "betDetails": "Spread:AUX+0.5"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/362777/thomas-jørgensen",
+                      "isHidden": false
                     }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "line": "-0.5",
-                    "odds": "-105"
-                  },
-                  "close": {
-                    "line": "-0.5",
-                    "odds": "-125",
-                    "link": {
-                      "rel": [
-                        "awaySpread",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116324%3Foutcomes%3D0HC87488955N50_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876375,
-                          "betSide": "away",
-                          "betType": "straight",
-                          "betDetails": "Spread:TOU-0.5"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "AM-R"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "97",
+                "text": "Own Goal"
               },
-              "moneyline": {
-                "displayName": "Moneyline",
-                "shortDisplayName": "ML",
-                "home": {
-                  "open": {
-                    "odds": "+235"
+              "clock": {
+                "value": 4704.0,
+                "displayValue": "79'"
+              },
+              "team": {
+                "id": "172"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": true,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "385000",
+                  "displayName": "Christ Tapé",
+                  "shortName": "C. Tapé",
+                  "fullName": "Christ Tapé",
+                  "jersey": "12",
+                  "team": {
+                    "id": "179"
                   },
-                  "close": {
-                    "odds": "+295",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "home",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116324%3Foutcomes%3D0ML87488763_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876375,
-                          "betSide": "home",
-                          "betType": "straight"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/385000/christ-tape",
+                      "isHidden": false
                     }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "odds": "+105"
-                  },
-                  "close": {
-                    "odds": "-115",
-                    "link": {
-                      "rel": [
-                        "away",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116324%3Foutcomes%3D0ML87488763_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876375,
-                          "betSide": "away",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
-                },
-                "draw": {
-                  "open": {
-                    "odds": "+255"
-                  },
-                  "close": {
-                    "odds": "+280",
-                    "link": {
-                      "rel": [
-                        "draw",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116324%3Foutcomes%3D0ML87488763_2",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876375,
-                          "betSide": "draw",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "LB"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "details": "TOU -115"
+              "clock": {
+                "value": 4959.0,
+                "displayValue": "83'"
+              },
+              "team": {
+                "id": "179"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "403310",
+                  "displayName": "Ilyas Azizi",
+                  "shortName": "I. Azizi",
+                  "fullName": "Ilyas Azizi",
+                  "jersey": "37",
+                  "team": {
+                    "id": "179"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/403310/ilyas-azizi",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "SUB"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 5219.0,
+                "displayValue": "87'"
+              },
+              "team": {
+                "id": "179"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "271244",
+                  "displayName": "Cristian Cásseres Jr.",
+                  "shortName": "C. Cásseres Jr.",
+                  "fullName": "Cristian Cásseres Jr.",
+                  "jersey": "23",
+                  "team": {
+                    "id": "179"
+                  },
+                  "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/271244.png",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/271244/cristian-casseres-jr",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "LM"
+                }
+              ]
             }
+          ],
+          "odds": [
+            null
           ],
           "wasSuspended": false,
           "playByPlayAvailable": true,
@@ -6096,16 +6037,17 @@
         }
       ],
       "status": {
-        "clock": 0.0,
-        "displayClock": "0'",
+        "clock": 5400.0,
+        "displayClock": "90'+4'",
+        "period": 2,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Fri, December 11th at 2:45 PM EST",
-          "shortDetail": "Scheduled"
+          "id": "28",
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "description": "Full Time",
+          "detail": "FT",
+          "shortDetail": "FT"
         }
       },
       "venue": {
@@ -6122,6 +6064,34 @@
           "href": "https://www.espn.com/soccer/match/_/gameId/401876375/toulouse-aj-auxerre",
           "text": "Summary",
           "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "team-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401876375/league/fra.1",
+          "text": "Team Stats",
+          "shortText": "Team Stats",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "player-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401876375/league/fra.1",
+          "text": "Player Stats",
+          "shortText": "Player Stats",
           "isExternal": false,
           "isPremium": false,
           "isHidden": false
@@ -6617,7 +6587,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 285,
+                "moneyLine": 275,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -6704,7 +6674,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-115",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -6732,7 +6702,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-120",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6787,7 +6757,7 @@
                     "odds": "-130"
                   },
                   "close": {
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "away",
@@ -6812,7 +6782,7 @@
                     "odds": "+275"
                   },
                   "close": {
-                    "odds": "+285",
+                    "odds": "+275",
                     "link": {
                       "rel": [
                         "draw",
@@ -6833,7 +6803,7 @@
                   }
                 }
               },
-              "details": "STR -110"
+              "details": "STR -105"
             }
           ],
           "wasSuspended": false,

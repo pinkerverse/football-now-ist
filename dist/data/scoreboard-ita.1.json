@@ -539,7 +539,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-135",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "over",
@@ -627,7 +627,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-190",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -1297,7 +1297,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 550,
+                "moneyLine": 500,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -1384,7 +1384,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-165",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -1412,7 +1412,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "+120",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -1492,7 +1492,7 @@
                     "odds": "+500"
                   },
                   "close": {
-                    "odds": "+550",
+                    "odds": "+500",
                     "link": {
                       "rel": [
                         "draw",
@@ -1575,16 +1575,17 @@
           "timeValid": true,
           "recent": false,
           "status": {
-            "clock": 0.0,
-            "displayClock": "0'",
+            "clock": 5400.0,
+            "displayClock": "90'+8'",
+            "period": 2,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Fri, December 11th at 2:45 PM EST",
-              "shortDetail": "Scheduled"
+              "id": "28",
+              "name": "STATUS_FULL_TIME",
+              "state": "post",
+              "completed": true,
+              "description": "Full Time",
+              "detail": "FT",
+              "shortDetail": "FT"
             }
           },
           "venue": {
@@ -1636,13 +1637,14 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "LWDLL",
-              "score": "0",
+              "advance": false,
+              "form": "LLWDL",
+              "score": "2",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "2-3-9",
+                  "summary": "2-3-10",
                   "abbreviation": "Total"
                 }
               ],
@@ -1751,89 +1753,51 @@
                   "id": "7411"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "3",
-                      "value": 3.0,
-                      "athlete": {
-                        "id": "270817",
-                        "displayName": "Jurgen Ekkelenkamp",
-                        "shortName": "J. Ekkelenkamp",
-                        "fullName": "Jurgen Ekkelenkamp",
-                        "jersey": "32",
-                        "active": true,
-                        "team": {
-                          "id": "118"
-                        },
-                        "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/270817.png",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/270817/jurgen-ekkelenkamp",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "M"
-                        }
-                      },
-                      "team": {
-                        "id": "118"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "11"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "6"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "1"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "53.2"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "12"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "5"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "3",
-                      "value": 3.0,
-                      "athlete": {
-                        "id": "270817",
-                        "displayName": "Jurgen Ekkelenkamp",
-                        "shortName": "J. Ekkelenkamp",
-                        "fullName": "Jurgen Ekkelenkamp",
-                        "jersey": "32",
-                        "active": true,
-                        "team": {
-                          "id": "118"
-                        },
-                        "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/270817.png",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/270817/jurgen-ekkelenkamp",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "M"
-                        }
-                      },
-                      "team": {
-                        "id": "118"
-                      }
-                    }
-                  ]
+                  "displayValue": "2"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "19"
                 }
               ]
             },
@@ -1843,14 +1807,15 @@
               "type": "team",
               "order": 1,
               "homeAway": "away",
-              "winner": false,
-              "form": "DWLLW",
-              "score": "0",
+              "winner": true,
+              "advance": true,
+              "form": "WDWLL",
+              "score": "3",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "7-3-4",
+                  "summary": "8-3-4",
                   "abbreviation": "Total"
                 }
               ],
@@ -1959,348 +1924,607 @@
                   "id": "10439"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "8",
-                      "value": 8.0,
-                      "athlete": {
-                        "id": "319265",
-                        "displayName": "Antonio Raimondo",
-                        "shortName": "A. Raimondo",
-                        "fullName": "Antonio Raimondo",
-                        "jersey": "9",
-                        "active": true,
-                        "team": {
-                          "id": "4057"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/319265/antonio-raimondo",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "4057"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "18"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "6"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "3"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "46.8"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "15"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "11"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "8",
-                      "value": 8.0,
-                      "athlete": {
-                        "id": "319265",
-                        "displayName": "Antonio Raimondo",
-                        "shortName": "A. Raimondo",
-                        "fullName": "Antonio Raimondo",
-                        "jersey": "9",
-                        "active": true,
-                        "team": {
-                          "id": "4057"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/319265/antonio-raimondo",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "4057"
-                      }
-                    }
-                  ]
+                  "displayValue": "3"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "19"
                 }
               ]
             }
           ],
-          "details": [],
-          "odds": [
+          "details": [
             {
-              "overUnder": 2.5,
-              "link": {
-                "language": "en-US",
-                "rel": [
-                  "game",
-                  "desktop",
-                  "bets"
-                ],
-                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115714",
-                "text": "Game",
-                "shortText": "Game",
-                "isExternal": true,
-                "isPremium": false,
-                "isHidden": false
+              "type": {
+                "id": "70",
+                "text": "Goal"
               },
-              "provider": {
-                "id": "100",
-                "name": "DraftKings",
-                "priority": 1,
-                "displayName": "DraftKings",
-                "logos": [
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
-                    "rel": [
-                      "light"
-                    ]
+              "clock": {
+                "value": 155.0,
+                "displayValue": "3'"
+              },
+              "team": {
+                "id": "4057"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "356536",
+                  "displayName": "Farès Ghedjemis",
+                  "shortName": "F. Ghedjemis",
+                  "fullName": "Farès Ghedjemis",
+                  "jersey": "7",
+                  "team": {
+                    "id": "4057"
                   },
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
-                    "rel": [
-                      "dark"
-                    ]
-                  }
-                ]
-              },
-              "drawOdds": {
-                "moneyLine": 255,
-                "link": {
-                  "language": "en-US",
-                  "rel": [
-                    "draw",
-                    "desktop",
-                    "bets",
-                    "draftkings"
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/356536/fares-ghedjemis",
+                      "isHidden": false
+                    }
                   ],
-                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115714%3Foutcomes%3D0ML87487091_2",
-                  "text": "Draw Bet",
-                  "shortText": "Draw Bet",
-                  "isExternal": true,
-                  "isPremium": false,
-                  "isHidden": false
+                  "position": "AM-R"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
               },
-              "total": {
-                "displayName": "Total",
-                "shortDisplayName": "Total",
-                "over": {
-                  "open": {
-                    "line": "o3.5",
-                    "odds": "+115"
+              "clock": {
+                "value": 590.0,
+                "displayValue": "10'"
+              },
+              "team": {
+                "id": "4057"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "238296",
+                  "displayName": "Romano Schmid",
+                  "shortName": "R. Schmid",
+                  "fullName": "Romano Schmid",
+                  "jersey": "10",
+                  "team": {
+                    "id": "4057"
                   },
-                  "close": {
-                    "line": "o2.5",
-                    "odds": "-170",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "over",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115714%3Foutcomes%3D0OU87487310O250_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "ita.1",
-                          "sport": "soccer",
-                          "gameId": 401874775,
-                          "betSide": "over",
-                          "betType": "straight",
-                          "betDetails": "Over:2.5"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/238296/romano-schmid",
+                      "isHidden": false
                     }
-                  }
-                },
-                "under": {
-                  "open": {
-                    "line": "u3.5",
-                    "odds": "-160"
-                  },
-                  "close": {
-                    "line": "u2.5",
-                    "odds": "+135",
-                    "link": {
-                      "rel": [
-                        "under",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115714%3Foutcomes%3D0OU87487310U250_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "ita.1",
-                          "sport": "soccer",
-                          "gameId": 401874775,
-                          "betSide": "under",
-                          "betType": "straight",
-                          "betDetails": "Under:2.5"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "AM"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "pointSpread": {
-                "displayName": "Spread",
-                "shortDisplayName": "Spread",
-                "home": {
-                  "open": {
-                    "line": "+0.5",
-                    "odds": "-180"
+              "clock": {
+                "value": 893.0,
+                "displayValue": "15'"
+              },
+              "team": {
+                "id": "118"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false
+            },
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
+              },
+              "clock": {
+                "value": 1887.0,
+                "displayValue": "32'"
+              },
+              "team": {
+                "id": "118"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "342837",
+                  "displayName": "James Abankwah",
+                  "shortName": "J. Abankwah",
+                  "fullName": "James Abankwah",
+                  "jersey": "14",
+                  "team": {
+                    "id": "118"
                   },
-                  "close": {
-                    "line": "+0.5",
-                    "odds": "-160",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "homeSpread",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115714%3Foutcomes%3D0HC87487315P50_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "ita.1",
-                          "sport": "soccer",
-                          "gameId": 401874775,
-                          "betSide": "home",
-                          "betType": "straight",
-                          "betDetails": "Spread:UDI+0.5"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/342837/james-abankwah",
+                      "isHidden": false
                     }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "line": "-0.5",
-                    "odds": "+115"
-                  },
-                  "close": {
-                    "line": "-0.5",
-                    "odds": "+115",
-                    "link": {
-                      "rel": [
-                        "awaySpread",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115714%3Foutcomes%3D0HC87487315N50_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "ita.1",
-                          "sport": "soccer",
-                          "gameId": 401874775,
-                          "betSide": "away",
-                          "betType": "straight",
-                          "betDetails": "Spread:FRO-0.5"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "CD-L"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "moneyline": {
-                "displayName": "Moneyline",
-                "shortDisplayName": "ML",
-                "home": {
-                  "open": {
-                    "odds": "+165"
+              "clock": {
+                "value": 2488.0,
+                "displayValue": "42'"
+              },
+              "team": {
+                "id": "4057"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "300001",
+                  "displayName": "Ilario Monterisi",
+                  "shortName": "I. Monterisi",
+                  "fullName": "Ilario Monterisi",
+                  "jersey": "30",
+                  "team": {
+                    "id": "4057"
                   },
-                  "close": {
-                    "odds": "+185",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "home",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115714%3Foutcomes%3D0ML87487091_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "ita.1",
-                          "sport": "soccer",
-                          "gameId": 401874775,
-                          "betSide": "home",
-                          "betType": "straight"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/300001/ilario-monterisi",
+                      "isHidden": false
                     }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "odds": "+125"
-                  },
-                  "close": {
-                    "odds": "+125",
-                    "link": {
-                      "rel": [
-                        "away",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115714%3Foutcomes%3D0ML87487091_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "ita.1",
-                          "sport": "soccer",
-                          "gameId": 401874775,
-                          "betSide": "away",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
-                },
-                "draw": {
-                  "open": {
-                    "odds": "+260"
-                  },
-                  "close": {
-                    "odds": "+255",
-                    "link": {
-                      "rel": [
-                        "draw",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115714%3Foutcomes%3D0ML87487091_2",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "ita.1",
-                          "sport": "soccer",
-                          "gameId": 401874775,
-                          "betSide": "draw",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "CD-R"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "details": "FRO +125"
+              "clock": {
+                "value": 2969.0,
+                "displayValue": "50'"
+              },
+              "team": {
+                "id": "4057"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "346974",
+                  "displayName": "Gabriele Bracaglia",
+                  "shortName": "G. Bracaglia",
+                  "fullName": "Gabriele Bracaglia",
+                  "jersey": "79",
+                  "team": {
+                    "id": "4057"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/346974/gabriele-bracaglia",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "LB"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 3330.0,
+                "displayValue": "56'"
+              },
+              "team": {
+                "id": "4057"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "333598",
+                  "displayName": "Giorgio Cittadini",
+                  "shortName": "G. Cittadini",
+                  "fullName": "Giorgio Cittadini",
+                  "jersey": "2",
+                  "team": {
+                    "id": "4057"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/333598/giorgio-cittadini",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "CD-L"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 3959.0,
+                "displayValue": "66'"
+              },
+              "team": {
+                "id": "4057"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "368011",
+                  "displayName": "Omar Fayed",
+                  "shortName": "O. Fayed",
+                  "fullName": "Omar Fayed",
+                  "jersey": "74",
+                  "team": {
+                    "id": "4057"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/368011/omar-fayed",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "SUB"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
+              },
+              "clock": {
+                "value": 4455.0,
+                "displayValue": "75'"
+              },
+              "team": {
+                "id": "118"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "251388",
+                  "displayName": "Nicolò Zaniolo",
+                  "shortName": "N. Zaniolo",
+                  "fullName": "Nicolò Zaniolo",
+                  "jersey": "10",
+                  "team": {
+                    "id": "118"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/251388/nicolo-zaniolo",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "CF-R"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 4831.0,
+                "displayValue": "81'"
+              },
+              "team": {
+                "id": "118"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "342837",
+                  "displayName": "James Abankwah",
+                  "shortName": "J. Abankwah",
+                  "fullName": "James Abankwah",
+                  "jersey": "14",
+                  "team": {
+                    "id": "118"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/342837/james-abankwah",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "CD-L"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 5073.0,
+                "displayValue": "85'"
+              },
+              "team": {
+                "id": "118"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "251388",
+                  "displayName": "Nicolò Zaniolo",
+                  "shortName": "N. Zaniolo",
+                  "fullName": "Nicolò Zaniolo",
+                  "jersey": "10",
+                  "team": {
+                    "id": "118"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/251388/nicolo-zaniolo",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "CF-R"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "137",
+                "text": "Goal - Header"
+              },
+              "clock": {
+                "value": 5400.0,
+                "displayValue": "90'+3'"
+              },
+              "team": {
+                "id": "4057"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "300001",
+                  "displayName": "Ilario Monterisi",
+                  "shortName": "I. Monterisi",
+                  "fullName": "Ilario Monterisi",
+                  "jersey": "30",
+                  "team": {
+                    "id": "4057"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/300001/ilario-monterisi",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "CD-R"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 5400.0,
+                "displayValue": "90'+7'"
+              },
+              "team": {
+                "id": "4057"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "346840",
+                  "displayName": "Patrizio Masini",
+                  "shortName": "P. Masini",
+                  "fullName": "Patrizio Masini",
+                  "jersey": "73",
+                  "team": {
+                    "id": "4057"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/346840/patrizio-masini",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "RM"
+                }
+              ]
             }
+          ],
+          "odds": [
+            null
           ],
           "wasSuspended": false,
           "playByPlayAvailable": true,
@@ -2308,16 +2532,17 @@
         }
       ],
       "status": {
-        "clock": 0.0,
-        "displayClock": "0'",
+        "clock": 5400.0,
+        "displayClock": "90'+8'",
+        "period": 2,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Fri, December 11th at 2:45 PM EST",
-          "shortDetail": "Scheduled"
+          "id": "28",
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "description": "Full Time",
+          "detail": "FT",
+          "shortDetail": "FT"
         }
       },
       "venue": {
@@ -2334,6 +2559,34 @@
           "href": "https://www.espn.com/soccer/match/_/gameId/401874775/frosinone-udinese",
           "text": "Summary",
           "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "team-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401874775/league/ita.1",
+          "text": "Team Stats",
+          "shortText": "Team Stats",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "player-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401874775/league/ita.1",
+          "text": "Player Stats",
+          "shortText": "Player Stats",
           "isExternal": false,
           "isPremium": false,
           "isHidden": false
@@ -3635,7 +3888,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 360,
+                "moneyLine": 370,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -3662,7 +3915,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-145",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "over",
@@ -3722,7 +3975,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -3750,7 +4003,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-155",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -3780,7 +4033,7 @@
                     "odds": "-330"
                   },
                   "close": {
-                    "odds": "-265",
+                    "odds": "-260",
                     "link": {
                       "rel": [
                         "home",
@@ -3805,7 +4058,7 @@
                     "odds": "+650"
                   },
                   "close": {
-                    "odds": "+550",
+                    "odds": "+600",
                     "link": {
                       "rel": [
                         "away",
@@ -3830,7 +4083,7 @@
                     "odds": "+390"
                   },
                   "close": {
-                    "odds": "+360",
+                    "odds": "+370",
                     "link": {
                       "rel": [
                         "draw",
@@ -3851,7 +4104,7 @@
                   }
                 }
               },
-              "details": "JUV -265"
+              "details": "JUV -260"
             }
           ],
           "wasSuspended": false,
@@ -4404,7 +4657,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 205,
+                "moneyLine": 200,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -4431,7 +4684,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-110",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "over",
@@ -4459,7 +4712,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-130",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "under",
@@ -4599,7 +4852,7 @@
                     "odds": "+215"
                   },
                   "close": {
-                    "odds": "+205",
+                    "odds": "+200",
                     "link": {
                       "rel": [
                         "draw",
@@ -4704,8 +4957,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $136",
-              "numberAvailable": 689,
+              "summary": "Tickets as low as $134",
+              "numberAvailable": 737,
               "links": [
                 {
                   "href": "https://www.vividseats.com/as-roma-tickets-rome-stadio-olimpico-12-19-2026/production/7145709?wsUser=717"
@@ -5189,7 +5442,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 225,
+                "moneyLine": 230,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -5216,7 +5469,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-150",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "over",
@@ -5244,7 +5497,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "under",
@@ -5276,7 +5529,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -5334,7 +5587,7 @@
                     "odds": "-110"
                   },
                   "close": {
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "home",
@@ -5359,7 +5612,7 @@
                     "odds": "+270"
                   },
                   "close": {
-                    "odds": "+260",
+                    "odds": "+265",
                     "link": {
                       "rel": [
                         "away",
@@ -5384,7 +5637,7 @@
                     "odds": "+225"
                   },
                   "close": {
-                    "odds": "+225",
+                    "odds": "+230",
                     "link": {
                       "rel": [
                         "draw",
@@ -5405,7 +5658,7 @@
                   }
                 }
               },
-              "details": "ROMA -110"
+              "details": "ROMA -105"
             }
           ],
           "wasSuspended": false,
@@ -5973,7 +6226,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 220,
+                "moneyLine": 200,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -6000,7 +6253,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+100",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "over",
@@ -6028,7 +6281,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-125",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "under",
@@ -6059,14 +6312,14 @@
                     "odds": "+130"
                   },
                   "close": {
-                    "line": "-0.5",
-                    "odds": "+150",
+                    "line": "+0.5",
+                    "odds": "-200",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115713%3Foutcomes%3D0HC87487281N50_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115713%3Foutcomes%3D0HC87487281P50_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -6075,7 +6328,7 @@
                           "gameId": 401874820,
                           "betSide": "home",
                           "betType": "straight",
-                          "betDetails": "Spread:CAG-0.5"
+                          "betDetails": "Spread:CAG+0.5"
                         }
                       }
                     }
@@ -6087,14 +6340,14 @@
                     "odds": "-200"
                   },
                   "close": {
-                    "line": "+0.5",
-                    "odds": "-210",
+                    "line": "-0.5",
+                    "odds": "+145",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115713%3Foutcomes%3D0HC87487281P50_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115713%3Foutcomes%3D0HC87487281N50_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -6103,7 +6356,7 @@
                           "gameId": 401874820,
                           "betSide": "away",
                           "betType": "straight",
-                          "betDetails": "Spread:VEN+0.5"
+                          "betDetails": "Spread:VEN-0.5"
                         }
                       }
                     }
@@ -6118,7 +6371,7 @@
                     "odds": "+135"
                   },
                   "close": {
-                    "odds": "+155",
+                    "odds": "+185",
                     "link": {
                       "rel": [
                         "home",
@@ -6143,7 +6396,7 @@
                     "odds": "+175"
                   },
                   "close": {
-                    "odds": "+165",
+                    "odds": "+150",
                     "link": {
                       "rel": [
                         "away",
@@ -6168,7 +6421,7 @@
                     "odds": "+210"
                   },
                   "close": {
-                    "odds": "+220",
+                    "odds": "+200",
                     "link": {
                       "rel": [
                         "draw",
@@ -6189,7 +6442,7 @@
                   }
                 }
               },
-              "details": "CAG +155"
+              "details": "VEN +150"
             }
           ],
           "wasSuspended": false,
@@ -6274,7 +6527,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $172",
-              "numberAvailable": 36,
+              "numberAvailable": 24,
               "links": [
                 {
                   "href": "https://www.vividseats.com/como-1907-tickets-como-stadio-giuseppe-sinigaglia-12-12-2026/production/7145681?wsUser=717"
@@ -6760,7 +7013,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 290,
+                "moneyLine": 280,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -6787,7 +7040,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-130",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "over",
@@ -6815,7 +7068,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "under",
@@ -6847,7 +7100,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-185",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -6875,7 +7128,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+135",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6905,7 +7158,7 @@
                     "odds": "-200"
                   },
                   "close": {
-                    "odds": "-180",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "home",
@@ -6955,7 +7208,7 @@
                     "odds": "+300"
                   },
                   "close": {
-                    "odds": "+290",
+                    "odds": "+280",
                     "link": {
                       "rel": [
                         "draw",
@@ -6976,7 +7229,7 @@
                   }
                 }
               },
-              "details": "COMO -180"
+              "details": "COMO -170"
             }
           ],
           "wasSuspended": false,
@@ -8330,7 +8583,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 270,
+                "moneyLine": 275,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -8385,7 +8638,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "under",
@@ -8445,7 +8698,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -8475,7 +8728,7 @@
                     "odds": "-140"
                   },
                   "close": {
-                    "odds": "-140",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "home",
@@ -8525,7 +8778,7 @@
                     "odds": "+270"
                   },
                   "close": {
-                    "odds": "+270",
+                    "odds": "+275",
                     "link": {
                       "rel": [
                         "draw",
@@ -8546,7 +8799,7 @@
                   }
                 }
               },
-              "details": "SAS -140"
+              "details": "SAS -135"
             }
           ],
           "wasSuspended": false,
@@ -9099,7 +9352,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 235,
+                "moneyLine": 225,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -9185,14 +9438,14 @@
                     "odds": "-195"
                   },
                   "close": {
-                    "line": "-0.5",
-                    "odds": "+145",
+                    "line": "+0.5",
+                    "odds": "-200",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115716%3Foutcomes%3D0HC87487383N50_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115716%3Foutcomes%3D0HC87487383P50_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -9201,7 +9454,7 @@
                           "gameId": 401874982,
                           "betSide": "home",
                           "betType": "straight",
-                          "betDetails": "Spread:LEC-0.5"
+                          "betDetails": "Spread:LEC+0.5"
                         }
                       }
                     }
@@ -9213,14 +9466,14 @@
                     "odds": "+125"
                   },
                   "close": {
-                    "line": "+0.5",
-                    "odds": "-200",
+                    "line": "-0.5",
+                    "odds": "+145",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115716%3Foutcomes%3D0HC87487383P50_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115716%3Foutcomes%3D0HC87487383N50_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -9229,7 +9482,7 @@
                           "gameId": 401874982,
                           "betSide": "away",
                           "betType": "straight",
-                          "betDetails": "Spread:SAS+0.5"
+                          "betDetails": "Spread:SAS-0.5"
                         }
                       }
                     }
@@ -9244,7 +9497,7 @@
                     "odds": "+160"
                   },
                   "close": {
-                    "odds": "+150",
+                    "odds": "+165",
                     "link": {
                       "rel": [
                         "home",
@@ -9269,7 +9522,7 @@
                     "odds": "+135"
                   },
                   "close": {
-                    "odds": "+160",
+                    "odds": "+150",
                     "link": {
                       "rel": [
                         "away",
@@ -9294,7 +9547,7 @@
                     "odds": "+235"
                   },
                   "close": {
-                    "odds": "+235",
+                    "odds": "+225",
                     "link": {
                       "rel": [
                         "draw",
@@ -9315,7 +9568,7 @@
                   }
                 }
               },
-              "details": "LEC +150"
+              "details": "SAS +150"
             }
           ],
           "wasSuspended": false,
@@ -10038,7 +10291,7 @@
                     "odds": "-370"
                   },
                   "close": {
-                    "odds": "-340",
+                    "odds": "-360",
                     "link": {
                       "rel": [
                         "away",
@@ -10084,7 +10337,7 @@
                   }
                 }
               },
-              "details": "INT -340"
+              "details": "INT -360"
             }
           ],
           "wasSuspended": false,
@@ -10801,7 +11054,7 @@
                     "odds": "+240"
                   },
                   "close": {
-                    "odds": "+240",
+                    "odds": "+230",
                     "link": {
                       "rel": [
                         "home",
@@ -10826,7 +11079,7 @@
                     "odds": "-105"
                   },
                   "close": {
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "away",
@@ -10872,7 +11125,7 @@
                   }
                 }
               },
-              "details": "ROMA +100"
+              "details": "ROMA +105"
             }
           ],
           "wasSuspended": false,
@@ -10995,13 +11248,13 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "DWLLW",
+              "form": "WDWLL",
               "score": "0",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "7-3-4",
+                  "summary": "8-3-4",
                   "abbreviation": "Total"
                 }
               ],
@@ -12211,7 +12464,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 235,
+                "moneyLine": 230,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -12238,7 +12491,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-125",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "over",
@@ -12266,7 +12519,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+100",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "under",
@@ -12298,7 +12551,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+115",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -12326,7 +12579,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-160",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -12381,7 +12634,7 @@
                     "odds": "+195"
                   },
                   "close": {
-                    "odds": "+195",
+                    "odds": "+200",
                     "link": {
                       "rel": [
                         "away",
@@ -12406,7 +12659,7 @@
                     "odds": "+225"
                   },
                   "close": {
-                    "odds": "+235",
+                    "odds": "+230",
                     "link": {
                       "rel": [
                         "draw",
@@ -13082,7 +13335,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -13110,7 +13363,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -13140,7 +13393,7 @@
                     "odds": "-135"
                   },
                   "close": {
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "home",
@@ -13165,7 +13418,7 @@
                     "odds": "+300"
                   },
                   "close": {
-                    "odds": "+290",
+                    "odds": "+285",
                     "link": {
                       "rel": [
                         "away",
@@ -13211,7 +13464,7 @@
                   }
                 }
               },
-              "details": "ATA -130"
+              "details": "ATA -125"
             }
           ],
           "wasSuspended": false,
@@ -13296,7 +13549,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $65",
-              "numberAvailable": 1928,
+              "numberAvailable": 1290,
               "links": [
                 {
                   "href": "https://www.vividseats.com/ac-milan-tickets-san-siro---milan-12-19-2026--sports-soccer/production/7148351?wsUser=717"
@@ -13780,7 +14033,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 235,
+                "moneyLine": 240,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -13807,7 +14060,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-145",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "over",
@@ -13895,7 +14148,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-215",
+                    "odds": "-210",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -13975,7 +14228,7 @@
                     "odds": "+240"
                   },
                   "close": {
-                    "odds": "+235",
+                    "odds": "+240",
                     "link": {
                       "rel": [
                         "draw",
@@ -14325,13 +14578,13 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "LWDLL",
+              "form": "LLWDL",
               "score": "0",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "2-3-9",
+                  "summary": "2-3-10",
                   "abbreviation": "Total"
                 }
               ],
