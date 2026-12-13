@@ -509,7 +509,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 500,
+                "moneyLine": 600,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -536,7 +536,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "over",
@@ -564,7 +564,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-125",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "under",
@@ -596,7 +596,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-140",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -624,7 +624,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "+100",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -654,7 +654,7 @@
                     "odds": "-320"
                   },
                   "close": {
-                    "odds": "-350",
+                    "odds": "-475",
                     "link": {
                       "rel": [
                         "home",
@@ -679,7 +679,7 @@
                     "odds": "+650"
                   },
                   "close": {
-                    "odds": "+750",
+                    "odds": "+1000",
                     "link": {
                       "rel": [
                         "away",
@@ -704,7 +704,7 @@
                     "odds": "+475"
                   },
                   "close": {
-                    "odds": "+500",
+                    "odds": "+600",
                     "link": {
                       "rel": [
                         "draw",
@@ -725,7 +725,7 @@
                   }
                 }
               },
-              "details": "USA -350"
+              "details": "USA -475"
             }
           ],
           "wasSuspended": false,

@@ -9344,7 +9344,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 330,
+                "moneyLine": 320,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -9371,7 +9371,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-130",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "over",
@@ -9399,7 +9399,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+105",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "under",
@@ -9431,7 +9431,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+140",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -9459,7 +9459,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-195",
+                    "odds": "-190",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -9514,7 +9514,7 @@
                     "odds": "+425"
                   },
                   "close": {
-                    "odds": "+475",
+                    "odds": "+500",
                     "link": {
                       "rel": [
                         "away",
@@ -9539,7 +9539,7 @@
                     "odds": "+300"
                   },
                   "close": {
-                    "odds": "+330",
+                    "odds": "+320",
                     "link": {
                       "rel": [
                         "draw",
@@ -10133,7 +10133,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 950,
+                "moneyLine": 900,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -10160,7 +10160,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "over",
@@ -10188,7 +10188,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "+110",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "under",
@@ -10220,7 +10220,7 @@
                   },
                   "close": {
                     "line": "-2.5",
-                    "odds": "-120",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -10303,7 +10303,7 @@
                     "odds": "+1500"
                   },
                   "close": {
-                    "odds": "+1800",
+                    "odds": "+1900",
                     "link": {
                       "rel": [
                         "away",
@@ -10328,7 +10328,7 @@
                     "odds": "+900"
                   },
                   "close": {
-                    "odds": "+950",
+                    "odds": "+900",
                     "link": {
                       "rel": [
                         "draw",
@@ -10409,7 +10409,7 @@
           "startDate": "2026-12-12T17:30Z",
           "attendance": 29554,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+2'",
@@ -14073,7 +14073,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 250,
+                "moneyLine": 245,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -14160,7 +14160,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-150",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -14188,7 +14188,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+110",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -14218,7 +14218,7 @@
                     "odds": "+225"
                   },
                   "close": {
-                    "odds": "+230",
+                    "odds": "+245",
                     "link": {
                       "rel": [
                         "home",
@@ -14243,7 +14243,7 @@
                     "odds": "+115"
                   },
                   "close": {
-                    "odds": "+120",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "away",
@@ -14268,7 +14268,7 @@
                     "odds": "+230"
                   },
                   "close": {
-                    "odds": "+250",
+                    "odds": "+245",
                     "link": {
                       "rel": [
                         "draw",
@@ -14289,7 +14289,7 @@
                   }
                 }
               },
-              "details": "ATH +120"
+              "details": "ATH +115"
             }
           ],
           "wasSuspended": false,
@@ -14349,7 +14349,7 @@
           "startDate": "2026-12-12T20:00Z",
           "attendance": 50946,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -15002,18 +15002,19 @@
           "startDate": "2026-12-13T13:00Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
-            "clock": 0.0,
-            "displayClock": "0'",
+            "clock": 1200.0,
+            "displayClock": "20'",
+            "period": 1,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
+              "id": "25",
+              "name": "STATUS_FIRST_HALF",
+              "state": "in",
               "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 13th at 8:00 AM EST",
-              "shortDetail": "Scheduled"
+              "description": "First Half",
+              "detail": "20'",
+              "shortDetail": "20'"
             }
           },
           "venue": {
@@ -15100,7 +15101,7 @@
               "homeAway": "home",
               "winner": false,
               "form": "DLLWW",
-              "score": "0",
+              "score": "1",
               "records": [
                 {
                   "name": "All Splits",
@@ -15214,87 +15215,51 @@
                   "id": "10633"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "7",
-                      "value": 7.0,
-                      "athlete": {
-                        "id": "297373",
-                        "displayName": "Álex Baena",
-                        "shortName": "Á. Baena",
-                        "fullName": "Álex Baena",
-                        "jersey": "10",
-                        "active": true,
-                        "team": {
-                          "id": "1068"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/297373/alex-baena",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "M"
-                        }
-                      },
-                      "team": {
-                        "id": "1068"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "2"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "1"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "45.8"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "1"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "7",
-                      "value": 7.0,
-                      "athlete": {
-                        "id": "297373",
-                        "displayName": "Álex Baena",
-                        "shortName": "Á. Baena",
-                        "fullName": "Álex Baena",
-                        "jersey": "10",
-                        "active": true,
-                        "team": {
-                          "id": "1068"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/297373/alex-baena",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "M"
-                        }
-                      },
-                      "team": {
-                        "id": "1068"
-                      }
-                    }
-                  ]
+                  "displayValue": "1"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "1"
                 }
               ]
             },
@@ -15420,92 +15385,101 @@
                   "id": "9659"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "2",
-                      "value": 2.0,
-                      "athlete": {
-                        "id": "231603",
-                        "displayName": "Pepelu",
-                        "shortName": "Pepelu",
-                        "fullName": "Pepelu",
-                        "jersey": "18",
-                        "active": true,
-                        "team": {
-                          "id": "94"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/231603/pepelu",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "M"
-                        }
-                      },
-                      "team": {
-                        "id": "94"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "1"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "54.2"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "2",
-                      "value": 2.0,
-                      "athlete": {
-                        "id": "231603",
-                        "displayName": "Pepelu",
-                        "shortName": "Pepelu",
-                        "fullName": "Pepelu",
-                        "jersey": "18",
-                        "active": true,
-                        "team": {
-                          "id": "94"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/231603/pepelu",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "M"
-                        }
-                      },
-                      "team": {
-                        "id": "94"
-                      }
-                    }
-                  ]
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
                 }
               ]
             }
           ],
-          "details": [],
+          "details": [
+            {
+              "type": {
+                "id": "97",
+                "text": "Own Goal"
+              },
+              "clock": {
+                "value": 1055.0,
+                "displayValue": "18'"
+              },
+              "team": {
+                "id": "1068"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": true,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "300927",
+                  "displayName": "Copete",
+                  "shortName": "Copete",
+                  "fullName": "Copete",
+                  "jersey": "3",
+                  "team": {
+                    "id": "94"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/300927/copete",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "CD-L"
+                }
+              ]
+            }
+          ],
           "odds": [
             {
               "overUnder": 2.5,
@@ -15544,7 +15518,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 425,
+                "moneyLine": 380,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -15571,13 +15545,16 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-135",
+                    "odds": "-120"
+                  },
+                  "current": {
+                    "line": "OFF",
+                    "odds": "OFF",
                     "link": {
                       "rel": [
                         "over",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115524%3Foutcomes%3D0OU87486612O250_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -15586,7 +15563,7 @@
                           "gameId": 401882776,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:2.5"
+                          "betDetails": "Over:null"
                         }
                       }
                     }
@@ -15599,13 +15576,16 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+105",
+                    "odds": "-105"
+                  },
+                  "current": {
+                    "line": "OFF",
+                    "odds": "OFF",
                     "link": {
                       "rel": [
                         "under",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115524%3Foutcomes%3D0OU87486612U250_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -15614,7 +15594,7 @@
                           "gameId": 401882776,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:2.5"
+                          "betDetails": "Under:null"
                         }
                       }
                     }
@@ -15631,13 +15611,17 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+100",
+                    "odds": "+105"
+                  },
+                  "current": {
+                    "line": "-1.5",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115524%3Foutcomes%3D0HC87486617N150_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115524%3Foutcomes%3D0HC87486637N150_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -15659,13 +15643,17 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-140",
+                    "odds": "-150"
+                  },
+                  "current": {
+                    "line": "+1.5",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115524%3Foutcomes%3D0HC87486617P150_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115524%3Foutcomes%3D0HC87486637P150_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -15689,13 +15677,16 @@
                     "odds": "-320"
                   },
                   "close": {
-                    "odds": "-280",
+                    "odds": "-265"
+                  },
+                  "current": {
+                    "odds": "-750",
                     "link": {
                       "rel": [
                         "home",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115524%3Foutcomes%3D0ML87486556_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115524%3Foutcomes%3D0ML87486631_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -15714,13 +15705,16 @@
                     "odds": "+750"
                   },
                   "close": {
-                    "odds": "+750",
+                    "odds": "+750"
+                  },
+                  "current": {
+                    "odds": "+2000",
                     "link": {
                       "rel": [
                         "away",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115524%3Foutcomes%3D0ML87486556_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115524%3Foutcomes%3D0ML87486631_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -15739,13 +15733,16 @@
                     "odds": "+425"
                   },
                   "close": {
-                    "odds": "+425",
+                    "odds": "+380"
+                  },
+                  "current": {
+                    "odds": "+650",
                     "link": {
                       "rel": [
                         "draw",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115524%3Foutcomes%3D0ML87486556_2",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35115524%3Foutcomes%3D0ML87486631_2",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -15760,7 +15757,7 @@
                   }
                 }
               },
-              "details": "ATM -280"
+              "details": "ATM -265"
             }
           ],
           "wasSuspended": false,
@@ -15769,16 +15766,17 @@
         }
       ],
       "status": {
-        "clock": 0.0,
-        "displayClock": "0'",
+        "clock": 1200.0,
+        "displayClock": "20'",
+        "period": 1,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
+          "id": "25",
+          "name": "STATUS_FIRST_HALF",
+          "state": "in",
           "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 13th at 8:00 AM EST",
-          "shortDetail": "Scheduled"
+          "description": "First Half",
+          "detail": "20'",
+          "shortDetail": "20'"
         }
       },
       "venue": {
@@ -15788,13 +15786,41 @@
         {
           "language": "en-US",
           "rel": [
-            "summary",
+            "live",
             "desktop",
             "event"
           ],
-          "href": "https://www.espn.com/soccer/match/_/gameId/401882776/valencia-atletico-madrid",
-          "text": "Summary",
-          "shortText": "Summary",
+          "href": "https://www.espn.com/soccer/match/_/gameId/401882776",
+          "text": "Gamecast",
+          "shortText": "Live",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "team-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401882776/league/esp.1",
+          "text": "Team Stats",
+          "shortText": "Team Stats",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "player-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401882776/league/esp.1",
+          "text": "Player Stats",
+          "shortText": "Player Stats",
           "isExternal": false,
           "isPremium": false,
           "isHidden": false
