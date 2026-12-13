@@ -1534,18 +1534,19 @@
           "startDate": "2026-12-12T16:15Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
-            "clock": 0.0,
-            "displayClock": "0'",
+            "clock": 5400.0,
+            "displayClock": "90'+4'",
+            "period": 2,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sat, December 12th at 11:15 AM EST",
-              "shortDetail": "Scheduled"
+              "id": "28",
+              "name": "STATUS_FULL_TIME",
+              "state": "post",
+              "completed": true,
+              "description": "Full Time",
+              "detail": "FT",
+              "shortDetail": "FT"
             }
           },
           "venue": {
@@ -1596,14 +1597,15 @@
               "type": "team",
               "order": 0,
               "homeAway": "home",
-              "winner": false,
-              "form": "DWWDW",
-              "score": "0",
+              "winner": true,
+              "advance": true,
+              "form": "WDWWD",
+              "score": "2",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "10-2-1",
+                  "summary": "11-2-1",
                   "abbreviation": "Total"
                 }
               ],
@@ -1712,87 +1714,51 @@
                   "id": "2271"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "6",
-                      "value": 6.0,
-                      "athlete": {
-                        "id": "265869",
-                        "displayName": "Ferran Torres",
-                        "shortName": "F. Torres",
-                        "fullName": "Ferran Torres",
-                        "jersey": "9",
-                        "active": true,
-                        "team": {
-                          "id": "160"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/265869/ferran-torres",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "160"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "9"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "9"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "1"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "57.6"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "14"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "5"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "6",
-                      "value": 6.0,
-                      "athlete": {
-                        "id": "265869",
-                        "displayName": "Ferran Torres",
-                        "shortName": "F. Torres",
-                        "fullName": "Ferran Torres",
-                        "jersey": "9",
-                        "active": true,
-                        "team": {
-                          "id": "160"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/265869/ferran-torres",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "160"
-                      }
-                    }
-                  ]
+                  "displayValue": "2"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "19"
                 }
               ]
             },
@@ -1803,13 +1769,14 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "DLWWW",
+              "advance": false,
+              "form": "LDLWW",
               "score": "0",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "7-3-3",
+                  "summary": "7-3-4",
                   "abbreviation": "Total"
                 }
               ],
@@ -1918,348 +1885,198 @@
                   "id": "6856"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "9",
-                      "value": 9.0,
-                      "athlete": {
-                        "id": "271137",
-                        "displayName": "Lassine Sinayoko",
-                        "shortName": "L. Sinayoko",
-                        "fullName": "Lassine Sinayoko",
-                        "jersey": "9",
-                        "active": true,
-                        "team": {
-                          "id": "6851"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/271137/lassine-sinayoko",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "6851"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "9"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "5"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "42.4"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "10"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "3"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "9",
-                      "value": 9.0,
-                      "athlete": {
-                        "id": "271137",
-                        "displayName": "Lassine Sinayoko",
-                        "shortName": "L. Sinayoko",
-                        "fullName": "Lassine Sinayoko",
-                        "jersey": "9",
-                        "active": true,
-                        "team": {
-                          "id": "6851"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/271137/lassine-sinayoko",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "6851"
-                      }
-                    }
-                  ]
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "12"
                 }
               ]
             }
           ],
-          "details": [],
-          "odds": [
+          "details": [
             {
-              "overUnder": 3.5,
-              "link": {
-                "language": "en-US",
-                "rel": [
-                  "game",
-                  "desktop",
-                  "bets"
-                ],
-                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116319",
-                "text": "Game",
-                "shortText": "Game",
-                "isExternal": true,
-                "isPremium": false,
-                "isHidden": false
+              "type": {
+                "id": "98",
+                "text": "Penalty - Scored"
               },
-              "provider": {
-                "id": "100",
-                "name": "DraftKings",
-                "priority": 1,
-                "displayName": "DraftKings",
-                "logos": [
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
-                    "rel": [
-                      "light"
-                    ]
+              "clock": {
+                "value": 589.0,
+                "displayValue": "10'"
+              },
+              "team": {
+                "id": "160"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": true,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "288897",
+                  "displayName": "Vitinha",
+                  "shortName": "Vitinha",
+                  "fullName": "Vitinha",
+                  "jersey": "17",
+                  "team": {
+                    "id": "160"
                   },
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
-                    "rel": [
-                      "dark"
-                    ]
-                  }
-                ]
-              },
-              "drawOdds": {
-                "moneyLine": 380,
-                "link": {
-                  "language": "en-US",
-                  "rel": [
-                    "draw",
-                    "desktop",
-                    "bets",
-                    "draftkings"
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/288897/vitinha",
+                      "isHidden": false
+                    }
                   ],
-                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116319%3Foutcomes%3D0ML87488756_2",
-                  "text": "Draw Bet",
-                  "shortText": "Draw Bet",
-                  "isExternal": true,
-                  "isPremium": false,
-                  "isHidden": false
+                  "position": "CM"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
               },
-              "total": {
-                "displayName": "Total",
-                "shortDisplayName": "Total",
-                "over": {
-                  "open": {
-                    "line": "o3.5",
-                    "odds": "+105"
+              "clock": {
+                "value": 2517.0,
+                "displayValue": "42'"
+              },
+              "team": {
+                "id": "160"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "403419",
+                  "displayName": "Quentin Ndjantou",
+                  "shortName": "Q. Ndjantou",
+                  "fullName": "Quentin Ndjantou",
+                  "jersey": "47",
+                  "team": {
+                    "id": "160"
                   },
-                  "close": {
-                    "line": "o3.5",
-                    "odds": "+105",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "over",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116319%3Foutcomes%3D0OU87488780O350_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876370,
-                          "betSide": "over",
-                          "betType": "straight",
-                          "betDetails": "Over:3.5"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/403419/quentin-ndjantou",
+                      "isHidden": false
                     }
-                  }
-                },
-                "under": {
-                  "open": {
-                    "line": "u3.5",
-                    "odds": "-145"
-                  },
-                  "close": {
-                    "line": "u3.5",
-                    "odds": "-130",
-                    "link": {
-                      "rel": [
-                        "under",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116319%3Foutcomes%3D0OU87488780U350_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876370,
-                          "betSide": "under",
-                          "betType": "straight",
-                          "betDetails": "Under:3.5"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "RF"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "pointSpread": {
-                "displayName": "Spread",
-                "shortDisplayName": "Spread",
-                "home": {
-                  "open": {
-                    "line": "-1.5",
-                    "odds": "+110"
+              "clock": {
+                "value": 3957.0,
+                "displayValue": "66'"
+              },
+              "team": {
+                "id": "6851"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "398780",
+                  "displayName": "Zabi Gueu",
+                  "shortName": "Z. Gueu",
+                  "fullName": "Zabi Gueu",
+                  "jersey": "8",
+                  "team": {
+                    "id": "6851"
                   },
-                  "close": {
-                    "line": "-1.5",
-                    "odds": "+120",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "homeSpread",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116319%3Foutcomes%3D0HC87488785N150_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876370,
-                          "betSide": "home",
-                          "betType": "straight",
-                          "betDetails": "Spread:PSG-1.5"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/398780/zabi-gueu",
+                      "isHidden": false
                     }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "line": "+1.5",
-                    "odds": "-170"
-                  },
-                  "close": {
-                    "line": "+1.5",
-                    "odds": "-165",
-                    "link": {
-                      "rel": [
-                        "awaySpread",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116319%3Foutcomes%3D0HC87488785P150_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876370,
-                          "betSide": "away",
-                          "betType": "straight",
-                          "betDetails": "Spread:PAR+1.5"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "SUB"
                 }
-              },
-              "moneyline": {
-                "displayName": "Moneyline",
-                "shortDisplayName": "ML",
-                "home": {
-                  "open": {
-                    "odds": "-210"
-                  },
-                  "close": {
-                    "odds": "-200",
-                    "link": {
-                      "rel": [
-                        "home",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116319%3Foutcomes%3D0ML87488756_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876370,
-                          "betSide": "home",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "odds": "+450"
-                  },
-                  "close": {
-                    "odds": "+475",
-                    "link": {
-                      "rel": [
-                        "away",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116319%3Foutcomes%3D0ML87488756_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876370,
-                          "betSide": "away",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
-                },
-                "draw": {
-                  "open": {
-                    "odds": "+380"
-                  },
-                  "close": {
-                    "odds": "+380",
-                    "link": {
-                      "rel": [
-                        "draw",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116319%3Foutcomes%3D0ML87488756_2",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876370,
-                          "betSide": "draw",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
-                }
-              },
-              "details": "PSG -200"
+              ]
             }
+          ],
+          "headlines": [
+            {
+              "description": "Goals from Vitinha and Quentin Ndjantou helped Paris Saint-Germain regain bragging rights in the French capital with a 2-0 Ligue 1 win over Paris FC.",
+              "type": "Recap",
+              "shortLinkText": "PSG go 11 points clear in Ligue 1 with straightforward derby win over Paris FC"
+            }
+          ],
+          "odds": [
+            null
           ],
           "wasSuspended": false,
           "playByPlayAvailable": true,
@@ -2267,16 +2084,17 @@
         }
       ],
       "status": {
-        "clock": 0.0,
-        "displayClock": "0'",
+        "clock": 5400.0,
+        "displayClock": "90'+4'",
+        "period": 2,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sat, December 12th at 11:15 AM EST",
-          "shortDetail": "Scheduled"
+          "id": "28",
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "description": "Full Time",
+          "detail": "FT",
+          "shortDetail": "FT"
         }
       },
       "venue": {
@@ -2293,6 +2111,48 @@
           "href": "https://www.espn.com/soccer/match/_/gameId/401876370/paris-fc-paris-saint-germain",
           "text": "Summary",
           "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "recap",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/report/_/gameId/401876370",
+          "text": "Report",
+          "shortText": "Report",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "team-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401876370/league/fra.1",
+          "text": "Team Stats",
+          "shortText": "Team Stats",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "player-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401876370/league/fra.1",
+          "text": "Player Stats",
+          "shortText": "Player Stats",
           "isExternal": false,
           "isPremium": false,
           "isHidden": false
@@ -2318,18 +2178,19 @@
           "startDate": "2026-12-12T19:45Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
-            "clock": 0.0,
-            "displayClock": "0'",
+            "clock": 5400.0,
+            "displayClock": "90'+5'",
+            "period": 2,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sat, December 12th at 2:45 PM EST",
-              "shortDetail": "Scheduled"
+              "id": "28",
+              "name": "STATUS_FULL_TIME",
+              "state": "post",
+              "completed": true,
+              "description": "Full Time",
+              "detail": "FT",
+              "shortDetail": "FT"
             }
           },
           "venue": {
@@ -2381,13 +2242,14 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "LWLWW",
-              "score": "0",
+              "advance": false,
+              "form": "LLWLW",
+              "score": "1",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "6-2-5",
+                  "summary": "6-2-6",
                   "abbreviation": "Total"
                 }
               ],
@@ -2496,87 +2358,51 @@
                   "id": "5324"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "9",
-                      "value": 9.0,
-                      "athlete": {
-                        "id": "311118",
-                        "displayName": "Elye Wahi",
-                        "shortName": "E. Wahi",
-                        "fullName": "Elye Wahi",
-                        "jersey": "11",
-                        "active": true,
-                        "team": {
-                          "id": "2502"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/311118/elye-wahi",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "2502"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "9"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "3"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "68.6"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "8"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "3"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "9",
-                      "value": 9.0,
-                      "athlete": {
-                        "id": "311118",
-                        "displayName": "Elye Wahi",
-                        "shortName": "E. Wahi",
-                        "fullName": "Elye Wahi",
-                        "jersey": "11",
-                        "active": true,
-                        "team": {
-                          "id": "2502"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/311118/elye-wahi",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "2502"
-                      }
-                    }
-                  ]
+                  "displayValue": "1"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "16"
                 }
               ]
             },
@@ -2586,14 +2412,15 @@
               "type": "team",
               "order": 1,
               "homeAway": "away",
-              "winner": false,
-              "form": "WLWLD",
-              "score": "0",
+              "winner": true,
+              "advance": true,
+              "form": "WWLWL",
+              "score": "2",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "5-2-6",
+                  "summary": "6-2-6",
                   "abbreviation": "Total"
                 }
               ],
@@ -2702,333 +2529,279 @@
                   "id": "10342"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "6",
-                      "value": 6.0,
-                      "athlete": {
-                        "id": "308246",
-                        "displayName": "Abdallah Sima",
-                        "shortName": "A. Sima",
-                        "fullName": "Abdallah Sima",
-                        "jersey": "19",
-                        "active": true,
-                        "team": {
-                          "id": "175"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/308246/abdallah-sima",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "175"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "12"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "7"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "1"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "31.4"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "12"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "5"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "6",
-                      "value": 6.0,
-                      "athlete": {
-                        "id": "308246",
-                        "displayName": "Abdallah Sima",
-                        "shortName": "A. Sima",
-                        "fullName": "Abdallah Sima",
-                        "jersey": "19",
-                        "active": true,
-                        "team": {
-                          "id": "175"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/308246/abdallah-sima",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "175"
-                      }
-                    }
-                  ]
+                  "displayValue": "2"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "14"
                 }
               ]
             }
           ],
-          "details": [],
-          "odds": [
+          "details": [
             {
-              "overUnder": 2.5,
-              "link": {
-                "language": "en-US",
-                "rel": [
-                  "game",
-                  "desktop",
-                  "bets"
-                ],
-                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116326",
-                "text": "Game",
-                "shortText": "Game",
-                "isExternal": true,
-                "isPremium": false,
-                "isHidden": false
+              "type": {
+                "id": "137",
+                "text": "Goal - Header"
               },
-              "provider": {
-                "id": "100",
-                "name": "DraftKings",
-                "priority": 1
+              "clock": {
+                "value": 771.0,
+                "displayValue": "13'"
               },
-              "drawOdds": {
-                "moneyLine": 265,
-                "link": {
-                  "language": "en-US",
-                  "rel": [
-                    "draw",
-                    "desktop",
-                    "bets",
-                    "draftkings"
+              "team": {
+                "id": "175"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "215687",
+                  "displayName": "Florian Sotoca",
+                  "shortName": "F. Sotoca",
+                  "fullName": "Florian Sotoca",
+                  "jersey": "7",
+                  "team": {
+                    "id": "175"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/215687/florian-sotoca",
+                      "isHidden": false
+                    }
                   ],
-                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116326%3Foutcomes%3D0ML87488762_2",
-                  "text": "Draw Bet",
-                  "shortText": "Draw Bet",
-                  "isExternal": true,
-                  "isPremium": false,
-                  "isHidden": false
+                  "position": "F"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
               },
-              "total": {
-                "displayName": "Total",
-                "shortDisplayName": "Total",
-                "over": {
-                  "open": {
-                    "line": "o2.5",
-                    "odds": "-165"
+              "clock": {
+                "value": 3157.0,
+                "displayValue": "53'"
+              },
+              "team": {
+                "id": "175"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "329484",
+                  "displayName": "Samson Baidoo",
+                  "shortName": "S. Baidoo",
+                  "fullName": "Samson Baidoo",
+                  "jersey": "6",
+                  "team": {
+                    "id": "175"
                   },
-                  "close": {
-                    "line": "o2.5",
-                    "odds": "-160",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "over",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116326%3Foutcomes%3D0OU87489018O250_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876371,
-                          "betSide": "over",
-                          "betType": "straight",
-                          "betDetails": "Over:2.5"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/329484/samson-baidoo",
+                      "isHidden": false
                     }
-                  }
-                },
-                "under": {
-                  "open": {
-                    "line": "u2.5",
-                    "odds": "+120"
-                  },
-                  "close": {
-                    "line": "u2.5",
-                    "odds": "+125",
-                    "link": {
-                      "rel": [
-                        "under",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116326%3Foutcomes%3D0OU87489018U250_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876371,
-                          "betSide": "under",
-                          "betType": "straight",
-                          "betDetails": "Under:2.5"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "CD"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "173",
+                "text": "Goal - Volley"
               },
-              "pointSpread": {
-                "displayName": "Spread",
-                "shortDisplayName": "Spread",
-                "home": {
-                  "open": {
-                    "line": "-0.5",
-                    "odds": "+120"
+              "clock": {
+                "value": 3830.0,
+                "displayValue": "64'"
+              },
+              "team": {
+                "id": "2502"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "232089",
+                  "displayName": "Jonathan Clauss",
+                  "shortName": "J. Clauss",
+                  "fullName": "Jonathan Clauss",
+                  "jersey": "92",
+                  "team": {
+                    "id": "2502"
                   },
-                  "close": {
-                    "line": "-0.5",
-                    "odds": "+125",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "homeSpread",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116326%3Foutcomes%3D0HC87489023N50_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876371,
-                          "betSide": "home",
-                          "betType": "straight",
-                          "betDetails": "Spread:NICE-0.5"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/232089/jonathan-clauss",
+                      "isHidden": false
                     }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "line": "+0.5",
-                    "odds": "-185"
-                  },
-                  "close": {
-                    "line": "+0.5",
-                    "odds": "-175",
-                    "link": {
-                      "rel": [
-                        "awaySpread",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116326%3Foutcomes%3D0HC87489023P50_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876371,
-                          "betSide": "away",
-                          "betType": "straight",
-                          "betDetails": "Spread:RCL+0.5"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "RM"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "moneyline": {
-                "displayName": "Moneyline",
-                "shortDisplayName": "ML",
-                "home": {
-                  "open": {
-                    "odds": "+135"
+              "clock": {
+                "value": 3988.0,
+                "displayValue": "67'"
+              },
+              "team": {
+                "id": "2502"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "305669",
+                  "displayName": "Alidu Seidu",
+                  "shortName": "A. Seidu",
+                  "fullName": "Alidu Seidu",
+                  "jersey": "36",
+                  "team": {
+                    "id": "2502"
                   },
-                  "close": {
-                    "odds": "+135",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "home",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116326%3Foutcomes%3D0ML87488762_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876371,
-                          "betSide": "home",
-                          "betType": "straight"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/305669/alidu-seidu",
+                      "isHidden": false
                     }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "odds": "+180"
-                  },
-                  "close": {
-                    "odds": "+190",
-                    "link": {
-                      "rel": [
-                        "away",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116326%3Foutcomes%3D0ML87488762_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876371,
-                          "betSide": "away",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
-                },
-                "draw": {
-                  "open": {
-                    "odds": "+245"
-                  },
-                  "close": {
-                    "odds": "+265",
-                    "link": {
-                      "rel": [
-                        "draw",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116326%3Foutcomes%3D0ML87488762_2",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876371,
-                          "betSide": "draw",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "CD-R"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "details": "NICE +135"
+              "clock": {
+                "value": 5125.0,
+                "displayValue": "86'"
+              },
+              "team": {
+                "id": "175"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "350577",
+                  "displayName": "Pierre Ganiou",
+                  "shortName": "P. Ganiou",
+                  "fullName": "Pierre Ganiou",
+                  "jersey": "25",
+                  "team": {
+                    "id": "175"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/350577/pierre-ganiou",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "CD-R"
+                }
+              ]
             }
+          ],
+          "odds": [
+            null
           ],
           "wasSuspended": false,
           "playByPlayAvailable": true,
@@ -3036,16 +2809,17 @@
         }
       ],
       "status": {
-        "clock": 0.0,
-        "displayClock": "0'",
+        "clock": 5400.0,
+        "displayClock": "90'+5'",
+        "period": 2,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sat, December 12th at 2:45 PM EST",
-          "shortDetail": "Scheduled"
+          "id": "28",
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "description": "Full Time",
+          "detail": "FT",
+          "shortDetail": "FT"
         }
       },
       "venue": {
@@ -3062,6 +2836,34 @@
           "href": "https://www.espn.com/soccer/match/_/gameId/401876371/lens-nice",
           "text": "Summary",
           "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "team-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401876371/league/fra.1",
+          "text": "Team Stats",
+          "shortText": "Team Stats",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "player-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401876371/league/fra.1",
+          "text": "Player Stats",
+          "shortText": "Player Stats",
           "isExternal": false,
           "isPremium": false,
           "isHidden": false
@@ -3622,7 +3424,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+130",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "over",
@@ -3650,7 +3452,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-165",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "under",
@@ -3871,18 +3673,19 @@
           "startDate": "2026-12-12T19:45Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
-            "clock": 0.0,
-            "displayClock": "0'",
+            "clock": 5400.0,
+            "displayClock": "90'+5'",
+            "period": 2,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sat, December 12th at 2:45 PM EST",
-              "shortDetail": "Scheduled"
+              "id": "28",
+              "name": "STATUS_FULL_TIME",
+              "state": "post",
+              "completed": true,
+              "description": "Full Time",
+              "detail": "FT",
+              "shortDetail": "FT"
             }
           },
           "venue": {
@@ -3910,14 +3713,15 @@
               "type": "team",
               "order": 0,
               "homeAway": "home",
-              "winner": false,
-              "form": "WLLLL",
-              "score": "0",
+              "winner": true,
+              "advance": true,
+              "form": "WWLLL",
+              "score": "2",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "1-2-10",
+                  "summary": "2-2-10",
                   "abbreviation": "Total"
                 }
               ],
@@ -4026,87 +3830,51 @@
                   "id": "4844"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "5",
-                      "value": 5.0,
-                      "athlete": {
-                        "id": "243514",
-                        "displayName": "Josh Maja",
-                        "shortName": "J. Maja",
-                        "fullName": "Josh Maja",
-                        "jersey": "9",
-                        "active": true,
-                        "team": {
-                          "id": "3236"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/243514/josh-maja",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "3236"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "13"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "3"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "1"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "37.1"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "8"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "5"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "5",
-                      "value": 5.0,
-                      "athlete": {
-                        "id": "243514",
-                        "displayName": "Josh Maja",
-                        "shortName": "J. Maja",
-                        "fullName": "Josh Maja",
-                        "jersey": "9",
-                        "active": true,
-                        "team": {
-                          "id": "3236"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/243514/josh-maja",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "3236"
-                      }
-                    }
-                  ]
+                  "displayValue": "2"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "10"
                 }
               ]
             },
@@ -4117,13 +3885,14 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "DWWDL",
+              "advance": false,
+              "form": "LDWWD",
               "score": "0",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "3-6-4",
+                  "summary": "3-6-5",
                   "abbreviation": "Total"
                 }
               ],
@@ -4232,333 +4001,366 @@
                   "id": "4364"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "6",
-                      "value": 6.0,
-                      "athlete": {
-                        "id": "268720",
-                        "displayName": "Louis Mafouta",
-                        "shortName": "L. Mafouta",
-                        "fullName": "Louis Mafouta",
-                        "jersey": "14",
-                        "active": true,
-                        "team": {
-                          "id": "2697"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/268720/louis-mafouta",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "2697"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "21"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "11"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "62.9"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "7"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "3"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "14"
+                }
+              ]
+            }
+          ],
+          "details": [
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
+              },
+              "clock": {
+                "value": 1033.0,
+                "displayValue": "18'"
+              },
+              "team": {
+                "id": "3236"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "243514",
+                  "displayName": "Josh Maja",
+                  "shortName": "J. Maja",
+                  "fullName": "Josh Maja",
+                  "jersey": "9",
+                  "team": {
+                    "id": "3236"
+                  },
+                  "links": [
                     {
-                      "displayValue": "6",
-                      "value": 6.0,
-                      "athlete": {
-                        "id": "268720",
-                        "displayName": "Louis Mafouta",
-                        "shortName": "L. Mafouta",
-                        "fullName": "Louis Mafouta",
-                        "jersey": "14",
-                        "active": true,
-                        "team": {
-                          "id": "2697"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/268720/louis-mafouta",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "2697"
-                      }
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/243514/josh-maja",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "F"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 1320.0,
+                "displayValue": "22'"
+              },
+              "team": {
+                "id": "3236"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "246847",
+                  "displayName": "Ahmed Touba",
+                  "shortName": "A. Touba",
+                  "fullName": "Ahmed Touba",
+                  "jersey": "5",
+                  "team": {
+                    "id": "3236"
+                  },
+                  "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/246847.png",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/246847/ahmed-touba",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "CD-L"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 3082.0,
+                "displayValue": "52'"
+              },
+              "team": {
+                "id": "2697"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "315460",
+                  "displayName": "Jean Vercruysse",
+                  "shortName": "J. Vercruysse",
+                  "fullName": "Jean Vercruysse",
+                  "jersey": "10",
+                  "team": {
+                    "id": "2697"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/315460/jean-vercruysse",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "CM-R"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 4045.0,
+                "displayValue": "68'"
+              },
+              "team": {
+                "id": "3236"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "3140852",
+                  "displayName": "Hakim Dongopandji",
+                  "shortName": "H. Dongopandji",
+                  "fullName": "Hakim Dongopandji",
+                  "jersey": "11",
+                  "team": {
+                    "id": "3236"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/3140852/hakim-dongopandji",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "AM-R"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
+              },
+              "clock": {
+                "value": 4154.0,
+                "displayValue": "70'"
+              },
+              "team": {
+                "id": "3236"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "371557",
+                  "displayName": "Ismail Bouneb",
+                  "shortName": "I. Bouneb",
+                  "fullName": "Ismail Bouneb",
+                  "jersey": "44",
+                  "team": {
+                    "id": "3236"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/371557/ismail-bouneb",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "SUB"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 4697.0,
+                "displayValue": "79'"
+              },
+              "team": {
+                "id": "2697"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "232335",
+                  "displayName": "Antoine Rabillard",
+                  "shortName": "A. Rabillard",
+                  "fullName": "Antoine Rabillard",
+                  "jersey": "9",
+                  "team": {
+                    "id": "2697"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/232335/antoine-rabillard",
+                      "isHidden": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 4743.0,
+                "displayValue": "80'"
+              },
+              "team": {
+                "id": "2697"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "397394",
+                  "displayName": "Noa Boissé",
+                  "shortName": "N. Boissé",
+                  "fullName": "Noa Boissé",
+                  "jersey": "15",
+                  "team": {
+                    "id": "2697"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/397394/noa-boisse",
+                      "isHidden": false
                     }
                   ]
                 }
               ]
             }
           ],
-          "details": [],
           "odds": [
-            {
-              "overUnder": 2.5,
-              "link": {
-                "language": "en-US",
-                "rel": [
-                  "game",
-                  "desktop",
-                  "bets"
-                ],
-                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116327",
-                "text": "Game",
-                "shortText": "Game",
-                "isExternal": true,
-                "isPremium": false,
-                "isHidden": false
-              },
-              "provider": {
-                "id": "100",
-                "name": "DraftKings",
-                "priority": 1
-              },
-              "drawOdds": {
-                "moneyLine": 230,
-                "link": {
-                  "language": "en-US",
-                  "rel": [
-                    "draw",
-                    "desktop",
-                    "bets",
-                    "draftkings"
-                  ],
-                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116327%3Foutcomes%3D0ML87488764_2",
-                  "text": "Draw Bet",
-                  "shortText": "Draw Bet",
-                  "isExternal": true,
-                  "isPremium": false,
-                  "isHidden": false
-                }
-              },
-              "total": {
-                "displayName": "Total",
-                "shortDisplayName": "Total",
-                "over": {
-                  "open": {
-                    "line": "o2.5",
-                    "odds": "-145"
-                  },
-                  "close": {
-                    "line": "o2.5",
-                    "odds": "-105",
-                    "link": {
-                      "rel": [
-                        "over",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116327%3Foutcomes%3D0OU87489052O250_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876373,
-                          "betSide": "over",
-                          "betType": "straight",
-                          "betDetails": "Over:2.5"
-                        }
-                      }
-                    }
-                  }
-                },
-                "under": {
-                  "open": {
-                    "line": "u2.5",
-                    "odds": "+105"
-                  },
-                  "close": {
-                    "line": "u2.5",
-                    "odds": "-120",
-                    "link": {
-                      "rel": [
-                        "under",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116327%3Foutcomes%3D0OU87489052U250_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876373,
-                          "betSide": "under",
-                          "betType": "straight",
-                          "betDetails": "Under:2.5"
-                        }
-                      }
-                    }
-                  }
-                }
-              },
-              "pointSpread": {
-                "displayName": "Spread",
-                "shortDisplayName": "Spread",
-                "home": {
-                  "open": {
-                    "line": "-0.5",
-                    "odds": "+125"
-                  },
-                  "close": {
-                    "line": "-0.5",
-                    "odds": "+145",
-                    "link": {
-                      "rel": [
-                        "homeSpread",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116327%3Foutcomes%3D0HC87489057N50_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876373,
-                          "betSide": "home",
-                          "betType": "straight",
-                          "betDetails": "Spread:HAC-0.5"
-                        }
-                      }
-                    }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "line": "+0.5",
-                    "odds": "-195"
-                  },
-                  "close": {
-                    "line": "+0.5",
-                    "odds": "-205",
-                    "link": {
-                      "rel": [
-                        "awaySpread",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116327%3Foutcomes%3D0HC87489057P50_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876373,
-                          "betSide": "away",
-                          "betType": "straight",
-                          "betDetails": "Spread:MNS+0.5"
-                        }
-                      }
-                    }
-                  }
-                }
-              },
-              "moneyline": {
-                "displayName": "Moneyline",
-                "shortDisplayName": "ML",
-                "home": {
-                  "open": {
-                    "odds": "+145"
-                  },
-                  "close": {
-                    "odds": "+165",
-                    "link": {
-                      "rel": [
-                        "home",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116327%3Foutcomes%3D0ML87488764_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876373,
-                          "betSide": "home",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "odds": "+170"
-                  },
-                  "close": {
-                    "odds": "+175",
-                    "link": {
-                      "rel": [
-                        "away",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116327%3Foutcomes%3D0ML87488764_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876373,
-                          "betSide": "away",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
-                },
-                "draw": {
-                  "open": {
-                    "odds": "+245"
-                  },
-                  "close": {
-                    "odds": "+230",
-                    "link": {
-                      "rel": [
-                        "draw",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116327%3Foutcomes%3D0ML87488764_2",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876373,
-                          "betSide": "draw",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
-                }
-              },
-              "details": "HAC +165"
-            }
+            null
           ],
           "wasSuspended": false,
           "playByPlayAvailable": true,
@@ -4566,16 +4368,17 @@
         }
       ],
       "status": {
-        "clock": 0.0,
-        "displayClock": "0'",
+        "clock": 5400.0,
+        "displayClock": "90'+5'",
+        "period": 2,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sat, December 12th at 2:45 PM EST",
-          "shortDetail": "Scheduled"
+          "id": "28",
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "description": "Full Time",
+          "detail": "FT",
+          "shortDetail": "FT"
         }
       },
       "venue": {
@@ -4592,6 +4395,34 @@
           "href": "https://www.espn.com/soccer/match/_/gameId/401876373/le-mans-le-havre-ac",
           "text": "Summary",
           "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "team-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401876373/league/fra.1",
+          "text": "Team Stats",
+          "shortText": "Team Stats",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "player-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401876373/league/fra.1",
+          "text": "Player Stats",
+          "shortText": "Player Stats",
           "isExternal": false,
           "isPremium": false,
           "isHidden": false
@@ -4617,18 +4448,19 @@
           "startDate": "2026-12-12T19:45Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
-            "clock": 0.0,
-            "displayClock": "0'",
+            "clock": 5400.0,
+            "displayClock": "90'+11'",
+            "period": 2,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sat, December 12th at 2:45 PM EST",
-              "shortDetail": "Scheduled"
+              "id": "28",
+              "name": "STATUS_FULL_TIME",
+              "state": "post",
+              "completed": true,
+              "description": "Full Time",
+              "detail": "FT",
+              "shortDetail": "FT"
             }
           },
           "venue": {
@@ -4657,13 +4489,14 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "LWWWW",
+              "advance": false,
+              "form": "LLWWW",
               "score": "0",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "6-3-4",
+                  "summary": "6-3-5",
                   "abbreviation": "Total"
                 }
               ],
@@ -4772,87 +4605,51 @@
                   "id": "4618"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "6",
-                      "value": 6.0,
-                      "athlete": {
-                        "id": "192015",
-                        "displayName": "Ludovic Ajorque",
-                        "shortName": "L. Ajorque",
-                        "fullName": "Ludovic Ajorque",
-                        "jersey": "19",
-                        "active": true,
-                        "team": {
-                          "id": "6997"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/192015/ludovic-ajorque",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "6997"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "17"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "2"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "49.7"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "11"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "7"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "6",
-                      "value": 6.0,
-                      "athlete": {
-                        "id": "192015",
-                        "displayName": "Ludovic Ajorque",
-                        "shortName": "L. Ajorque",
-                        "fullName": "Ludovic Ajorque",
-                        "jersey": "19",
-                        "active": true,
-                        "team": {
-                          "id": "6997"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/192015/ludovic-ajorque",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "6997"
-                      }
-                    }
-                  ]
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "13"
                 }
               ]
             },
@@ -4862,14 +4659,15 @@
               "type": "team",
               "order": 1,
               "homeAway": "away",
-              "winner": false,
-              "form": "LLWLW",
-              "score": "0",
+              "winner": true,
+              "advance": true,
+              "form": "WLLWL",
+              "score": "1",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "3-2-8",
+                  "summary": "4-2-8",
                   "abbreviation": "Total"
                 }
               ],
@@ -4978,333 +4776,411 @@
                   "id": "10681"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "3",
-                      "value": 3.0,
-                      "athlete": {
-                        "id": "270173",
-                        "displayName": "Antoine Mille",
-                        "shortName": "A. Mille",
-                        "fullName": "Antoine Mille",
-                        "jersey": "17",
-                        "active": true,
-                        "team": {
-                          "id": "170"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/270173/antoine-mille",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "M"
-                        }
-                      },
-                      "team": {
-                        "id": "170"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "9"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "5"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "50.3"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "7"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "2"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "3",
-                      "value": 3.0,
-                      "athlete": {
-                        "id": "270173",
-                        "displayName": "Antoine Mille",
-                        "shortName": "A. Mille",
-                        "fullName": "Antoine Mille",
-                        "jersey": "17",
-                        "active": true,
-                        "team": {
-                          "id": "170"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/270173/antoine-mille",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "M"
-                        }
-                      },
-                      "team": {
-                        "id": "170"
-                      }
-                    }
-                  ]
+                  "displayValue": "1"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "11"
                 }
               ]
             }
           ],
-          "details": [],
-          "odds": [
+          "details": [
             {
-              "overUnder": 2.5,
-              "link": {
-                "language": "en-US",
-                "rel": [
-                  "game",
-                  "desktop",
-                  "bets"
-                ],
-                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116325",
-                "text": "Game",
-                "shortText": "Game",
-                "isExternal": true,
-                "isPremium": false,
-                "isHidden": false
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "provider": {
-                "id": "100",
-                "name": "DraftKings",
-                "priority": 1
+              "clock": {
+                "value": 287.0,
+                "displayValue": "5'"
               },
-              "drawOdds": {
-                "moneyLine": 290,
-                "link": {
-                  "language": "en-US",
-                  "rel": [
-                    "draw",
-                    "desktop",
-                    "bets",
-                    "draftkings"
+              "team": {
+                "id": "170"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "112988",
+                  "displayName": "Michel Diaz",
+                  "shortName": "M. Diaz",
+                  "fullName": "Michel Diaz",
+                  "jersey": "4",
+                  "team": {
+                    "id": "170"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/112988/michel-diaz",
+                      "isHidden": false
+                    }
                   ],
-                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116325%3Foutcomes%3D0ML87488761_2",
-                  "text": "Draw Bet",
-                  "shortText": "Draw Bet",
-                  "isExternal": true,
-                  "isPremium": false,
-                  "isHidden": false
+                  "position": "CD-L"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "total": {
-                "displayName": "Total",
-                "shortDisplayName": "Total",
-                "over": {
-                  "open": {
-                    "line": "o2.5",
-                    "odds": "-130"
+              "clock": {
+                "value": 1250.0,
+                "displayValue": "21'"
+              },
+              "team": {
+                "id": "6997"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "363150",
+                  "displayName": "Luc Zogbe",
+                  "shortName": "L. Zogbe",
+                  "fullName": "Luc Zogbe",
+                  "jersey": "20",
+                  "team": {
+                    "id": "6997"
                   },
-                  "close": {
-                    "line": "o2.5",
-                    "odds": "-140",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "over",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116325%3Foutcomes%3D0OU87488984O250_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876374,
-                          "betSide": "over",
-                          "betType": "straight",
-                          "betDetails": "Over:2.5"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/363150/luc-zogbe",
+                      "isHidden": false
                     }
-                  }
-                },
-                "under": {
-                  "open": {
-                    "line": "u2.5",
-                    "odds": "-110"
-                  },
-                  "close": {
-                    "line": "u2.5",
-                    "odds": "+110",
-                    "link": {
-                      "rel": [
-                        "under",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116325%3Foutcomes%3D0OU87488984U250_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876374,
-                          "betSide": "under",
-                          "betType": "straight",
-                          "betDetails": "Under:2.5"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "RB"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "pointSpread": {
-                "displayName": "Spread",
-                "shortDisplayName": "Spread",
-                "home": {
-                  "open": {
-                    "line": "-0.5",
-                    "odds": "-140"
+              "clock": {
+                "value": 4089.0,
+                "displayValue": "69'"
+              },
+              "team": {
+                "id": "6997"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "291850",
+                  "displayName": "Joris Chotard",
+                  "shortName": "J. Chotard",
+                  "fullName": "Joris Chotard",
+                  "jersey": "13",
+                  "team": {
+                    "id": "6997"
                   },
-                  "close": {
-                    "line": "-0.5",
-                    "odds": "-150",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "homeSpread",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116325%3Foutcomes%3D0HC87488989N50_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876374,
-                          "betSide": "home",
-                          "betType": "straight",
-                          "betDetails": "Spread:BRE-0.5"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/291850/joris-chotard",
+                      "isHidden": false
                     }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "line": "+0.5",
-                    "odds": "-110"
-                  },
-                  "close": {
-                    "line": "+0.5",
-                    "odds": "+105",
-                    "link": {
-                      "rel": [
-                        "awaySpread",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116325%3Foutcomes%3D0HC87488989P50_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876374,
-                          "betSide": "away",
-                          "betType": "straight",
-                          "betDetails": "Spread:TRY+0.5"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "RM"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "moneyline": {
-                "displayName": "Moneyline",
-                "shortDisplayName": "ML",
-                "home": {
-                  "open": {
-                    "odds": "-125"
+              "clock": {
+                "value": 4449.0,
+                "displayValue": "75'"
+              },
+              "team": {
+                "id": "170"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "270173",
+                  "displayName": "Antoine Mille",
+                  "shortName": "A. Mille",
+                  "fullName": "Antoine Mille",
+                  "jersey": "17",
+                  "team": {
+                    "id": "170"
                   },
-                  "close": {
-                    "odds": "-135",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "home",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116325%3Foutcomes%3D0ML87488761_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876374,
-                          "betSide": "home",
-                          "betType": "straight"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/270173/antoine-mille",
+                      "isHidden": false
                     }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "odds": "+320"
-                  },
-                  "close": {
-                    "odds": "+360",
-                    "link": {
-                      "rel": [
-                        "away",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116325%3Foutcomes%3D0ML87488761_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876374,
-                          "betSide": "away",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
-                },
-                "draw": {
-                  "open": {
-                    "odds": "+265"
-                  },
-                  "close": {
-                    "odds": "+290",
-                    "link": {
-                      "rel": [
-                        "draw",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116325%3Foutcomes%3D0ML87488761_2",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876374,
-                          "betSide": "draw",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "CM-R"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "details": "BRE -135"
+              "clock": {
+                "value": 5245.0,
+                "displayValue": "88'"
+              },
+              "team": {
+                "id": "170"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "351379",
+                  "displayName": "Hugo Picard",
+                  "shortName": "H. Picard",
+                  "fullName": "Hugo Picard",
+                  "jersey": "22",
+                  "team": {
+                    "id": "170"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/351379/hugo-picard",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "LM"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 5400.0,
+                "displayValue": "90'+8'"
+              },
+              "team": {
+                "id": "6997"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "324572",
+                  "displayName": "Bradley Locko",
+                  "shortName": "B. Locko",
+                  "fullName": "Bradley Locko",
+                  "jersey": "2",
+                  "team": {
+                    "id": "6997"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/324572/bradley-locko",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "LB"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 5400.0,
+                "displayValue": "90'+10'"
+              },
+              "team": {
+                "id": "6997"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "164187",
+                  "displayName": "Kenny Lala",
+                  "shortName": "K. Lala",
+                  "fullName": "Kenny Lala",
+                  "jersey": "70",
+                  "team": {
+                    "id": "6997"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/164187/kenny-lala",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "SUB"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "98",
+                "text": "Penalty - Scored"
+              },
+              "clock": {
+                "value": 5400.0,
+                "displayValue": "90'+10'"
+              },
+              "team": {
+                "id": "170"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": true,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "298511",
+                  "displayName": "Kandet Diawara",
+                  "shortName": "K. Diawara",
+                  "fullName": "Kandet Diawara",
+                  "jersey": "7",
+                  "team": {
+                    "id": "170"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/298511/kandet-diawara",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "SUB"
+                }
+              ]
             }
+          ],
+          "odds": [
+            null
           ],
           "wasSuspended": false,
           "playByPlayAvailable": true,
@@ -5312,16 +5188,17 @@
         }
       ],
       "status": {
-        "clock": 0.0,
-        "displayClock": "0'",
+        "clock": 5400.0,
+        "displayClock": "90'+11'",
+        "period": 2,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sat, December 12th at 2:45 PM EST",
-          "shortDetail": "Scheduled"
+          "id": "28",
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "description": "Full Time",
+          "detail": "FT",
+          "shortDetail": "FT"
         }
       },
       "venue": {
@@ -5341,732 +5218,6 @@
           "isExternal": false,
           "isPremium": false,
           "isHidden": false
-        }
-      ]
-    },
-    {
-      "id": "401876375",
-      "uid": "s:600~l:710~e:401876375",
-      "date": "2026-12-11T19:45Z",
-      "name": "Toulouse at AJ Auxerre",
-      "shortName": "TOU @ AUX",
-      "season": {
-        "year": 2026,
-        "type": 14252,
-        "slug": "2026-27-ligue-1"
-      },
-      "competitions": [
-        {
-          "id": "401876375",
-          "uid": "s:600~l:710~e:401876375~c:401876375",
-          "date": "2026-12-11T19:45Z",
-          "startDate": "2026-12-11T19:45Z",
-          "attendance": 0,
-          "timeValid": true,
-          "recent": false,
-          "status": {
-            "clock": 5400.0,
-            "displayClock": "90'+4'",
-            "period": 2,
-            "type": {
-              "id": "28",
-              "name": "STATUS_FULL_TIME",
-              "state": "post",
-              "completed": true,
-              "description": "Full Time",
-              "detail": "FT",
-              "shortDetail": "FT"
-            }
-          },
-          "venue": {
-            "id": "4617",
-            "fullName": "Stade de l'Abbé-Deschamps",
-            "address": {
-              "city": "Auxerre",
-              "country": "France"
-            }
-          },
-          "format": {
-            "regulation": {
-              "periods": 2
-            }
-          },
-          "altGameNote": "Ligue 1",
-          "notes": [],
-          "geoBroadcasts": [
-            {
-              "type": {
-                "id": "1",
-                "shortName": "TV"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "beIn Sports"
-              },
-              "lang": "en",
-              "region": "us"
-            }
-          ],
-          "broadcasts": [
-            {
-              "market": "national",
-              "names": [
-                "beIn Sports"
-              ]
-            }
-          ],
-          "broadcast": "",
-          "competitors": [
-            {
-              "id": "172",
-              "uid": "s:600~t:172",
-              "type": "team",
-              "order": 0,
-              "homeAway": "home",
-              "winner": false,
-              "form": "DDLDL",
-              "score": "1",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "3-4-7",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "172",
-                "uid": "s:600~t:172",
-                "abbreviation": "AUX",
-                "displayName": "AJ Auxerre",
-                "shortDisplayName": "Auxerre",
-                "name": "AJ Auxerre",
-                "location": "AJ Auxerre",
-                "color": "ffffff",
-                "alternateColor": "1a1a1a",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/172/aj-auxerre",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/172/aj-auxerre",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:172&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/172/aj-auxerre",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:172&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/172/aj-auxerre",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:172&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "4617"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "17"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "4"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "45.5"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "9"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "3"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "1"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "10"
-                }
-              ]
-            },
-            {
-              "id": "179",
-              "uid": "s:600~t:179",
-              "type": "team",
-              "order": 1,
-              "homeAway": "away",
-              "winner": false,
-              "form": "DLWDW",
-              "score": "1",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "4-6-4",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "179",
-                "uid": "s:600~t:179",
-                "abbreviation": "TOU",
-                "displayName": "Toulouse",
-                "shortDisplayName": "Toulouse",
-                "name": "Toulouse",
-                "location": "Toulouse",
-                "color": "560080",
-                "alternateColor": "ffff00",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/179/toulouse",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/179/toulouse",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:179&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/179/toulouse",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:179&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/179/toulouse",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:179&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "10379"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "15"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "8"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "54.5"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "12"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "5"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "1"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "16"
-                }
-              ]
-            }
-          ],
-          "details": [
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 2481.0,
-                "displayValue": "42'"
-              },
-              "team": {
-                "id": "172"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "415461",
-                  "displayName": "Mamoudou Cissokho",
-                  "shortName": "M. Cissokho",
-                  "fullName": "Mamoudou Cissokho",
-                  "jersey": "44",
-                  "team": {
-                    "id": "172"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/415461/mamoudou-cissokho",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "AM-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "70",
-                "text": "Goal"
-              },
-              "clock": {
-                "value": 2917.0,
-                "displayValue": "49'"
-              },
-              "team": {
-                "id": "179"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "397384",
-                  "displayName": "Ismail Diallo",
-                  "shortName": "I. Diallo",
-                  "fullName": "Ismail Diallo",
-                  "jersey": "94",
-                  "team": {
-                    "id": "179"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/397384/ismail-diallo",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "RB"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 3806.0,
-                "displayValue": "64'"
-              },
-              "team": {
-                "id": "179"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "362777",
-                  "displayName": "Thomas Jørgensen",
-                  "shortName": "T. Jørgensen",
-                  "fullName": "Thomas Jørgensen",
-                  "jersey": "8",
-                  "team": {
-                    "id": "179"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/362777/thomas-jørgensen",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "AM-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "97",
-                "text": "Own Goal"
-              },
-              "clock": {
-                "value": 4704.0,
-                "displayValue": "79'"
-              },
-              "team": {
-                "id": "172"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": true,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "385000",
-                  "displayName": "Christ Tapé",
-                  "shortName": "C. Tapé",
-                  "fullName": "Christ Tapé",
-                  "jersey": "12",
-                  "team": {
-                    "id": "179"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/385000/christ-tape",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "LB"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 4959.0,
-                "displayValue": "83'"
-              },
-              "team": {
-                "id": "179"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "403310",
-                  "displayName": "Ilyas Azizi",
-                  "shortName": "I. Azizi",
-                  "fullName": "Ilyas Azizi",
-                  "jersey": "37",
-                  "team": {
-                    "id": "179"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/403310/ilyas-azizi",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "SUB"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 5219.0,
-                "displayValue": "87'"
-              },
-              "team": {
-                "id": "179"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "271244",
-                  "displayName": "Cristian Cásseres Jr.",
-                  "shortName": "C. Cásseres Jr.",
-                  "fullName": "Cristian Cásseres Jr.",
-                  "jersey": "23",
-                  "team": {
-                    "id": "179"
-                  },
-                  "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/271244.png",
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/271244/cristian-casseres-jr",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "LM"
-                }
-              ]
-            }
-          ],
-          "odds": [
-            null
-          ],
-          "wasSuspended": false,
-          "playByPlayAvailable": true,
-          "playByPlayAthletes": true
-        }
-      ],
-      "status": {
-        "clock": 5400.0,
-        "displayClock": "90'+4'",
-        "period": 2,
-        "type": {
-          "id": "28",
-          "name": "STATUS_FULL_TIME",
-          "state": "post",
-          "completed": true,
-          "description": "Full Time",
-          "detail": "FT",
-          "shortDetail": "FT"
-        }
-      },
-      "venue": {
-        "displayName": "Stade de l'Abbé-Deschamps"
-      },
-      "links": [
-        {
-          "language": "en-US",
-          "rel": [
-            "summary",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/match/_/gameId/401876375/toulouse-aj-auxerre",
-          "text": "Summary",
-          "shortText": "Summary",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
         },
         {
           "language": "en-US",
@@ -6075,7 +5226,7 @@
             "desktop",
             "event"
           ],
-          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401876375/league/fra.1",
+          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401876374/league/fra.1",
           "text": "Team Stats",
           "shortText": "Team Stats",
           "isExternal": false,
@@ -6089,7 +5240,7 @@
             "desktop",
             "event"
           ],
-          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401876375/league/fra.1",
+          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401876374/league/fra.1",
           "text": "Player Stats",
           "shortText": "Player Stats",
           "isExternal": false,
@@ -6117,18 +5268,19 @@
           "startDate": "2026-12-12T19:45Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
-            "clock": 0.0,
-            "displayClock": "0'",
+            "clock": 5400.0,
+            "displayClock": "90'+4'",
+            "period": 2,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sat, December 12th at 2:45 PM EST",
-              "shortDetail": "Scheduled"
+              "id": "28",
+              "name": "STATUS_FULL_TIME",
+              "state": "post",
+              "completed": true,
+              "description": "Full Time",
+              "detail": "FT",
+              "shortDetail": "FT"
             }
           },
           "venue": {
@@ -6156,14 +5308,15 @@
               "type": "team",
               "order": 0,
               "homeAway": "home",
-              "winner": false,
-              "form": "LLLLL",
-              "score": "0",
+              "winner": true,
+              "advance": true,
+              "form": "WLLLL",
+              "score": "1",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "2-2-9",
+                  "summary": "3-2-9",
                   "abbreviation": "Total"
                 }
               ],
@@ -6272,87 +5425,51 @@
                   "id": "3369"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "5",
-                      "value": 5.0,
-                      "athlete": {
-                        "id": "301262",
-                        "displayName": "Amine El Ouazzani",
-                        "shortName": "A. El Ouazzani",
-                        "fullName": "Amine El Ouazzani",
-                        "jersey": "19",
-                        "active": true,
-                        "team": {
-                          "id": "7868"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/301262/amine-el-ouazzani",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "7868"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "19"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "5"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "1"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "28.8"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "2"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "2"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "5",
-                      "value": 5.0,
-                      "athlete": {
-                        "id": "301262",
-                        "displayName": "Amine El Ouazzani",
-                        "shortName": "A. El Ouazzani",
-                        "fullName": "Amine El Ouazzani",
-                        "jersey": "19",
-                        "active": true,
-                        "team": {
-                          "id": "7868"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/301262/amine-el-ouazzani",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "7868"
-                      }
-                    }
-                  ]
+                  "displayValue": "1"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "2"
                 }
               ]
             },
@@ -6363,13 +5480,14 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "LWLLW",
+              "advance": false,
+              "form": "LLWLL",
               "score": "0",
               "records": [
                 {
                   "name": "All Splits",
                   "type": "total",
-                  "summary": "4-1-8",
+                  "summary": "4-1-9",
                   "abbreviation": "Total"
                 }
               ],
@@ -6478,333 +5596,412 @@
                   "id": "2980"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "4",
-                      "value": 4.0,
-                      "athlete": {
-                        "id": "379012",
-                        "displayName": "Gessime Yassine",
-                        "shortName": "G. Yassine",
-                        "fullName": "Gessime Yassine",
-                        "jersey": "80",
-                        "active": true,
-                        "team": {
-                          "id": "180"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/379012/gessime-yassine",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "180"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "9"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "9"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "71.2"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "11"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "5"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "4",
-                      "value": 4.0,
-                      "athlete": {
-                        "id": "379012",
-                        "displayName": "Gessime Yassine",
-                        "shortName": "G. Yassine",
-                        "fullName": "Gessime Yassine",
-                        "jersey": "80",
-                        "active": true,
-                        "team": {
-                          "id": "180"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/379012/gessime-yassine",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "180"
-                      }
-                    }
-                  ]
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "15"
                 }
               ]
             }
           ],
-          "details": [],
-          "odds": [
+          "details": [
             {
-              "overUnder": 2.5,
-              "link": {
-                "language": "en-US",
-                "rel": [
-                  "game",
-                  "desktop",
-                  "bets"
-                ],
-                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116323",
-                "text": "Game",
-                "shortText": "Game",
-                "isExternal": true,
-                "isPremium": false,
-                "isHidden": false
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "provider": {
-                "id": "100",
-                "name": "DraftKings",
-                "priority": 1
+              "clock": {
+                "value": 501.0,
+                "displayValue": "9'"
               },
-              "drawOdds": {
-                "moneyLine": 275,
-                "link": {
-                  "language": "en-US",
-                  "rel": [
-                    "draw",
-                    "desktop",
-                    "bets",
-                    "draftkings"
+              "team": {
+                "id": "7868"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "356211",
+                  "displayName": "Emmanuel Biumla",
+                  "shortName": "E. Biumla",
+                  "fullName": "Emmanuel Biumla",
+                  "jersey": "24",
+                  "team": {
+                    "id": "7868"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/356211/emmanuel-biumla",
+                      "isHidden": false
+                    }
                   ],
-                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116323%3Foutcomes%3D0ML87488760_2",
-                  "text": "Draw Bet",
-                  "shortText": "Draw Bet",
-                  "isExternal": true,
-                  "isPremium": false,
-                  "isHidden": false
+                  "position": "CD-R"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "total": {
-                "displayName": "Total",
-                "shortDisplayName": "Total",
-                "over": {
-                  "open": {
-                    "line": "o2.5",
-                    "odds": "-160"
+              "clock": {
+                "value": 1817.0,
+                "displayValue": "31'"
+              },
+              "team": {
+                "id": "7868"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "191712",
+                  "displayName": "Jordan Lefort",
+                  "shortName": "J. Lefort",
+                  "fullName": "Jordan Lefort",
+                  "jersey": "21",
+                  "team": {
+                    "id": "7868"
                   },
-                  "close": {
-                    "line": "o2.5",
-                    "odds": "-150",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "over",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116323%3Foutcomes%3D0OU87488916O250_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876376,
-                          "betSide": "over",
-                          "betType": "straight",
-                          "betDetails": "Over:2.5"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/191712/jordan-lefort",
+                      "isHidden": false
                     }
-                  }
-                },
-                "under": {
-                  "open": {
-                    "line": "u2.5",
-                    "odds": "+115"
-                  },
-                  "close": {
-                    "line": "u2.5",
-                    "odds": "+120",
-                    "link": {
-                      "rel": [
-                        "under",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116323%3Foutcomes%3D0OU87488916U250_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876376,
-                          "betSide": "under",
-                          "betType": "straight",
-                          "betDetails": "Under:2.5"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "CD-L"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "pointSpread": {
-                "displayName": "Spread",
-                "shortDisplayName": "Spread",
-                "home": {
-                  "open": {
-                    "line": "+0.5",
-                    "odds": "-110"
+              "clock": {
+                "value": 2218.0,
+                "displayValue": "37'"
+              },
+              "team": {
+                "id": "7868"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "394476",
+                  "displayName": "Marius Louãr",
+                  "shortName": "M. Louãr",
+                  "fullName": "Marius Louãr",
+                  "jersey": "20",
+                  "team": {
+                    "id": "7868"
                   },
-                  "close": {
-                    "line": "+0.5",
-                    "odds": "-120",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "homeSpread",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116323%3Foutcomes%3D0HC87488921P50_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876376,
-                          "betSide": "home",
-                          "betType": "straight",
-                          "betDetails": "Spread:ANG+0.5"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/394476/marius-louar",
+                      "isHidden": false
                     }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "line": "-0.5",
-                    "odds": "-140"
-                  },
-                  "close": {
-                    "line": "-0.5",
-                    "odds": "-115",
-                    "link": {
-                      "rel": [
-                        "awaySpread",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116323%3Foutcomes%3D0HC87488921N50_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876376,
-                          "betSide": "away",
-                          "betType": "straight",
-                          "betDetails": "Spread:STR-0.5"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "SUB"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
               },
-              "moneyline": {
-                "displayName": "Moneyline",
-                "shortDisplayName": "ML",
-                "home": {
-                  "open": {
-                    "odds": "+310"
+              "clock": {
+                "value": 2700.0,
+                "displayValue": "45'+1'"
+              },
+              "team": {
+                "id": "7868"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "301262",
+                  "displayName": "Amine El Ouazzani",
+                  "shortName": "A. El Ouazzani",
+                  "fullName": "Amine El Ouazzani",
+                  "jersey": "19",
+                  "team": {
+                    "id": "7868"
                   },
-                  "close": {
-                    "odds": "+280",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "home",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116323%3Foutcomes%3D0ML87488760_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876376,
-                          "betSide": "home",
-                          "betType": "straight"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/301262/amine-el-ouazzani",
+                      "isHidden": false
                     }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "odds": "-130"
-                  },
-                  "close": {
-                    "odds": "-105",
-                    "link": {
-                      "rel": [
-                        "away",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116323%3Foutcomes%3D0ML87488760_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876376,
-                          "betSide": "away",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
-                },
-                "draw": {
-                  "open": {
-                    "odds": "+275"
-                  },
-                  "close": {
-                    "odds": "+275",
-                    "link": {
-                      "rel": [
-                        "draw",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35116323%3Foutcomes%3D0ML87488760_2",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fra.1",
-                          "sport": "soccer",
-                          "gameId": 401876376,
-                          "betSide": "draw",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "CF-R"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "details": "STR -105"
+              "clock": {
+                "value": 2700.0,
+                "displayValue": "45'+4'"
+              },
+              "team": {
+                "id": "7868"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "218703",
+                  "displayName": "Carlens Arcus",
+                  "shortName": "C. Arcus",
+                  "fullName": "Carlens Arcus",
+                  "jersey": "2",
+                  "team": {
+                    "id": "7868"
+                  },
+                  "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/218703.png",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/218703/carlens-arcus",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "RB"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 2700.0,
+                "displayValue": "45'+4'"
+              },
+              "team": {
+                "id": "180"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "335877",
+                  "displayName": "Mateo Del Blanco",
+                  "shortName": "M. Del Blanco",
+                  "fullName": "Mateo Del Blanco",
+                  "jersey": "15",
+                  "team": {
+                    "id": "180"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/335877/mateo-del-blanco",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "LB"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 4772.0,
+                "displayValue": "80'"
+              },
+              "team": {
+                "id": "180"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "362926",
+                  "displayName": "Jeyland Mitchell",
+                  "shortName": "J. Mitchell",
+                  "fullName": "Jeyland Mitchell",
+                  "jersey": "4",
+                  "team": {
+                    "id": "180"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/362926/jeyland-mitchell",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "CD-R"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 4790.0,
+                "displayValue": "80'"
+              },
+              "team": {
+                "id": "180"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "377782",
+                  "displayName": "Oso",
+                  "shortName": "Oso",
+                  "fullName": "Oso",
+                  "jersey": "36",
+                  "team": {
+                    "id": "180"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/377782/oso",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "SUB"
+                }
+              ]
             }
+          ],
+          "odds": [
+            null
           ],
           "wasSuspended": false,
           "playByPlayAvailable": true,
@@ -6812,16 +6009,17 @@
         }
       ],
       "status": {
-        "clock": 0.0,
-        "displayClock": "0'",
+        "clock": 5400.0,
+        "displayClock": "90'+4'",
+        "period": 2,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sat, December 12th at 2:45 PM EST",
-          "shortDetail": "Scheduled"
+          "id": "28",
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "description": "Full Time",
+          "detail": "FT",
+          "shortDetail": "FT"
         }
       },
       "venue": {
@@ -6838,6 +6036,34 @@
           "href": "https://www.espn.com/soccer/match/_/gameId/401876376/strasbourg-angers",
           "text": "Summary",
           "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "team-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401876376/league/fra.1",
+          "text": "Team Stats",
+          "shortText": "Team Stats",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "player-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401876376/league/fra.1",
+          "text": "Player Stats",
+          "shortText": "Player Stats",
           "isExternal": false,
           "isPremium": false,
           "isHidden": false
