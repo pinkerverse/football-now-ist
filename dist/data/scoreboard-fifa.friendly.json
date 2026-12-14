@@ -21,21 +21,22 @@
           "timeValid": true,
           "recent": false,
           "status": {
-            "clock": 0.0,
-            "displayClock": "0'",
+            "clock": 5400.0,
+            "displayClock": "90'+2'",
+            "period": 2,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 13th at 3:30 PM EST",
-              "shortDetail": "Scheduled"
+              "id": "28",
+              "name": "STATUS_FULL_TIME",
+              "state": "post",
+              "completed": true,
+              "description": "Full Time",
+              "detail": "FT",
+              "shortDetail": "FT"
             }
           },
           "venue": {
             "id": "1525",
-            "fullName": "Chase Stadium",
+            "fullName": "Inter Miami CF Stadium",
             "address": {
               "city": "Fort Lauderdale, Florida",
               "country": "USA"
@@ -81,9 +82,10 @@
               "type": "team",
               "order": 0,
               "homeAway": "home",
-              "winner": false,
+              "winner": true,
+              "advance": true,
               "form": "WWWWW",
-              "score": "0",
+              "score": "4",
               "team": {
                 "id": "660",
                 "uid": "s:600~t:660",
@@ -189,85 +191,51 @@
                   "id": "1525"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "3",
-                      "value": 3.0,
-                      "athlete": {
-                        "id": "288041",
-                        "displayName": "Julian Hall",
-                        "shortName": "J. Hall",
-                        "fullName": "Julian Hall",
-                        "active": true,
-                        "team": {
-                          "id": "660"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/288041/julian-hall",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "660"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "10"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "9"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "2"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "71.1"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "15"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "10"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "3",
-                      "value": 3.0,
-                      "athlete": {
-                        "id": "288041",
-                        "displayName": "Julian Hall",
-                        "shortName": "J. Hall",
-                        "fullName": "Julian Hall",
-                        "active": true,
-                        "team": {
-                          "id": "660"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/288041/julian-hall",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "660"
-                      }
-                    }
-                  ]
+                  "displayValue": "4"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "21"
                 }
               ]
             },
@@ -278,7 +246,8 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "LWDWL",
+              "advance": false,
+              "form": "LLWDW",
               "score": "0",
               "team": {
                 "id": "1038",
@@ -385,348 +354,376 @@
                   "id": "10645"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "0",
-                      "value": 0.0,
-                      "athlete": {
-                        "id": "329260",
-                        "displayName": "Brandon Cover",
-                        "shortName": "B. Cover",
-                        "fullName": "Brandon Cover",
-                        "jersey": "3",
-                        "active": true,
-                        "team": {
-                          "id": "1038"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/329260/brandon-cover",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "D"
-                        }
-                      },
-                      "team": {
-                        "id": "1038"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "12"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "2"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "28.9"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "2"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "2"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "0",
-                      "value": 0.0,
-                      "athlete": {
-                        "id": "329260",
-                        "displayName": "Brandon Cover",
-                        "shortName": "B. Cover",
-                        "fullName": "Brandon Cover",
-                        "jersey": "3",
-                        "active": true,
-                        "team": {
-                          "id": "1038"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/329260/brandon-cover",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "D"
-                        }
-                      },
-                      "team": {
-                        "id": "1038"
-                      }
-                    }
-                  ]
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "3"
                 }
               ]
             }
           ],
-          "details": [],
-          "odds": [
+          "details": [
             {
-              "overUnder": 3.5,
-              "link": {
-                "language": "en-US",
-                "rel": [
-                  "game",
-                  "desktop",
-                  "bets"
-                ],
-                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35183924",
-                "text": "Game",
-                "shortText": "Game",
-                "isExternal": true,
-                "isPremium": false,
-                "isHidden": false
+              "type": {
+                "id": "70",
+                "text": "Goal"
               },
-              "provider": {
-                "id": "100",
-                "name": "DraftKings",
-                "priority": 1,
-                "displayName": "DraftKings",
-                "logos": [
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
-                    "rel": [
-                      "light"
-                    ]
+              "clock": {
+                "value": 1678.0,
+                "displayValue": "28'"
+              },
+              "team": {
+                "id": "660"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "384397",
+                  "displayName": "Cavan Sullivan",
+                  "shortName": "C. Sullivan",
+                  "fullName": "Cavan Sullivan",
+                  "jersey": "11",
+                  "team": {
+                    "id": "660"
                   },
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
-                    "rel": [
-                      "dark"
-                    ]
-                  }
-                ]
-              },
-              "drawOdds": {
-                "moneyLine": 600,
-                "link": {
-                  "language": "en-US",
-                  "rel": [
-                    "draw",
-                    "desktop",
-                    "bets",
-                    "draftkings"
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/384397/cavan-sullivan",
+                      "isHidden": false
+                    }
                   ],
-                  "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35183924%3Foutcomes%3D0ML87659165_2",
-                  "text": "Draw Bet",
-                  "shortText": "Draw Bet",
-                  "isExternal": true,
-                  "isPremium": false,
-                  "isHidden": false
+                  "position": "CF-R"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
               },
-              "total": {
-                "displayName": "Total",
-                "shortDisplayName": "Total",
-                "over": {
-                  "open": {
-                    "line": "o3.5",
-                    "odds": "+100"
+              "clock": {
+                "value": 3198.0,
+                "displayValue": "54'"
+              },
+              "team": {
+                "id": "660"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "288041",
+                  "displayName": "Julian Hall",
+                  "shortName": "J. Hall",
+                  "fullName": "Julian Hall",
+                  "jersey": "19",
+                  "team": {
+                    "id": "660"
                   },
-                  "close": {
-                    "line": "o3.5",
-                    "odds": "+100",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "over",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35183924%3Foutcomes%3D0OU87659171O350_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fifa.friendly",
-                          "sport": "soccer",
-                          "gameId": 401930977,
-                          "betSide": "over",
-                          "betType": "straight",
-                          "betDetails": "Over:3.5"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/288041/julian-hall",
+                      "isHidden": false
                     }
-                  }
-                },
-                "under": {
-                  "open": {
-                    "line": "u3.5",
-                    "odds": "-135"
-                  },
-                  "close": {
-                    "line": "u3.5",
-                    "odds": "-135",
-                    "link": {
-                      "rel": [
-                        "under",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35183924%3Foutcomes%3D0OU87659171U350_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fifa.friendly",
-                          "sport": "soccer",
-                          "gameId": 401930977,
-                          "betSide": "under",
-                          "betType": "straight",
-                          "betDetails": "Under:3.5"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "F"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "pointSpread": {
-                "displayName": "Spread",
-                "shortDisplayName": "Spread",
-                "home": {
-                  "open": {
-                    "line": "-1.5",
-                    "odds": "-130"
+              "clock": {
+                "value": 4456.0,
+                "displayValue": "75'"
+              },
+              "team": {
+                "id": "1038"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "380739",
+                  "displayName": "Jeovanni Laing",
+                  "shortName": "J. Laing",
+                  "fullName": "Jeovanni Laing",
+                  "jersey": "5",
+                  "team": {
+                    "id": "1038"
                   },
-                  "close": {
-                    "line": "-1.5",
-                    "odds": "-175",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "homeSpread",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35183924%3Foutcomes%3D0HC87659176N150_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fifa.friendly",
-                          "sport": "soccer",
-                          "gameId": 401930977,
-                          "betSide": "home",
-                          "betType": "straight",
-                          "betDetails": "Spread:USA-1.5"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/380739/jeovanni-laing",
+                      "isHidden": false
                     }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "line": "+1.5",
-                    "odds": "-110"
-                  },
-                  "close": {
-                    "line": "+1.5",
-                    "odds": "+125",
-                    "link": {
-                      "rel": [
-                        "awaySpread",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35183924%3Foutcomes%3D0HC87659176P150_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fifa.friendly",
-                          "sport": "soccer",
-                          "gameId": 401930977,
-                          "betSide": "away",
-                          "betType": "straight",
-                          "betDetails": "Spread:JAM+1.5"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "CD-L"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
               },
-              "moneyline": {
-                "displayName": "Moneyline",
-                "shortDisplayName": "ML",
-                "home": {
-                  "open": {
-                    "odds": "-320"
+              "clock": {
+                "value": 4514.0,
+                "displayValue": "76'"
+              },
+              "team": {
+                "id": "660"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "384397",
+                  "displayName": "Cavan Sullivan",
+                  "shortName": "C. Sullivan",
+                  "fullName": "Cavan Sullivan",
+                  "jersey": "11",
+                  "team": {
+                    "id": "660"
                   },
-                  "close": {
-                    "odds": "-475",
-                    "link": {
+                  "links": [
+                    {
                       "rel": [
-                        "home",
-                        "bets"
+                        "playercard",
+                        "desktop",
+                        "athlete"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35183924%3Foutcomes%3D0ML87659165_1",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fifa.friendly",
-                          "sport": "soccer",
-                          "gameId": 401930977,
-                          "betSide": "home",
-                          "betType": "straight"
-                        }
-                      }
+                      "href": "https://www.espn.com/soccer/player/_/id/384397/cavan-sullivan",
+                      "isHidden": false
                     }
-                  }
-                },
-                "away": {
-                  "open": {
-                    "odds": "+650"
-                  },
-                  "close": {
-                    "odds": "+1000",
-                    "link": {
-                      "rel": [
-                        "away",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35183924%3Foutcomes%3D0ML87659165_3",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fifa.friendly",
-                          "sport": "soccer",
-                          "gameId": 401930977,
-                          "betSide": "away",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
-                },
-                "draw": {
-                  "open": {
-                    "odds": "+475"
-                  },
-                  "close": {
-                    "odds": "+600",
-                    "link": {
-                      "rel": [
-                        "draw",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35183924%3Foutcomes%3D0ML87659165_2",
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "fifa.friendly",
-                          "sport": "soccer",
-                          "gameId": 401930977,
-                          "betSide": "draw",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  }
+                  ],
+                  "position": "CF-R"
                 }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
               },
-              "details": "USA -475"
+              "clock": {
+                "value": 4839.0,
+                "displayValue": "81'"
+              },
+              "team": {
+                "id": "660"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "356357",
+                  "displayName": "Nolan Norris",
+                  "shortName": "N. Norris",
+                  "fullName": "Nolan Norris",
+                  "jersey": "5",
+                  "team": {
+                    "id": "660"
+                  },
+                  "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/356357.png",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/356357/nolan-norris",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "CD-L"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "94",
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "value": 5307.0,
+                "displayValue": "89'"
+              },
+              "team": {
+                "id": "1038"
+              },
+              "scoreValue": 0,
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "5336382",
+                  "displayName": "Philando Wing",
+                  "shortName": "P. Wing",
+                  "fullName": "Philando Wing",
+                  "jersey": "2",
+                  "team": {
+                    "id": "1038"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/5336382/philando-wing",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "SUB"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
+              },
+              "clock": {
+                "value": 5400.0,
+                "displayValue": "90'+1'"
+              },
+              "team": {
+                "id": "660"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "285698",
+                  "displayName": "Cade Cowell",
+                  "shortName": "C. Cowell",
+                  "fullName": "Cade Cowell",
+                  "jersey": "7",
+                  "team": {
+                    "id": "660"
+                  },
+                  "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/285698.png",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/285698/cade-cowell",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "SUB"
+                }
+              ]
             }
+          ],
+          "headlines": [
+            {
+              "description": "Cavan Sullivan scored a pair of goals to lead the United States to a 4-0 friendly win over Jamaica in Fort Lauderdale, Florida, on Sunday, its first game since the departure of manager Mauricio Pochettino.",
+              "type": "Recap",
+              "shortLinkText": "Sullivan scores twice as U.S. wins first game since Pochettino exit"
+            }
+          ],
+          "odds": [
+            null
           ],
           "wasSuspended": false,
           "playByPlayAvailable": true,
@@ -734,20 +731,21 @@
         }
       ],
       "status": {
-        "clock": 0.0,
-        "displayClock": "0'",
+        "clock": 5400.0,
+        "displayClock": "90'+2'",
+        "period": 2,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 13th at 3:30 PM EST",
-          "shortDetail": "Scheduled"
+          "id": "28",
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "description": "Full Time",
+          "detail": "FT",
+          "shortDetail": "FT"
         }
       },
       "venue": {
-        "displayName": "Chase Stadium"
+        "displayName": "Inter Miami CF Stadium"
       },
       "links": [
         {
@@ -758,6 +756,361 @@
             "event"
           ],
           "href": "https://www.espn.com/soccer/match/_/gameId/401930977/jamaica-united-states",
+          "text": "Summary",
+          "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "recap",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/report/_/gameId/401930977",
+          "text": "Report",
+          "shortText": "Report",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "team-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401930977/league/fifa.friendly",
+          "text": "Team Stats",
+          "shortText": "Team Stats",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "player-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401930977/league/fifa.friendly",
+          "text": "Player Stats",
+          "shortText": "Player Stats",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        }
+      ]
+    },
+    {
+      "id": "401931475",
+      "uid": "s:600~l:3922~e:401931475",
+      "date": "2026-12-27T15:00Z",
+      "name": "Qatar at Saudi Arabia",
+      "shortName": "QAT @ KSA",
+      "season": {
+        "year": 2026,
+        "type": 13708,
+        "slug": "2026-international-friendly"
+      },
+      "competitions": [
+        {
+          "id": "401931475",
+          "uid": "s:600~l:3922~e:401931475~c:401931475",
+          "date": "2026-12-27T15:00Z",
+          "startDate": "2026-12-27T15:00Z",
+          "attendance": 0,
+          "timeValid": true,
+          "recent": false,
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0'",
+            "type": {
+              "id": "5",
+              "name": "STATUS_CANCELED",
+              "state": "post",
+              "completed": false,
+              "description": "Canceled",
+              "detail": "Canceled",
+              "shortDetail": "Canceled"
+            }
+          },
+          "format": {
+            "regulation": {
+              "periods": 2
+            }
+          },
+          "altGameNote": "Men's International Friendly",
+          "notes": [],
+          "geoBroadcasts": [],
+          "broadcasts": [],
+          "broadcast": "",
+          "competitors": [
+            {
+              "id": "655",
+              "uid": "s:600~t:655",
+              "type": "team",
+              "order": 0,
+              "homeAway": "home",
+              "winner": false,
+              "form": "LWWWW",
+              "score": "0",
+              "team": {
+                "id": "655",
+                "uid": "s:600~t:655",
+                "abbreviation": "KSA",
+                "displayName": "Saudi Arabia",
+                "shortDisplayName": "Saudi Arabia",
+                "name": "Saudi Arabia",
+                "location": "Saudi Arabia",
+                "color": "FFFFFF",
+                "alternateColor": "125B34",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ksa.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/_/id/655/saudi-arabia",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/655/saudi-arabia",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:655&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/655/saudi-arabia",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:655&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/655/saudi-arabia",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:655&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ]
+              },
+              "statistics": []
+            },
+            {
+              "id": "4398",
+              "uid": "s:600~t:4398",
+              "type": "team",
+              "order": 1,
+              "homeAway": "away",
+              "winner": false,
+              "form": "LLLDW",
+              "score": "0",
+              "team": {
+                "id": "4398",
+                "uid": "s:600~t:4398",
+                "abbreviation": "QAT",
+                "displayName": "Qatar",
+                "shortDisplayName": "Qatar",
+                "name": "Qatar",
+                "location": "Qatar",
+                "color": "691a40",
+                "alternateColor": "FFFFFF",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/countries/500/qat.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/_/id/4398/qatar",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/4398/qatar",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:4398&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/4398/qatar",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:4398&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/4398/qatar",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:4398&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "6254"
+                }
+              },
+              "statistics": []
+            }
+          ],
+          "details": [],
+          "odds": [
+            null
+          ],
+          "wasSuspended": false,
+          "playByPlayAvailable": true,
+          "playByPlayAthletes": true
+        }
+      ],
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "5",
+          "name": "STATUS_CANCELED",
+          "state": "post",
+          "completed": false,
+          "description": "Canceled",
+          "detail": "Canceled",
+          "shortDetail": "Canceled"
+        }
+      },
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "summary",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/match/_/gameId/401931475/qatar-saudi-arabia",
           "text": "Summary",
           "shortText": "Summary",
           "isExternal": false,
