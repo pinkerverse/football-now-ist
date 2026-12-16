@@ -512,7 +512,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 285,
+                "moneyLine": 290,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -539,7 +539,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+125",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "over",
@@ -599,7 +599,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-140",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -682,7 +682,7 @@
                     "odds": "+220"
                   },
                   "close": {
-                    "odds": "+275",
+                    "odds": "+280",
                     "link": {
                       "rel": [
                         "away",
@@ -707,7 +707,7 @@
                     "odds": "+250"
                   },
                   "close": {
-                    "odds": "+285",
+                    "odds": "+290",
                     "link": {
                       "rel": [
                         "draw",
@@ -2105,7 +2105,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-150",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "under",
@@ -2819,7 +2819,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 275,
+                "moneyLine": 280,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -2846,7 +2846,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+130",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "over",
@@ -2906,7 +2906,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-125",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -2989,7 +2989,7 @@
                     "odds": "+295"
                   },
                   "close": {
-                    "odds": "+250",
+                    "odds": "+255",
                     "link": {
                       "rel": [
                         "away",
@@ -3014,7 +3014,7 @@
                     "odds": "+290"
                   },
                   "close": {
-                    "odds": "+275",
+                    "odds": "+280",
                     "link": {
                       "rel": [
                         "draw",
@@ -3588,7 +3588,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 330,
+                "moneyLine": 340,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -3615,7 +3615,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "over",
@@ -3675,7 +3675,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-180",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -3703,7 +3703,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+120",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -3783,7 +3783,7 @@
                     "odds": "+290"
                   },
                   "close": {
-                    "odds": "+330",
+                    "odds": "+340",
                     "link": {
                       "rel": [
                         "draw",
@@ -5120,7 +5120,7 @@
           "details": [],
           "odds": [
             {
-              "overUnder": 4.5,
+              "overUnder": 3.5,
               "link": {
                 "language": "en-US",
                 "rel": [
@@ -5182,14 +5182,14 @@
                     "odds": "-150"
                   },
                   "close": {
-                    "line": "o4.5",
-                    "odds": "+130",
+                    "line": "o3.5",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "over",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35156553%3Foutcomes%3D0OU87591306O450_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35156553%3Foutcomes%3D0OU87591306O350_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -5198,7 +5198,7 @@
                           "gameId": 401884698,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:4.5"
+                          "betDetails": "Over:3.5"
                         }
                       }
                     }
@@ -5210,14 +5210,14 @@
                     "odds": "+105"
                   },
                   "close": {
-                    "line": "u4.5",
-                    "odds": "-175",
+                    "line": "u3.5",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "under",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35156553%3Foutcomes%3D0OU87591306U450_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35156553%3Foutcomes%3D0OU87591306U350_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -5226,7 +5226,7 @@
                           "gameId": 401884698,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:4.5"
+                          "betDetails": "Under:3.5"
                         }
                       }
                     }
@@ -5243,7 +5243,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -5301,7 +5301,7 @@
                     "odds": "-215"
                   },
                   "close": {
-                    "odds": "-230",
+                    "odds": "-225",
                     "link": {
                       "rel": [
                         "home",
@@ -5326,7 +5326,7 @@
                     "odds": "+390"
                   },
                   "close": {
-                    "odds": "+400",
+                    "odds": "+425",
                     "link": {
                       "rel": [
                         "away",
@@ -5372,7 +5372,7 @@
                   }
                 }
               },
-              "details": "B04 -230"
+              "details": "B04 -225"
             }
           ],
           "wasSuspended": false,
@@ -5925,7 +5925,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 290,
+                "moneyLine": 295,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -6012,7 +6012,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -6120,7 +6120,7 @@
                     "odds": "+275"
                   },
                   "close": {
-                    "odds": "+290",
+                    "odds": "+295",
                     "link": {
                       "rel": [
                         "draw",
