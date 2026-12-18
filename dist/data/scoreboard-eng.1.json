@@ -564,8 +564,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $101",
-              "numberAvailable": 4838,
+              "summary": "Tickets as low as $96",
+              "numberAvailable": 4832,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tottenham-hotspur-fc-tickets-tottenham-hotspur-stadium-12-26-2026--sports-soccer/production/7188725?wsUser=717"
@@ -1024,7 +1024,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 250,
+                "moneyLine": 255,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -1079,7 +1079,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "under",
@@ -1111,7 +1111,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -1194,7 +1194,7 @@
                     "odds": "+235"
                   },
                   "close": {
-                    "odds": "+225",
+                    "odds": "+230",
                     "link": {
                       "rel": [
                         "away",
@@ -1219,7 +1219,7 @@
                     "odds": "+245"
                   },
                   "close": {
-                    "odds": "+250",
+                    "odds": "+255",
                     "link": {
                       "rel": [
                         "draw",
@@ -1324,8 +1324,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $150",
-              "numberAvailable": 429,
+              "summary": "Tickets as low as $133",
+              "numberAvailable": 440,
               "links": [
                 {
                   "href": "https://www.vividseats.com/newcastle-united-fc-tickets-st-james-park-12-26-2026--sports-soccer/production/7188723?wsUser=717"
@@ -1839,7 +1839,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-170",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "under",
@@ -1871,7 +1871,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -1899,7 +1899,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-140",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -1929,7 +1929,7 @@
                     "odds": "+280"
                   },
                   "close": {
-                    "odds": "+285",
+                    "odds": "+290",
                     "link": {
                       "rel": [
                         "home",
@@ -2544,7 +2544,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 330,
+                "moneyLine": 340,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -2571,7 +2571,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-175",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "over",
@@ -2631,7 +2631,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+125",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -2659,7 +2659,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-195",
+                    "odds": "-200",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -2689,7 +2689,7 @@
                     "odds": "+475"
                   },
                   "close": {
-                    "odds": "+400",
+                    "odds": "+425",
                     "link": {
                       "rel": [
                         "home",
@@ -2714,7 +2714,7 @@
                     "odds": "-205"
                   },
                   "close": {
-                    "odds": "-175",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "away",
@@ -2739,7 +2739,7 @@
                     "odds": "+350"
                   },
                   "close": {
-                    "odds": "+330",
+                    "odds": "+340",
                     "link": {
                       "rel": [
                         "draw",
@@ -2760,7 +2760,7 @@
                   }
                 }
               },
-              "details": "LIV -175"
+              "details": "LIV -180"
             }
           ],
           "wasSuspended": false,
@@ -2845,7 +2845,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $137",
-              "numberAvailable": 1843,
+              "numberAvailable": 1860,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fulham-fc-tickets-craven-cottage-12-26-2026--sports-soccer/production/7188715?wsUser=717"
@@ -3080,7 +3080,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "WDDDL",
+              "form": "DWDDD",
               "score": "0",
               "records": [
                 {
@@ -3304,7 +3304,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 250,
+                "moneyLine": 255,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -3331,7 +3331,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "over",
@@ -3391,7 +3391,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -3419,7 +3419,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -3449,7 +3449,7 @@
                     "odds": "+265"
                   },
                   "close": {
-                    "odds": "+255",
+                    "odds": "+260",
                     "link": {
                       "rel": [
                         "home",
@@ -3499,7 +3499,7 @@
                     "odds": "+255"
                   },
                   "close": {
-                    "odds": "+250",
+                    "odds": "+255",
                     "link": {
                       "rel": [
                         "draw",
@@ -3604,8 +3604,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $257",
-              "numberAvailable": 1805,
+              "summary": "Tickets as low as $241",
+              "numberAvailable": 1471,
               "links": [
                 {
                   "href": "https://www.vividseats.com/crystal-palace-fc-tickets-selhurst-park-stadium-12-26-2026--sports-soccer/production/7188711?wsUser=717"
@@ -4364,8 +4364,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $215",
-              "numberAvailable": 37,
+              "summary": "Tickets as low as $200",
+              "numberAvailable": 34,
               "links": [
                 {
                   "href": "https://www.vividseats.com/coventry-city-fc-tickets-coventry-building-society-arena-12-26-2026--sports-soccer/production/7188709?wsUser=717"
@@ -5140,7 +5140,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $119",
-              "numberAvailable": 1485,
+              "numberAvailable": 1460,
               "links": [
                 {
                   "href": "https://www.vividseats.com/aston-villa-fc-tickets-villa-park-12-26-2026--sports-soccer/production/7188707?wsUser=717"
@@ -5614,7 +5614,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 240,
+                "moneyLine": 245,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -5641,7 +5641,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-120",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "over",
@@ -5669,7 +5669,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "under",
@@ -5701,7 +5701,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+110",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -5729,7 +5729,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-170",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -5784,7 +5784,7 @@
                     "odds": "+200"
                   },
                   "close": {
-                    "odds": "+200",
+                    "odds": "+205",
                     "link": {
                       "rel": [
                         "away",
@@ -5809,7 +5809,7 @@
                     "odds": "+240"
                   },
                   "close": {
-                    "odds": "+240",
+                    "odds": "+245",
                     "link": {
                       "rel": [
                         "draw",
@@ -5915,7 +5915,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $83",
-              "numberAvailable": 206,
+              "numberAvailable": 73,
               "links": [
                 {
                   "href": "https://www.vividseats.com/sunderland-fc-tickets-stadium-of-light-12-19-2026--sports-soccer/production/7188705?wsUser=717"
@@ -6397,7 +6397,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 240,
+                "moneyLine": 235,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -6424,7 +6424,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+100",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "over",
@@ -6452,7 +6452,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-125",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "under",
@@ -6512,7 +6512,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-170",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6542,7 +6542,7 @@
                     "odds": "+105"
                   },
                   "close": {
-                    "odds": "+130",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "home",
@@ -6592,7 +6592,7 @@
                     "odds": "+240"
                   },
                   "close": {
-                    "odds": "+240",
+                    "odds": "+235",
                     "link": {
                       "rel": [
                         "draw",
@@ -6613,7 +6613,7 @@
                   }
                 }
               },
-              "details": "SUN +130"
+              "details": "SUN +135"
             }
           ],
           "wasSuspended": false,
@@ -6697,8 +6697,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $106",
-              "numberAvailable": 181,
+              "summary": "Tickets as low as $98",
+              "numberAvailable": 20,
               "links": [
                 {
                   "href": "https://www.vividseats.com/brighton-and-hove-albion-fc-tickets-american-express-community-stadium-12-19-2026--sports-soccer/production/7188695?wsUser=717"
@@ -6766,7 +6766,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "WDDDL",
+              "form": "DWDDD",
               "score": "0",
               "records": [
                 {
@@ -7211,7 +7211,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 450,
+                "moneyLine": 475,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -7356,7 +7356,7 @@
                     "odds": "-275"
                   },
                   "close": {
-                    "odds": "-320",
+                    "odds": "-330",
                     "link": {
                       "rel": [
                         "home",
@@ -7381,7 +7381,7 @@
                     "odds": "+650"
                   },
                   "close": {
-                    "odds": "+800",
+                    "odds": "+850",
                     "link": {
                       "rel": [
                         "away",
@@ -7406,7 +7406,7 @@
                     "odds": "+400"
                   },
                   "close": {
-                    "odds": "+450",
+                    "odds": "+475",
                     "link": {
                       "rel": [
                         "draw",
@@ -7427,7 +7427,7 @@
                   }
                 }
               },
-              "details": "BHA -320"
+              "details": "BHA -330"
             }
           ],
           "wasSuspended": false,
@@ -8252,6 +8252,527 @@
       ]
     },
     {
+      "id": "401879182",
+      "uid": "s:600~l:700~e:401879182",
+      "date": "2027-01-01T20:00Z",
+      "name": "Everton at Leeds United",
+      "shortName": "EVE @ LEE",
+      "season": {
+        "year": 2026,
+        "type": 14308,
+        "slug": "2026-27-english-premier-league"
+      },
+      "competitions": [
+        {
+          "id": "401879182",
+          "uid": "s:600~l:700~e:401879182~c:401879182",
+          "date": "2027-01-01T20:00Z",
+          "startDate": "2027-01-01T20:00Z",
+          "attendance": 0,
+          "timeValid": true,
+          "recent": false,
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0'",
+            "type": {
+              "id": "1",
+              "name": "STATUS_SCHEDULED",
+              "state": "pre",
+              "completed": false,
+              "description": "Scheduled",
+              "detail": "Fri, January 1st at 3:00 PM EST",
+              "shortDetail": "Scheduled"
+            }
+          },
+          "venue": {
+            "id": "190",
+            "fullName": "Elland Road",
+            "address": {
+              "city": "Leeds",
+              "country": "England"
+            }
+          },
+          "tickets": [
+            {
+              "summary": "Tickets as low as $223",
+              "numberAvailable": 162,
+              "links": [
+                {
+                  "href": "https://www.vividseats.com/leeds-united-fc-tickets-elland-road-1-2-2027--sports-soccer/production/7188755?wsUser=717"
+                },
+                {
+                  "href": "https://www.vividseats.com/venues/elland-road-tickets.html?wsUser=717"
+                }
+              ]
+            }
+          ],
+          "format": {
+            "regulation": {
+              "periods": 2
+            }
+          },
+          "altGameNote": "English Premier League",
+          "notes": [],
+          "geoBroadcasts": [],
+          "broadcasts": [],
+          "broadcast": "",
+          "competitors": [
+            {
+              "id": "357",
+              "uid": "s:600~t:357",
+              "type": "team",
+              "order": 0,
+              "homeAway": "home",
+              "winner": false,
+              "form": "DWLWW",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "6-6-3",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "357",
+                "uid": "s:600~t:357",
+                "abbreviation": "LEE",
+                "displayName": "Leeds United",
+                "shortDisplayName": "Leeds",
+                "name": "Leeds United",
+                "location": "Leeds United",
+                "color": "ffffff",
+                "alternateColor": "FFCD00",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/357/leeds-united",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/357/leeds-united",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:357&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/357/leeds-united",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:357&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/357/leeds-united",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:357&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "190"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "value": 7.0,
+                      "athlete": {
+                        "id": "197717",
+                        "displayName": "Dominic Calvert-Lewin",
+                        "shortName": "D. Calvert-Lewin",
+                        "fullName": "Dominic Calvert-Lewin",
+                        "jersey": "9",
+                        "active": true,
+                        "team": {
+                          "id": "357"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/197717/dominic-calvert-lewin",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "357"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "value": 7.0,
+                      "athlete": {
+                        "id": "197717",
+                        "displayName": "Dominic Calvert-Lewin",
+                        "shortName": "D. Calvert-Lewin",
+                        "fullName": "Dominic Calvert-Lewin",
+                        "jersey": "9",
+                        "active": true,
+                        "team": {
+                          "id": "357"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/197717/dominic-calvert-lewin",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "357"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "368",
+              "uid": "s:600~t:368",
+              "type": "team",
+              "order": 1,
+              "homeAway": "away",
+              "winner": false,
+              "form": "WLDLD",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "4-6-5",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "368",
+                "uid": "s:600~t:368",
+                "abbreviation": "EVE",
+                "displayName": "Everton",
+                "shortDisplayName": "Everton",
+                "name": "Everton",
+                "location": "Everton",
+                "color": "0606fa",
+                "alternateColor": "ffffff",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/368/everton",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/368/everton",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/368/everton",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/368/everton",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "10318"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "value": 7.0,
+                      "athlete": {
+                        "id": "301166",
+                        "displayName": "Thierno Barry",
+                        "shortName": "T. Barry",
+                        "fullName": "Thierno Barry",
+                        "jersey": "11",
+                        "active": true,
+                        "team": {
+                          "id": "368"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/301166/thierno-barry",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "368"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "value": 7.0,
+                      "athlete": {
+                        "id": "301166",
+                        "displayName": "Thierno Barry",
+                        "shortName": "T. Barry",
+                        "fullName": "Thierno Barry",
+                        "jersey": "11",
+                        "active": true,
+                        "team": {
+                          "id": "368"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/301166/thierno-barry",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "368"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "details": [],
+          "odds": [
+            null
+          ],
+          "wasSuspended": false,
+          "playByPlayAvailable": true,
+          "playByPlayAthletes": true
+        }
+      ],
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Fri, January 1st at 3:00 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "venue": {
+        "displayName": "Elland Road"
+      },
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "summary",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/match/_/gameId/401879182/everton-leeds-united",
+          "text": "Summary",
+          "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        }
+      ]
+    },
+    {
       "id": "401879186",
       "uid": "s:600~l:700~e:401879186",
       "date": "2026-12-29T19:30Z",
@@ -8294,8 +8815,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $96",
-              "numberAvailable": 4704,
+              "summary": "Tickets as low as $92",
+              "numberAvailable": 4820,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tottenham-hotspur-fc-tickets-tottenham-hotspur-stadium-12-30-2026--sports-soccer/production/7188745?wsUser=717"
@@ -8530,7 +9051,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "WDDDL",
+              "form": "DWDDD",
               "score": "0",
               "records": [
                 {
@@ -8815,8 +9336,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $143",
-              "numberAvailable": 421,
+              "summary": "Tickets as low as $136",
+              "numberAvailable": 422,
               "links": [
                 {
                   "href": "https://www.vividseats.com/newcastle-united-fc-tickets-st-james-park-12-30-2026--sports-soccer/production/7188743?wsUser=717"
@@ -9337,7 +9858,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $129",
-              "numberAvailable": 5823,
+              "numberAvailable": 6195,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-united-fc-tickets-old-trafford-football-ground-12-30-2026--sports-soccer/production/7188741?wsUser=717"
@@ -9857,8 +10378,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $177",
-              "numberAvailable": 87,
+              "summary": "Tickets as low as $175",
+              "numberAvailable": 91,
               "links": [
                 {
                   "href": "https://www.vividseats.com/ipswich-town-fc-tickets-portman-road-stadium-12-30-2026--sports-soccer/production/7188739?wsUser=717"
@@ -10899,8 +11420,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $230",
-              "numberAvailable": 1837,
+              "summary": "Tickets as low as $227",
+              "numberAvailable": 1414,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fulham-fc-tickets-craven-cottage-12-30-2026--sports-soccer/production/7188735?wsUser=717"
@@ -11420,8 +11941,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $134",
-              "numberAvailable": 814,
+              "summary": "Tickets as low as $137",
+              "numberAvailable": 828,
               "links": [
                 {
                   "href": "https://www.vividseats.com/everton-fc-tickets-goodison-park-12-30-2026--sports-soccer/production/7188733?wsUser=717"
@@ -11450,7 +11971,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "LDLDL",
+              "form": "WLDLD",
               "score": "0",
               "records": [
                 {
@@ -11941,8 +12462,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $138",
-              "numberAvailable": 1687,
+              "summary": "Tickets as low as $139",
+              "numberAvailable": 1695,
               "links": [
                 {
                   "href": "https://www.vividseats.com/crystal-palace-fc-tickets-selhurst-park-stadium-12-30-2026--sports-soccer/production/7188731?wsUser=717"
@@ -12463,7 +12984,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $214",
-              "numberAvailable": 1421,
+              "numberAvailable": 1426,
               "links": [
                 {
                   "href": "https://www.vividseats.com/aston-villa-fc-tickets-villa-park-12-30-2026--sports-soccer/production/7188727?wsUser=717"
@@ -12983,8 +13504,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $122",
-              "numberAvailable": 5935,
+              "summary": "Tickets as low as $109",
+              "numberAvailable": 5930,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-united-fc-tickets-old-trafford-football-ground-12-26-2026--sports-soccer/production/7188721?wsUser=717"
@@ -13743,8 +14264,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $118",
-              "numberAvailable": 85,
+              "summary": "Tickets as low as $121",
+              "numberAvailable": 88,
               "links": [
                 {
                   "href": "https://www.vividseats.com/ipswich-town-fc-tickets-portman-road-stadium-12-26-2026--sports-soccer/production/7188719?wsUser=717"
@@ -14203,7 +14724,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 290,
+                "moneyLine": 300,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -14230,7 +14751,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-165",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "over",
@@ -14258,7 +14779,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+120",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "under",
@@ -14290,7 +14811,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -14318,7 +14839,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-135",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -14348,7 +14869,7 @@
                     "odds": "+285"
                   },
                   "close": {
-                    "odds": "+280",
+                    "odds": "+295",
                     "link": {
                       "rel": [
                         "home",
@@ -14398,7 +14919,7 @@
                     "odds": "+295"
                   },
                   "close": {
-                    "odds": "+290",
+                    "odds": "+300",
                     "link": {
                       "rel": [
                         "draw",
@@ -14503,7 +15024,7 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $111",
+              "summary": "Tickets as low as $117",
               "numberAvailable": 823,
               "links": [
                 {
@@ -14533,7 +15054,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "LDLDL",
+              "form": "WLDLD",
               "score": "0",
               "records": [
                 {
@@ -14963,7 +15484,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 240,
+                "moneyLine": 245,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -15078,7 +15599,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-120",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -15108,7 +15629,7 @@
                     "odds": "-105"
                   },
                   "close": {
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "home",
@@ -15158,7 +15679,7 @@
                     "odds": "+235"
                   },
                   "close": {
-                    "odds": "+240",
+                    "odds": "+245",
                     "link": {
                       "rel": [
                         "draw",
@@ -15179,7 +15700,7 @@
                   }
                 }
               },
-              "details": "EVE -115"
+              "details": "EVE -110"
             }
           ],
           "wasSuspended": false,
@@ -15522,7 +16043,7 @@
               "order": 1,
               "homeAway": "away",
               "winner": false,
-              "form": "LDLDL",
+              "form": "WLDLD",
               "score": "0",
               "records": [
                 {
@@ -15773,7 +16294,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "over",
@@ -15801,7 +16322,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "under",
@@ -15833,7 +16354,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -15861,7 +16382,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-145",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -15891,7 +16412,7 @@
                     "odds": "+100"
                   },
                   "close": {
-                    "odds": "+115",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "home",
@@ -15916,7 +16437,7 @@
                     "odds": "+270"
                   },
                   "close": {
-                    "odds": "+250",
+                    "odds": "+260",
                     "link": {
                       "rel": [
                         "away",
@@ -15962,7 +16483,7 @@
                   }
                 }
               },
-              "details": "NFO +115"
+              "details": "NFO +110"
             }
           ],
           "wasSuspended": false,
@@ -16046,8 +16567,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $74",
-              "numberAvailable": 831,
+              "summary": "Tickets as low as $57",
+              "numberAvailable": 601,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-city-fc-tickets-etihad-stadium-12-19-2026--sports-soccer/production/7188399?wsUser=717"
@@ -16529,7 +17050,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 550,
+                "moneyLine": 600,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -16556,7 +17077,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "over",
@@ -16584,7 +17105,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-125",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "under",
@@ -16616,7 +17137,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-155",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -16644,7 +17165,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "+110",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -16674,7 +17195,7 @@
                     "odds": "-525"
                   },
                   "close": {
-                    "odds": "-400",
+                    "odds": "-450",
                     "link": {
                       "rel": [
                         "home",
@@ -16699,7 +17220,7 @@
                     "odds": "+1000"
                   },
                   "close": {
-                    "odds": "+900",
+                    "odds": "+1000",
                     "link": {
                       "rel": [
                         "away",
@@ -16724,7 +17245,7 @@
                     "odds": "+650"
                   },
                   "close": {
-                    "odds": "+550",
+                    "odds": "+600",
                     "link": {
                       "rel": [
                         "draw",
@@ -16745,7 +17266,7 @@
                   }
                 }
               },
-              "details": "MNC -400"
+              "details": "MNC -450"
             }
           ],
           "wasSuspended": false,
@@ -16829,8 +17350,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $250",
-              "numberAvailable": 716,
+              "summary": "Tickets as low as $216",
+              "numberAvailable": 577,
               "links": [
                 {
                   "href": "https://www.vividseats.com/liverpool-fc-tickets-anfield-stadium-12-19-2026--sports-soccer/production/7188701?wsUser=717"
@@ -17328,7 +17849,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 295,
+                "moneyLine": 285,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -17355,7 +17876,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-160",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "over",
@@ -17383,7 +17904,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+130",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "under",
@@ -17473,7 +17994,7 @@
                     "odds": "-130"
                   },
                   "close": {
-                    "odds": "-120",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "home",
@@ -17523,7 +18044,7 @@
                     "odds": "+300"
                   },
                   "close": {
-                    "odds": "+295",
+                    "odds": "+285",
                     "link": {
                       "rel": [
                         "draw",
@@ -17544,7 +18065,7 @@
                   }
                 }
               },
-              "details": "LIV -120"
+              "details": "LIV -115"
             }
           ],
           "wasSuspended": false,
@@ -18427,8 +18948,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $167",
-              "numberAvailable": 2907,
+              "summary": "Tickets as low as $201",
+              "numberAvailable": 2535,
               "links": [
                 {
                   "href": "https://www.vividseats.com/chelsea-fc-tickets-stamford-bridge-12-19-2026--sports-soccer/production/7188697?wsUser=717"
@@ -18941,7 +19462,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 280,
+                "moneyLine": 285,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -18968,7 +19489,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+135",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "over",
@@ -18996,7 +19517,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-175",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "under",
@@ -19028,7 +19549,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -19111,7 +19632,7 @@
                     "odds": "+250"
                   },
                   "close": {
-                    "odds": "+240",
+                    "odds": "+245",
                     "link": {
                       "rel": [
                         "away",
@@ -19136,7 +19657,7 @@
                     "odds": "+275"
                   },
                   "close": {
-                    "odds": "+280",
+                    "odds": "+285",
                     "link": {
                       "rel": [
                         "draw",
@@ -19241,8 +19762,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $249",
-              "numberAvailable": 49,
+              "summary": "Tickets as low as $221",
+              "numberAvailable": 20,
               "links": [
                 {
                   "href": "https://www.vividseats.com/brentford-fc-tickets-gtech-community-stadium-12-19-2026--sports-soccer/production/7188693?wsUser=717"
@@ -19782,7 +20303,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-165",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "over",
@@ -19810,7 +20331,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+130",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "under",
@@ -20055,8 +20576,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $263",
-              "numberAvailable": 10463,
+              "summary": "Tickets as low as $255",
+              "numberAvailable": 5221,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arsenal-fc-tickets-emirates-stadium-12-19-2026--sports-soccer/production/7188359?wsUser=717"
