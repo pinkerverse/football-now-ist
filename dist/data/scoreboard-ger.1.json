@@ -6709,7 +6709,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 475,
+                "moneyLine": 450,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -6736,7 +6736,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-140",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "over",
@@ -6764,7 +6764,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "+110",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "under",
@@ -6854,7 +6854,7 @@
                     "odds": "-600"
                   },
                   "close": {
-                    "odds": "-320",
+                    "odds": "-310",
                     "link": {
                       "rel": [
                         "home",
@@ -6904,7 +6904,7 @@
                     "odds": "+650"
                   },
                   "close": {
-                    "odds": "+475",
+                    "odds": "+450",
                     "link": {
                       "rel": [
                         "draw",
@@ -6925,7 +6925,7 @@
                   }
                 }
               },
-              "details": "MUN -320"
+              "details": "MUN -310"
             }
           ],
           "wasSuspended": false,
