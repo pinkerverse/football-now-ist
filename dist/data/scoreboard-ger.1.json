@@ -19,7 +19,7 @@
           "startDate": "2026-12-19T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",
@@ -2437,7 +2437,7 @@
           "startDate": "2026-12-19T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+3'",
@@ -3254,7 +3254,7 @@
           "startDate": "2026-12-19T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",
@@ -4922,7 +4922,7 @@
           "startDate": "2026-12-19T14:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+7'",
@@ -5805,7 +5805,7 @@
           "uid": "s:600~l:720~e:401884699~c:401884699",
           "date": "2026-12-19T17:30Z",
           "startDate": "2026-12-19T17:30Z",
-          "attendance": 0,
+          "attendance": 47800,
           "timeValid": true,
           "recent": true,
           "status": {
@@ -6011,7 +6011,7 @@
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "65"
+                  "displayValue": "65.3"
                 },
                 {
                   "name": "shotAssists",
@@ -6182,7 +6182,7 @@
                 {
                   "name": "possessionPct",
                   "abbreviation": "PP",
-                  "displayValue": "35"
+                  "displayValue": "34.7"
                 },
                 {
                   "name": "shotAssists",
