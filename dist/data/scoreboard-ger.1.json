@@ -5243,7 +5243,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -5301,7 +5301,7 @@
                     "odds": "-215"
                   },
                   "close": {
-                    "odds": "-240",
+                    "odds": "-250",
                     "link": {
                       "rel": [
                         "home",
@@ -5372,7 +5372,7 @@
                   }
                 }
               },
-              "details": "B04 -240"
+              "details": "B04 -250"
             }
           ],
           "wasSuspended": false,
@@ -6378,7 +6378,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "1935"
+                  "id": "12005"
                 }
               },
               "statistics": [
@@ -6691,6 +6691,13 @@
               ]
             }
           ],
+          "headlines": [
+            {
+              "description": "Bayern Munich returned to winning ways and moved to within a point of the Bundesliga summit thanks to a 2-0 win at home to Werder Bremen.",
+              "type": "Recap",
+              "shortLinkText": "Díaz helps Bayern get back on track with win over Bremen"
+            }
+          ],
           "odds": [
             null
           ],
@@ -6727,6 +6734,20 @@
           "href": "https://www.espn.com/soccer/match/_/gameId/401884700/werder-bremen-bayern-munich",
           "text": "Summary",
           "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "recap",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/report/_/gameId/401884700",
+          "text": "Report",
+          "shortText": "Report",
           "isExternal": false,
           "isPremium": false,
           "isHidden": false

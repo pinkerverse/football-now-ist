@@ -3736,7 +3736,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-120",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -3764,7 +3764,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-115",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -3794,7 +3794,7 @@
                     "odds": "-140"
                   },
                   "close": {
-                    "odds": "-115",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "home",
@@ -3819,7 +3819,7 @@
                     "odds": "+300"
                   },
                   "close": {
-                    "odds": "+280",
+                    "odds": "+310",
                     "link": {
                       "rel": [
                         "away",
@@ -3865,7 +3865,7 @@
                   }
                 }
               },
-              "details": "SAS -115"
+              "details": "SAS -125"
             }
           ],
           "wasSuspended": false,

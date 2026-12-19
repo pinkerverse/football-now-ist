@@ -661,7 +661,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-150",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -1451,7 +1451,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+120",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -1479,7 +1479,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-165",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -4028,8 +4028,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $246",
-              "numberAvailable": 174,
+              "summary": "Tickets as low as $218",
+              "numberAvailable": 161,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fc-barcelona-tickets-spotify-camp-nou-12-20-2026--sports-soccer/production/7236236?wsUser=717"
