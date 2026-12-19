@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="Live football fixtures, scores, tables and India streaming guides in IST.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Football Now">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/icon-180.png">
+  <link rel="preconnect" href="https://site.api.espn.com">
+  <link rel="preconnect" href="https://site.web.api.espn.com">
+  <title>Football Now · IST</title>
+  <link rel="stylesheet" href="./styles.css?v=15">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Football Now home">
+        <span class="brand-ball" aria-hidden="true">●</span>
+        <span>FOOTBALL<br><strong>NOW</strong></span>
+      </a>
+      <div class="top-actions">
+        <span class="timezone-pill">IST · UTC+5:30</span>
+        <span class="refresh-pill" id="refreshStatus" aria-label="Next score update in five minutes" title="Live scores check every minute; other fixtures every five minutes">
+          <span class="refresh-dot" aria-hidden="true"></span>
+          <span id="refreshCountdown">NEXT 05:00</span>
+        </span>
+        <button class="icon-button" id="refreshButton" aria-label="Refresh live data" title="Refresh">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.34 5.66M20 4v7h-7"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow" id="todayLabel">YOUR MATCH CENTRE</p>
+          <h1>Every kick.<br><em>On your time.</em></h1>
+          <p class="hero-copy">Fixtures, scores and where to stream in India — always shown in Indian Standard Time.</p>
+        </div>
+        <button class="live-orbit" id="liveButton" type="button" aria-label="Show all live matches" aria-haspopup="dialog" aria-expanded="false">
+          <div class="orbit-ball"><span></span></div>
+          <span class="orbit-label" id="liveCount">LIVE<br>0</span>
+        </button>
+      </section>
+
+      <nav class="section-tabs" aria-label="Main sections">
+        <button class="section-tab active" data-view="matches">Matches</button>
+        <button class="section-tab" data-view="tables">Tables</button>
+        <button class="section-tab" data-view="watch">Where to watch</button>
+      </nav>
+
+      <section id="matchesView" class="view active" aria-label="Matches">
+        <div class="date-strip-wrap">
+          <button class="date-nav" id="datePrev" aria-label="Earlier dates">‹</button>
+          <div class="date-strip" id="dateStrip" role="tablist" aria-label="Select match date"></div>
+          <button class="date-nav" id="dateNext" aria-label="Later dates">›</button>
+        </div>
+
+        <div class="filters-row">
+          <div class="league-filters" id="leagueFilters" aria-label="Filter by competition"></div>
+          <button class="favorites-toggle" id="favoritesToggle" aria-pressed="false">
+            <span>★</span> My teams
+          </button>
+          <button class="favorites-toggle" id="manageTeams" type="button" aria-haspopup="dialog">Manage teams</button>
+        </div>
+
+        <div class="status-line">
+          <span id="matchSummary">Loading fixtures…</span>
+          <span id="lastUpdated"></span>
+        </div>
+        <div id="matchesList" class="matches-list" aria-live="polite">
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+      </section>
+
+      <section id="tablesView" class="view" aria-label="League tables">
+        <div class="table-controls">
+          <label for="tableLeague">League table</label>
+          <select id="tableLeague">
+            <option value="eng.1">Premier League</option>
+            <option value="esp.1">La Liga</option>
+            <option value="ger.1">Bundesliga</option>
+            <option value="ita.1">Serie A</option>
+            <option value="fra.1">Ligue 1</option>
+          </select>
+        </div>
+        <div class="table-card">
+          <div class="table-title-row">
+            <div>
+              <p class="eyebrow" id="seasonLabel">CURRENT SEASON</p>
+              <h2 id="standingsTitle">Premier League</h2>
+            </div>
+            <span class="data-badge">LIVE TABLE</span>
+          </div>
+          <div id="standingsContainer" class="standings-wrap">
+            <div class="table-loader">Choose a league to load the table.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="watchView" class="view" aria-label="Where to watch football in India">
+        <div class="watch-heading">
+          <p class="eyebrow">INDIA STREAMING GUIDE</p>
+          <h2>Your football subscriptions,<br>finally in one place.</h2>
+          <p>Tap a provider to open it. Rights are checked for the 2026/27 season.</p>
+        </div>
+        <div id="watchGrid" class="watch-grid"></div>
+        <p class="rights-note">Broadcast selections can vary by fixture. Always check the match card and provider schedule before kickoff.</p>
+      </section>
+    </main>
+
+    <footer>
+      <span>Live match data by ESPN</span>
+      <span>Built for IST · India</span>
+    </footer>
+  </div>
+
+  <div class="live-panel" id="livePanel" role="dialog" aria-modal="true" aria-labelledby="livePanelTitle" hidden>
+    <button class="live-panel-backdrop" type="button" data-live-close aria-label="Close live matches"></button>
+    <section class="live-sheet">
+      <header class="live-sheet-header">
+        <div>
+          <p class="eyebrow">ALL COMPETITIONS</p>
+          <h2 id="livePanelTitle">Live right now</h2>
+        </div>
+        <button class="live-close" id="liveClose" type="button" aria-label="Close live matches">×</button>
+      </header>
+      <div class="live-panel-list" id="livePanelList" aria-live="polite"></div>
+    </section>
+  </div>
+
+  <button id="installButton" class="install-button" hidden>
+    <span class="install-icon">＋</span>
+    <span><strong>Install Football Now</strong><small>Add to your home screen</small></span>
+  </button>
+
+  <dialog id="teamPicker" aria-labelledby="teamPickerTitle">
+    <form method="dialog"><button class="favorites-toggle" type="submit">Done</button></form>
+    <h2 id="teamPickerTitle">My teams</h2>
+    <label for="teamSearch">Find a team</label>
+    <input id="teamSearch" type="search" placeholder="Search teams" autofocus>
+    <p id="teamDirectoryStatus" role="status"></p>
+    <ul id="teamChoices"></ul>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js?v=15" defer></script>
+</body>
+</html>
