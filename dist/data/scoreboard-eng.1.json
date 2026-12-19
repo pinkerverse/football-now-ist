@@ -7994,7 +7994,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 400,
+                "moneyLine": 390,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -8139,7 +8139,7 @@
                     "odds": "-205"
                   },
                   "close": {
-                    "odds": "-250",
+                    "odds": "-245",
                     "link": {
                       "rel": [
                         "home",
@@ -8189,7 +8189,7 @@
                     "odds": "+330"
                   },
                   "close": {
-                    "odds": "+400",
+                    "odds": "+390",
                     "link": {
                       "rel": [
                         "draw",
@@ -8210,7 +8210,7 @@
                   }
                 }
               },
-              "details": "BOU -250"
+              "details": "BOU -245"
             }
           ],
           "wasSuspended": false,
@@ -16567,8 +16567,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $90",
-              "numberAvailable": 441,
+              "summary": "Tickets as low as $82",
+              "numberAvailable": 402,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-city-fc-tickets-etihad-stadium-12-19-2026--sports-soccer/production/7188399?wsUser=717"
@@ -17050,7 +17050,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 600,
+                "moneyLine": 650,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -17195,7 +17195,7 @@
                     "odds": "-525"
                   },
                   "close": {
-                    "odds": "-475",
+                    "odds": "-500",
                     "link": {
                       "rel": [
                         "home",
@@ -17245,7 +17245,7 @@
                     "odds": "+650"
                   },
                   "close": {
-                    "odds": "+600",
+                    "odds": "+650",
                     "link": {
                       "rel": [
                         "draw",
@@ -17266,7 +17266,7 @@
                   }
                 }
               },
-              "details": "MNC -475"
+              "details": "MNC -500"
             }
           ],
           "wasSuspended": false,
@@ -17350,8 +17350,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $216",
-              "numberAvailable": 273,
+              "summary": "Tickets as low as $159",
+              "numberAvailable": 276,
               "links": [
                 {
                   "href": "https://www.vividseats.com/liverpool-fc-tickets-anfield-stadium-12-19-2026--sports-soccer/production/7188701?wsUser=717"
@@ -19738,7 +19738,7 @@
           "startDate": "2026-12-19T12:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
             "clock": 0.0,
             "displayClock": "0'",
@@ -19946,7 +19946,53 @@
                   "id": "9658"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -20152,7 +20198,53 @@
                   "id": "152"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -20303,7 +20395,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-165",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "over",
@@ -20331,7 +20423,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+135",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "under",
@@ -20363,7 +20455,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "homeSpread",

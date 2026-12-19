@@ -546,7 +546,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 235,
+                "moneyLine": 230,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -633,7 +633,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -661,7 +661,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-145",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -691,7 +691,7 @@
                     "odds": "+115"
                   },
                   "close": {
-                    "odds": "+115",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "home",
@@ -716,7 +716,7 @@
                     "odds": "+235"
                   },
                   "close": {
-                    "odds": "+250",
+                    "odds": "+245",
                     "link": {
                       "rel": [
                         "away",
@@ -741,7 +741,7 @@
                     "odds": "+230"
                   },
                   "close": {
-                    "odds": "+235",
+                    "odds": "+230",
                     "link": {
                       "rel": [
                         "draw",
@@ -762,7 +762,7 @@
                   }
                 }
               },
-              "details": "VAL +115"
+              "details": "VAL +120"
             }
           ],
           "wasSuspended": false,
@@ -1364,7 +1364,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 390,
+                "moneyLine": 400,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -1391,7 +1391,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "over",
@@ -1451,7 +1451,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+120",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -1479,7 +1479,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-170",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -1509,7 +1509,7 @@
                     "odds": "-210"
                   },
                   "close": {
-                    "odds": "-195",
+                    "odds": "-225",
                     "link": {
                       "rel": [
                         "home",
@@ -1534,7 +1534,7 @@
                     "odds": "+475"
                   },
                   "close": {
-                    "odds": "+450",
+                    "odds": "+550",
                     "link": {
                       "rel": [
                         "away",
@@ -1559,7 +1559,7 @@
                     "odds": "+360"
                   },
                   "close": {
-                    "odds": "+390",
+                    "odds": "+400",
                     "link": {
                       "rel": [
                         "draw",
@@ -1580,7 +1580,7 @@
                   }
                 }
               },
-              "details": "SEV -195"
+              "details": "SEV -225"
             }
           ],
           "wasSuspended": false,
@@ -2984,7 +2984,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-165",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "over",
@@ -3012,7 +3012,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+135",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "under",
@@ -3044,7 +3044,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-150",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -3072,7 +3072,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -3102,7 +3102,7 @@
                     "odds": "+170"
                   },
                   "close": {
-                    "odds": "+215",
+                    "odds": "+225",
                     "link": {
                       "rel": [
                         "home",
@@ -3127,7 +3127,7 @@
                     "odds": "+135"
                   },
                   "close": {
-                    "odds": "+120",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "away",
@@ -3173,7 +3173,7 @@
                   }
                 }
               },
-              "details": "VIL +120"
+              "details": "VIL +115"
             }
           ],
           "wasSuspended": false,
@@ -4028,8 +4028,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $268",
-              "numberAvailable": 160,
+              "summary": "Tickets as low as $305",
+              "numberAvailable": 78,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fc-barcelona-tickets-spotify-camp-nou-12-20-2026--sports-soccer/production/7236236?wsUser=717"
@@ -4646,7 +4646,7 @@
                   },
                   "close": {
                     "line": "+2.5",
-                    "odds": "-125",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -4701,7 +4701,7 @@
                     "odds": "+1300"
                   },
                   "close": {
-                    "odds": "+1300",
+                    "odds": "+1200",
                     "link": {
                       "rel": [
                         "away",
