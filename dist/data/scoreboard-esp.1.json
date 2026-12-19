@@ -1364,7 +1364,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 380,
+                "moneyLine": 390,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -1391,7 +1391,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+110",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "over",
@@ -1419,7 +1419,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-135",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "under",
@@ -1451,7 +1451,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+115",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -1479,7 +1479,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-160",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -1509,7 +1509,7 @@
                     "odds": "-210"
                   },
                   "close": {
-                    "odds": "-190",
+                    "odds": "-195",
                     "link": {
                       "rel": [
                         "home",
@@ -1559,7 +1559,7 @@
                     "odds": "+360"
                   },
                   "close": {
-                    "odds": "+380",
+                    "odds": "+390",
                     "link": {
                       "rel": [
                         "draw",
@@ -1580,7 +1580,7 @@
                   }
                 }
               },
-              "details": "SEV -190"
+              "details": "SEV -195"
             }
           ],
           "wasSuspended": false,
@@ -2957,7 +2957,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 260,
+                "moneyLine": 270,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -2984,7 +2984,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-140",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "over",
@@ -3012,7 +3012,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+110",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "under",
@@ -3072,7 +3072,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+110",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -3152,7 +3152,7 @@
                     "odds": "+260"
                   },
                   "close": {
-                    "odds": "+260",
+                    "odds": "+270",
                     "link": {
                       "rel": [
                         "draw",
@@ -4028,8 +4028,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $218",
-              "numberAvailable": 161,
+              "summary": "Tickets as low as $268",
+              "numberAvailable": 160,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fc-barcelona-tickets-spotify-camp-nou-12-20-2026--sports-soccer/production/7236236?wsUser=717"
@@ -4531,7 +4531,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 950,
+                "moneyLine": 850,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -4558,7 +4558,7 @@
                   },
                   "close": {
                     "line": "o4.5",
-                    "odds": "-110",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "over",
@@ -4586,7 +4586,7 @@
                   },
                   "close": {
                     "line": "u4.5",
-                    "odds": "-110",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "under",
@@ -4618,7 +4618,7 @@
                   },
                   "close": {
                     "line": "-2.5",
-                    "odds": "-130",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -4646,7 +4646,7 @@
                   },
                   "close": {
                     "line": "+2.5",
-                    "odds": "-105",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -4676,7 +4676,7 @@
                     "odds": "-900"
                   },
                   "close": {
-                    "odds": "-800",
+                    "odds": "-650",
                     "link": {
                       "rel": [
                         "home",
@@ -4701,7 +4701,7 @@
                     "odds": "+1300"
                   },
                   "close": {
-                    "odds": "+1500",
+                    "odds": "+1300",
                     "link": {
                       "rel": [
                         "away",
@@ -4726,7 +4726,7 @@
                     "odds": "+900"
                   },
                   "close": {
-                    "odds": "+950",
+                    "odds": "+850",
                     "link": {
                       "rel": [
                         "draw",
@@ -4747,7 +4747,7 @@
                   }
                 }
               },
-              "details": "BAR -800"
+              "details": "BAR -650"
             }
           ],
           "wasSuspended": false,
