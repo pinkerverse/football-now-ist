@@ -6950,8 +6950,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $175",
-              "numberAvailable": 61,
+              "summary": "Tickets as low as $181",
+              "numberAvailable": 50,
               "links": [
                 {
                   "href": "https://www.vividseats.com/sunderland-fc-tickets-stadium-of-light-12-19-2026--sports-soccer/production/7188705?wsUser=717"
@@ -7433,7 +7433,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 235,
+                "moneyLine": 225,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -7520,7 +7520,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+125",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -7548,7 +7548,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-175",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -7578,7 +7578,7 @@
                     "odds": "+105"
                   },
                   "close": {
-                    "odds": "+140",
+                    "odds": "+145",
                     "link": {
                       "rel": [
                         "home",
@@ -7603,7 +7603,7 @@
                     "odds": "+245"
                   },
                   "close": {
-                    "odds": "+205",
+                    "odds": "+200",
                     "link": {
                       "rel": [
                         "away",
@@ -7628,7 +7628,7 @@
                     "odds": "+240"
                   },
                   "close": {
-                    "odds": "+235",
+                    "odds": "+225",
                     "link": {
                       "rel": [
                         "draw",
@@ -7649,7 +7649,7 @@
                   }
                 }
               },
-              "details": "SUN +140"
+              "details": "SUN +145"
             }
           ],
           "wasSuspended": false,
@@ -8247,7 +8247,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 450,
+                "moneyLine": 475,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -8274,7 +8274,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+140",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "over",
@@ -8302,7 +8302,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-175",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "under",
@@ -8334,7 +8334,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-120",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -8362,7 +8362,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -8392,7 +8392,7 @@
                     "odds": "-275"
                   },
                   "close": {
-                    "odds": "-310",
+                    "odds": "-330",
                     "link": {
                       "rel": [
                         "home",
@@ -8417,7 +8417,7 @@
                     "odds": "+650"
                   },
                   "close": {
-                    "odds": "+800",
+                    "odds": "+850",
                     "link": {
                       "rel": [
                         "away",
@@ -8442,7 +8442,7 @@
                     "odds": "+400"
                   },
                   "close": {
-                    "odds": "+450",
+                    "odds": "+475",
                     "link": {
                       "rel": [
                         "draw",
@@ -8463,7 +8463,7 @@
                   }
                 }
               },
-              "details": "BHA -310"
+              "details": "BHA -330"
             }
           ],
           "wasSuspended": false,
@@ -19802,7 +19802,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 230,
+                "moneyLine": 225,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -19889,7 +19889,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+105",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -19917,7 +19917,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-150",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -19947,7 +19947,7 @@
                     "odds": "+100"
                   },
                   "close": {
-                    "odds": "+120",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "home",
@@ -19972,7 +19972,7 @@
                     "odds": "+270"
                   },
                   "close": {
-                    "odds": "+250",
+                    "odds": "+235",
                     "link": {
                       "rel": [
                         "away",
@@ -19997,7 +19997,7 @@
                     "odds": "+230"
                   },
                   "close": {
-                    "odds": "+230",
+                    "odds": "+225",
                     "link": {
                       "rel": [
                         "draw",
@@ -20018,7 +20018,7 @@
                   }
                 }
               },
-              "details": "NFO +120"
+              "details": "NFO +125"
             }
           ],
           "wasSuspended": false,
@@ -24687,8 +24687,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $263",
-              "numberAvailable": 3957,
+              "summary": "Tickets as low as $278",
+              "numberAvailable": 1311,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arsenal-fc-tickets-emirates-stadium-12-19-2026--sports-soccer/production/7188359?wsUser=717"
@@ -25186,7 +25186,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 450,
+                "moneyLine": 425,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -25273,7 +25273,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -25301,7 +25301,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -25356,7 +25356,7 @@
                     "odds": "+500"
                   },
                   "close": {
-                    "odds": "+600",
+                    "odds": "+650",
                     "link": {
                       "rel": [
                         "away",
@@ -25381,7 +25381,7 @@
                     "odds": "+360"
                   },
                   "close": {
-                    "odds": "+450",
+                    "odds": "+425",
                     "link": {
                       "rel": [
                         "draw",
