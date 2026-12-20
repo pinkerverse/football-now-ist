@@ -4733,7 +4733,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -4791,7 +4791,7 @@
                     "odds": "+105"
                   },
                   "close": {
-                    "odds": "+100",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "home",
@@ -4816,7 +4816,7 @@
                     "odds": "+205"
                   },
                   "close": {
-                    "odds": "+235",
+                    "odds": "+245",
                     "link": {
                       "rel": [
                         "away",
@@ -4862,7 +4862,7 @@
                   }
                 }
               },
-              "details": "SCF +100"
+              "details": "SCF -105"
             }
           ],
           "wasSuspended": false,
@@ -5807,7 +5807,7 @@
           "startDate": "2026-12-19T17:30Z",
           "attendance": 47800,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+2'",

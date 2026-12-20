@@ -3168,7 +3168,7 @@
           "startDate": "2026-12-19T15:15Z",
           "attendance": 43723,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -5810,7 +5810,7 @@
           "startDate": "2026-12-19T17:30Z",
           "attendance": 18359,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -9239,7 +9239,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "+125",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -9267,7 +9267,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-180",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -9996,7 +9996,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-120",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "under",

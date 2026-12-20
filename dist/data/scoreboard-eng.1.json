@@ -7319,7 +7319,10 @@
                     "isPremium": false,
                     "isHidden": false
                   }
-                ]
+                ],
+                "venue": {
+                  "id": "135"
+                }
               },
               "statistics": [],
               "leaders": [
@@ -19799,7 +19802,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 240,
+                "moneyLine": 230,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -19826,7 +19829,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "over",
@@ -19854,7 +19857,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-130",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "under",
@@ -19914,7 +19917,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-145",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -19944,7 +19947,7 @@
                     "odds": "+100"
                   },
                   "close": {
-                    "odds": "+115",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "home",
@@ -19994,7 +19997,7 @@
                     "odds": "+230"
                   },
                   "close": {
-                    "odds": "+240",
+                    "odds": "+230",
                     "link": {
                       "rel": [
                         "draw",
@@ -20015,7 +20018,7 @@
                   }
                 }
               },
-              "details": "NFO +115"
+              "details": "NFO +120"
             }
           ],
           "wasSuspended": false,
@@ -20951,7 +20954,7 @@
           "startDate": "2026-12-19T17:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+7'",
@@ -21313,7 +21316,10 @@
                     "isPremium": false,
                     "isHidden": false
                   }
-                ]
+                ],
+                "venue": {
+                  "id": "7827"
+                }
               },
               "statistics": [
                 {
@@ -24682,7 +24688,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $263",
-              "numberAvailable": 4053,
+              "numberAvailable": 3957,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arsenal-fc-tickets-emirates-stadium-12-19-2026--sports-soccer/production/7188359?wsUser=717"
@@ -25068,7 +25074,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "11120"
+                  "id": "250"
                 }
               },
               "statistics": [],
@@ -25235,7 +25241,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-140",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "under",
