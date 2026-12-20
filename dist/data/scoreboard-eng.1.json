@@ -6932,7 +6932,7 @@
           "startDate": "2026-12-20T14:00Z",
           "attendance": 43559,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+7'",
@@ -7814,7 +7814,7 @@
           "startDate": "2026-12-20T14:00Z",
           "attendance": 31660,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",
@@ -19788,7 +19788,7 @@
           "startDate": "2026-12-20T14:00Z",
           "attendance": 30800,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",
@@ -20676,8 +20676,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $279",
-              "numberAvailable": 361,
+              "summary": "Tickets as low as $220",
+              "numberAvailable": 233,
               "links": [
                 {
                   "href": "https://www.vividseats.com/chelsea-fc-tickets-stamford-bridge-12-19-2026--sports-soccer/production/7188697?wsUser=717"
