@@ -20676,8 +20676,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $220",
-              "numberAvailable": 229,
+              "summary": "Tickets as low as $299",
+              "numberAvailable": 110,
               "links": [
                 {
                   "href": "https://www.vividseats.com/chelsea-fc-tickets-stamford-bridge-12-19-2026--sports-soccer/production/7188697?wsUser=717"
@@ -21190,7 +21190,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 290,
+                "moneyLine": 275,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -21217,7 +21217,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+125",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "over",
@@ -21245,7 +21245,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-155",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "under",
@@ -21277,7 +21277,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+100",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -21360,7 +21360,7 @@
                     "odds": "+250"
                   },
                   "close": {
-                    "odds": "+230",
+                    "odds": "+240",
                     "link": {
                       "rel": [
                         "away",
@@ -21385,7 +21385,7 @@
                     "odds": "+275"
                   },
                   "close": {
-                    "odds": "+290",
+                    "odds": "+275",
                     "link": {
                       "rel": [
                         "draw",
