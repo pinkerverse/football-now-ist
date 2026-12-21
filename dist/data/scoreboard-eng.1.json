@@ -20677,7 +20677,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $220",
-              "numberAvailable": 233,
+              "numberAvailable": 229,
               "links": [
                 {
                   "href": "https://www.vividseats.com/chelsea-fc-tickets-stamford-bridge-12-19-2026--sports-soccer/production/7188697?wsUser=717"
@@ -21217,7 +21217,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+130",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "over",
@@ -21245,7 +21245,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-160",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "under",
@@ -21466,7 +21466,7 @@
           "startDate": "2026-12-20T16:30Z",
           "attendance": 60259,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",
