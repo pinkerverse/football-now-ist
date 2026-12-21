@@ -43,8 +43,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $111",
-              "numberAvailable": 23,
+              "summary": "Tickets as low as $142",
+              "numberAvailable": 21,
               "links": [
                 {
                   "href": "https://www.vividseats.com/rc-lens-tickets-stade-bollaert-delelis-1-2-2027--sports-soccer/production/7184264?wsUser=717"
@@ -73,7 +73,7 @@
               "order": 0,
               "homeAway": "home",
               "winner": false,
-              "form": "WWLWL",
+              "form": "WWWLW",
               "score": "0",
               "records": [
                 {
