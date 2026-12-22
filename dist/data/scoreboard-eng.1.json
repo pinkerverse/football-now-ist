@@ -20489,7 +20489,7 @@
           "startDate": "2026-12-21T20:00Z",
           "attendance": 39699,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+10'",
