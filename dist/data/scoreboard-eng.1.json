@@ -1,6 +1,527 @@
 {
   "events": [
     {
+      "id": "401878727",
+      "uid": "s:600~l:700~e:401878727",
+      "date": "2027-01-05T20:15Z",
+      "name": "Liverpool at Sunderland",
+      "shortName": "LIV @ SUN",
+      "season": {
+        "year": 2026,
+        "type": 14308,
+        "slug": "2026-27-english-premier-league"
+      },
+      "competitions": [
+        {
+          "id": "401878727",
+          "uid": "s:600~l:700~e:401878727~c:401878727",
+          "date": "2027-01-05T20:15Z",
+          "startDate": "2027-01-05T20:15Z",
+          "attendance": 0,
+          "timeValid": true,
+          "recent": false,
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0'",
+            "type": {
+              "id": "1",
+              "name": "STATUS_SCHEDULED",
+              "state": "pre",
+              "completed": false,
+              "description": "Scheduled",
+              "detail": "Tue, January 5th at 3:15 PM EST",
+              "shortDetail": "Scheduled"
+            }
+          },
+          "venue": {
+            "id": "194",
+            "fullName": "Stadium of Light",
+            "address": {
+              "city": "Sunderland",
+              "country": "England"
+            }
+          },
+          "tickets": [
+            {
+              "summary": "Tickets as low as $122",
+              "numberAvailable": 287,
+              "links": [
+                {
+                  "href": "https://www.vividseats.com/sunderland-fc-tickets-stadium-of-light-1-6-2027--sports-soccer/production/7188779?wsUser=717"
+                },
+                {
+                  "href": "https://www.vividseats.com/venues/stadium-of-light-tickets.html?wsUser=717"
+                }
+              ]
+            }
+          ],
+          "format": {
+            "regulation": {
+              "periods": 2
+            }
+          },
+          "altGameNote": "English Premier League",
+          "notes": [],
+          "geoBroadcasts": [],
+          "broadcasts": [],
+          "broadcast": "",
+          "competitors": [
+            {
+              "id": "366",
+              "uid": "s:600~t:366",
+              "type": "team",
+              "order": 0,
+              "homeAway": "home",
+              "winner": false,
+              "form": "DLDLW",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "3-5-8",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "366",
+                "uid": "s:600~t:366",
+                "abbreviation": "SUN",
+                "displayName": "Sunderland",
+                "shortDisplayName": "Sunderland",
+                "name": "Sunderland",
+                "location": "Sunderland",
+                "color": "EB172B",
+                "alternateColor": "FFB6C1",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/366/sunderland",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/366/sunderland",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:366&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/366/sunderland",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:366&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/366/sunderland",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:366&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "194"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "3",
+                      "value": 3.0,
+                      "athlete": {
+                        "id": "265915",
+                        "displayName": "Wilson Isidor",
+                        "shortName": "W. Isidor",
+                        "fullName": "Wilson Isidor",
+                        "jersey": "18",
+                        "active": true,
+                        "team": {
+                          "id": "366"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/265915/wilson-isidor",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "366"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "3",
+                      "value": 3.0,
+                      "athlete": {
+                        "id": "265915",
+                        "displayName": "Wilson Isidor",
+                        "shortName": "W. Isidor",
+                        "fullName": "Wilson Isidor",
+                        "jersey": "18",
+                        "active": true,
+                        "team": {
+                          "id": "366"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/265915/wilson-isidor",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "366"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "364",
+              "uid": "s:600~t:364",
+              "type": "team",
+              "order": 1,
+              "homeAway": "away",
+              "winner": false,
+              "form": "WWDLL",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "8-5-3",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "364",
+                "uid": "s:600~t:364",
+                "abbreviation": "LIV",
+                "displayName": "Liverpool",
+                "shortDisplayName": "Liverpool",
+                "name": "Liverpool",
+                "location": "Liverpool",
+                "color": "d11317",
+                "alternateColor": "FFFFFF",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/364/liverpool",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/364/liverpool",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/364/liverpool",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/364/liverpool",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "192"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "value": 7.0,
+                      "athlete": {
+                        "id": "235662",
+                        "displayName": "Alexander Isak",
+                        "shortName": "A. Isak",
+                        "fullName": "Alexander Isak",
+                        "jersey": "9",
+                        "active": true,
+                        "team": {
+                          "id": "364"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/235662/alexander-isak",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "364"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "value": 7.0,
+                      "athlete": {
+                        "id": "235662",
+                        "displayName": "Alexander Isak",
+                        "shortName": "A. Isak",
+                        "fullName": "Alexander Isak",
+                        "jersey": "9",
+                        "active": true,
+                        "team": {
+                          "id": "364"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/235662/alexander-isak",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "364"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "details": [],
+          "odds": [
+            null
+          ],
+          "wasSuspended": false,
+          "playByPlayAvailable": true,
+          "playByPlayAthletes": true
+        }
+      ],
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Tue, January 5th at 3:15 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "venue": {
+        "displayName": "Stadium of Light"
+      },
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "summary",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/match/_/gameId/401878727/liverpool-sunderland",
+          "text": "Summary",
+          "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        }
+      ]
+    },
+    {
       "id": "401878728",
       "uid": "s:600~l:700~e:401878728",
       "date": "2027-01-02T12:30Z",
@@ -44,7 +565,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $289",
-              "numberAvailable": 327,
+              "numberAvailable": 331,
               "links": [
                 {
                   "href": "https://www.vividseats.com/brighton-and-hove-albion-fc-tickets-american-express-community-stadium-1-2-2027--sports-soccer/production/7188751?wsUser=717"
@@ -1085,7 +1606,7 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $112",
+              "summary": "Tickets as low as $105",
               "numberAvailable": 17,
               "links": [
                 {
@@ -1860,8 +2381,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $99",
-              "numberAvailable": 4682,
+              "summary": "Tickets as low as $105",
+              "numberAvailable": 4605,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tottenham-hotspur-fc-tickets-tottenham-hotspur-stadium-12-26-2026--sports-soccer/production/7188725?wsUser=717"
@@ -2490,7 +3011,7 @@
                     "odds": "+235"
                   },
                   "close": {
-                    "odds": "+215",
+                    "odds": "+210",
                     "link": {
                       "rel": [
                         "away",
@@ -2620,8 +3141,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $108",
-              "numberAvailable": 389,
+              "summary": "Tickets as low as $120",
+              "numberAvailable": 383,
               "links": [
                 {
                   "href": "https://www.vividseats.com/newcastle-united-fc-tickets-st-james-park-12-26-2026--sports-soccer/production/7188723?wsUser=717"
@@ -3380,8 +3901,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $319",
-              "numberAvailable": 15,
+              "summary": "Tickets as low as $256",
+              "numberAvailable": 16,
               "links": [
                 {
                   "href": "https://www.vividseats.com/hull-city-afc-tickets-mkm-stadium-12-26-2026--sports-soccer/production/7188717?wsUser=717"
@@ -4140,8 +4661,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $98",
-              "numberAvailable": 1712,
+              "summary": "Tickets as low as $106",
+              "numberAvailable": 1600,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fulham-fc-tickets-craven-cottage-12-26-2026--sports-soccer/production/7188715?wsUser=717"
@@ -4900,8 +5421,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $214",
-              "numberAvailable": 1491,
+              "summary": "Tickets as low as $228",
+              "numberAvailable": 793,
               "links": [
                 {
                   "href": "https://www.vividseats.com/crystal-palace-fc-tickets-selhurst-park-stadium-12-26-2026--sports-soccer/production/7188711?wsUser=717"
@@ -6162,7 +6683,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+130",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "over",
@@ -6190,7 +6711,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-170",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "under",
@@ -6250,7 +6771,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-175",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6435,8 +6956,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $120",
-              "numberAvailable": 1362,
+              "summary": "Tickets as low as $98",
+              "numberAvailable": 1184,
               "links": [
                 {
                   "href": "https://www.vividseats.com/aston-villa-fc-tickets-villa-park-12-26-2026--sports-soccer/production/7188707?wsUser=717"
@@ -6910,7 +7431,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 240,
+                "moneyLine": 245,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -6997,7 +7518,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+110",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -7025,7 +7546,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-160",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -7055,7 +7576,7 @@
                     "odds": "+125"
                   },
                   "close": {
-                    "odds": "+125",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "home",
@@ -7080,7 +7601,7 @@
                     "odds": "+200"
                   },
                   "close": {
-                    "odds": "+215",
+                    "odds": "+225",
                     "link": {
                       "rel": [
                         "away",
@@ -7105,7 +7626,7 @@
                     "odds": "+240"
                   },
                   "close": {
-                    "odds": "+240",
+                    "odds": "+245",
                     "link": {
                       "rel": [
                         "draw",
@@ -7126,7 +7647,7 @@
                   }
                 }
               },
-              "details": "AVL +125"
+              "details": "AVL +115"
             }
           ],
           "wasSuspended": false,
@@ -7159,6 +7680,2090 @@
             "event"
           ],
           "href": "https://www.espn.com/soccer/match/_/gameId/401878737/leeds-united-aston-villa",
+          "text": "Summary",
+          "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        }
+      ]
+    },
+    {
+      "id": "401879169",
+      "uid": "s:600~l:700~e:401879169",
+      "date": "2027-01-05T19:30Z",
+      "name": "Hull City at Nottingham Forest",
+      "shortName": "HUL @ NFO",
+      "season": {
+        "year": 2026,
+        "type": 14308,
+        "slug": "2026-27-english-premier-league"
+      },
+      "competitions": [
+        {
+          "id": "401879169",
+          "uid": "s:600~l:700~e:401879169~c:401879169",
+          "date": "2027-01-05T19:30Z",
+          "startDate": "2027-01-05T19:30Z",
+          "attendance": 0,
+          "timeValid": true,
+          "recent": false,
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0'",
+            "type": {
+              "id": "1",
+              "name": "STATUS_SCHEDULED",
+              "state": "pre",
+              "completed": false,
+              "description": "Scheduled",
+              "detail": "Tue, January 5th at 2:30 PM EST",
+              "shortDetail": "Scheduled"
+            }
+          },
+          "venue": {
+            "id": "131",
+            "fullName": "The City Ground",
+            "address": {
+              "city": "Nottingham",
+              "country": "England"
+            }
+          },
+          "tickets": [
+            {
+              "summary": "Tickets as low as $121",
+              "numberAvailable": 205,
+              "links": [
+                {
+                  "href": "https://www.vividseats.com/nottingham-forest-fc-tickets-the-city-ground-1-6-2027--sports-soccer/production/7188777?wsUser=717"
+                },
+                {
+                  "href": "https://www.vividseats.com/venues/the-city-ground-tickets.html?wsUser=717"
+                }
+              ]
+            }
+          ],
+          "format": {
+            "regulation": {
+              "periods": 2
+            }
+          },
+          "altGameNote": "English Premier League",
+          "notes": [],
+          "geoBroadcasts": [],
+          "broadcasts": [],
+          "broadcast": "",
+          "competitors": [
+            {
+              "id": "393",
+              "uid": "s:600~t:393",
+              "type": "team",
+              "order": 0,
+              "homeAway": "home",
+              "winner": false,
+              "form": "DDDDW",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "4-6-6",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "393",
+                "uid": "s:600~t:393",
+                "abbreviation": "NFO",
+                "displayName": "Nottingham Forest",
+                "shortDisplayName": "Nottm Forest",
+                "name": "Nottingham Forest",
+                "location": "Nottingham Forest",
+                "color": "c8102e",
+                "alternateColor": "1B3624",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/393/nottingham-forest",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/393/nottingham-forest",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:393&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/393/nottingham-forest",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:393&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/393/nottingham-forest",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:393&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "131"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "5",
+                      "value": 5.0,
+                      "athlete": {
+                        "id": "307114",
+                        "displayName": "Liam Delap",
+                        "shortName": "L. Delap",
+                        "fullName": "Liam Delap",
+                        "jersey": "19",
+                        "active": true,
+                        "team": {
+                          "id": "393"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/307114/liam-delap",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "393"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "5",
+                      "value": 5.0,
+                      "athlete": {
+                        "id": "307114",
+                        "displayName": "Liam Delap",
+                        "shortName": "L. Delap",
+                        "fullName": "Liam Delap",
+                        "jersey": "19",
+                        "active": true,
+                        "team": {
+                          "id": "393"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/307114/liam-delap",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "393"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "306",
+              "uid": "s:600~t:306",
+              "type": "team",
+              "order": 1,
+              "homeAway": "away",
+              "winner": false,
+              "form": "LWWDW",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "6-6-4",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "306",
+                "uid": "s:600~t:306",
+                "abbreviation": "HUL",
+                "displayName": "Hull City",
+                "shortDisplayName": "Hull",
+                "name": "Hull City",
+                "location": "Hull City",
+                "color": "f28800",
+                "alternateColor": "ffffff",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/306/hull-city",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/306/hull-city",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:306&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/306/hull-city",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:306&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/306/hull-city",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:306&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "3670"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "value": 7.0,
+                      "athlete": {
+                        "id": "193010",
+                        "displayName": "Oliver McBurnie",
+                        "shortName": "O. McBurnie",
+                        "fullName": "Oliver McBurnie",
+                        "jersey": "9",
+                        "active": true,
+                        "team": {
+                          "id": "306"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/193010/oliver-mcburnie",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "306"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "value": 7.0,
+                      "athlete": {
+                        "id": "193010",
+                        "displayName": "Oliver McBurnie",
+                        "shortName": "O. McBurnie",
+                        "fullName": "Oliver McBurnie",
+                        "jersey": "9",
+                        "active": true,
+                        "team": {
+                          "id": "306"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/193010/oliver-mcburnie",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "306"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "details": [],
+          "odds": [
+            null
+          ],
+          "wasSuspended": false,
+          "playByPlayAvailable": true,
+          "playByPlayAthletes": true
+        }
+      ],
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Tue, January 5th at 2:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "venue": {
+        "displayName": "The City Ground"
+      },
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "summary",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/match/_/gameId/401879169/hull-city-nottingham-forest",
+          "text": "Summary",
+          "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        }
+      ]
+    },
+    {
+      "id": "401879174",
+      "uid": "s:600~l:700~e:401879174",
+      "date": "2027-01-05T19:30Z",
+      "name": "Aston Villa at Everton",
+      "shortName": "AVL @ EVE",
+      "season": {
+        "year": 2026,
+        "type": 14308,
+        "slug": "2026-27-english-premier-league"
+      },
+      "competitions": [
+        {
+          "id": "401879174",
+          "uid": "s:600~l:700~e:401879174~c:401879174",
+          "date": "2027-01-05T19:30Z",
+          "startDate": "2027-01-05T19:30Z",
+          "attendance": 0,
+          "timeValid": true,
+          "recent": false,
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0'",
+            "type": {
+              "id": "1",
+              "name": "STATUS_SCHEDULED",
+              "state": "pre",
+              "completed": false,
+              "description": "Scheduled",
+              "detail": "Tue, January 5th at 2:30 PM EST",
+              "shortDetail": "Scheduled"
+            }
+          },
+          "venue": {
+            "id": "10318",
+            "fullName": "Hill Dickinson Stadium",
+            "address": {
+              "city": "Liverpool",
+              "country": "England"
+            }
+          },
+          "tickets": [
+            {
+              "summary": "Tickets as low as $110",
+              "numberAvailable": 1107,
+              "links": [
+                {
+                  "href": "https://www.vividseats.com/everton-fc-tickets-goodison-park-1-6-2027--sports-soccer/production/7188767?wsUser=717"
+                },
+                {
+                  "href": "https://www.vividseats.com/venues/hill-dickinson-stadium-tickets.html?wsUser=717"
+                }
+              ]
+            }
+          ],
+          "format": {
+            "regulation": {
+              "periods": 2
+            }
+          },
+          "altGameNote": "English Premier League",
+          "notes": [],
+          "geoBroadcasts": [],
+          "broadcasts": [],
+          "broadcast": "",
+          "competitors": [
+            {
+              "id": "368",
+              "uid": "s:600~t:368",
+              "type": "team",
+              "order": 0,
+              "homeAway": "home",
+              "winner": false,
+              "form": "DWLDL",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "4-6-6",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "368",
+                "uid": "s:600~t:368",
+                "abbreviation": "EVE",
+                "displayName": "Everton",
+                "shortDisplayName": "Everton",
+                "name": "Everton",
+                "location": "Everton",
+                "color": "0606fa",
+                "alternateColor": "ffffff",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/368/everton",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/368/everton",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/368/everton",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/368/everton",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "10318"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "value": 7.0,
+                      "athlete": {
+                        "id": "301166",
+                        "displayName": "Thierno Barry",
+                        "shortName": "T. Barry",
+                        "fullName": "Thierno Barry",
+                        "jersey": "11",
+                        "active": true,
+                        "team": {
+                          "id": "368"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/301166/thierno-barry",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "368"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "value": 7.0,
+                      "athlete": {
+                        "id": "301166",
+                        "displayName": "Thierno Barry",
+                        "shortName": "T. Barry",
+                        "fullName": "Thierno Barry",
+                        "jersey": "11",
+                        "active": true,
+                        "team": {
+                          "id": "368"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/301166/thierno-barry",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "368"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "362",
+              "uid": "s:600~t:362",
+              "type": "team",
+              "order": 1,
+              "homeAway": "away",
+              "winner": false,
+              "form": "WWDDW",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "6-7-3",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "362",
+                "uid": "s:600~t:362",
+                "abbreviation": "AVL",
+                "displayName": "Aston Villa",
+                "shortDisplayName": "Aston Villa",
+                "name": "Aston Villa",
+                "location": "Aston Villa",
+                "color": "660e36",
+                "alternateColor": "000000",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/362/aston-villa",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/362/aston-villa",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:362&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/362/aston-villa",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:362&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/362/aston-villa",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:362&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "307"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "9",
+                      "value": 9.0,
+                      "athlete": {
+                        "id": "308524",
+                        "displayName": "Nicolas Jackson",
+                        "shortName": "N. Jackson",
+                        "fullName": "Nicolas Jackson",
+                        "jersey": "11",
+                        "active": true,
+                        "team": {
+                          "id": "362"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/308524/nicolas-jackson",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "362"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "9",
+                      "value": 9.0,
+                      "athlete": {
+                        "id": "308524",
+                        "displayName": "Nicolas Jackson",
+                        "shortName": "N. Jackson",
+                        "fullName": "Nicolas Jackson",
+                        "jersey": "11",
+                        "active": true,
+                        "team": {
+                          "id": "362"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/308524/nicolas-jackson",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "362"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "details": [],
+          "odds": [
+            null
+          ],
+          "wasSuspended": false,
+          "playByPlayAvailable": true,
+          "playByPlayAthletes": true
+        }
+      ],
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Tue, January 5th at 2:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "venue": {
+        "displayName": "Hill Dickinson Stadium"
+      },
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "summary",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/match/_/gameId/401879174/aston-villa-everton",
+          "text": "Summary",
+          "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        }
+      ]
+    },
+    {
+      "id": "401879176",
+      "uid": "s:600~l:700~e:401879176",
+      "date": "2027-01-05T19:30Z",
+      "name": "AFC Bournemouth at Brighton & Hove Albion",
+      "shortName": "BOU @ BHA",
+      "season": {
+        "year": 2026,
+        "type": 14308,
+        "slug": "2026-27-english-premier-league"
+      },
+      "competitions": [
+        {
+          "id": "401879176",
+          "uid": "s:600~l:700~e:401879176~c:401879176",
+          "date": "2027-01-05T19:30Z",
+          "startDate": "2027-01-05T19:30Z",
+          "attendance": 0,
+          "timeValid": true,
+          "recent": false,
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0'",
+            "type": {
+              "id": "1",
+              "name": "STATUS_SCHEDULED",
+              "state": "pre",
+              "completed": false,
+              "description": "Scheduled",
+              "detail": "Tue, January 5th at 2:30 PM EST",
+              "shortDetail": "Scheduled"
+            }
+          },
+          "venue": {
+            "id": "10378",
+            "fullName": "American Express Stadium",
+            "address": {
+              "city": "Falmer",
+              "country": "England"
+            }
+          },
+          "tickets": [
+            {
+              "summary": "Tickets as low as $149",
+              "numberAvailable": 237,
+              "links": [
+                {
+                  "href": "https://www.vividseats.com/brighton-and-hove-albion-fc-tickets-american-express-community-stadium-1-6-2027--sports-soccer/production/7188763?wsUser=717"
+                },
+                {
+                  "href": "https://www.vividseats.com/venues/american-express-community-stadium-tickets.html?wsUser=717"
+                }
+              ]
+            }
+          ],
+          "format": {
+            "regulation": {
+              "periods": 2
+            }
+          },
+          "altGameNote": "English Premier League",
+          "notes": [],
+          "geoBroadcasts": [],
+          "broadcasts": [],
+          "broadcast": "",
+          "competitors": [
+            {
+              "id": "331",
+              "uid": "s:600~t:331",
+              "type": "team",
+              "order": 0,
+              "homeAway": "home",
+              "winner": false,
+              "form": "WDWDD",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "9-3-4",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "331",
+                "uid": "s:600~t:331",
+                "abbreviation": "BHA",
+                "displayName": "Brighton & Hove Albion",
+                "shortDisplayName": "Brighton",
+                "name": "Brighton & Hove Albion",
+                "location": "Brighton & Hove Albion",
+                "color": "0606fa",
+                "alternateColor": "005F60",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/331/brighton-hove-albion",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/331/brighton-hove-albion",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:331&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/331/brighton-hove-albion",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:331&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/331/brighton-hove-albion",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:331&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "10378"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "value": 6.0,
+                      "athlete": {
+                        "id": "132659",
+                        "displayName": "Pascal Gross",
+                        "shortName": "P. Gross",
+                        "fullName": "Pascal Gross",
+                        "jersey": "13",
+                        "active": true,
+                        "team": {
+                          "id": "331"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/132659/pascal-gross",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "M"
+                        }
+                      },
+                      "team": {
+                        "id": "331"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "value": 6.0,
+                      "athlete": {
+                        "id": "132659",
+                        "displayName": "Pascal Gross",
+                        "shortName": "P. Gross",
+                        "fullName": "Pascal Gross",
+                        "jersey": "13",
+                        "active": true,
+                        "team": {
+                          "id": "331"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/132659/pascal-gross",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "M"
+                        }
+                      },
+                      "team": {
+                        "id": "331"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "349",
+              "uid": "s:600~t:349",
+              "type": "team",
+              "order": 1,
+              "homeAway": "away",
+              "winner": false,
+              "form": "DLLLL",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "6-5-5",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "349",
+                "uid": "s:600~t:349",
+                "abbreviation": "BOU",
+                "displayName": "AFC Bournemouth",
+                "shortDisplayName": "Bournemouth",
+                "name": "AFC Bournemouth",
+                "location": "AFC Bournemouth",
+                "color": "f42727",
+                "alternateColor": "B57EDC",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/349/afc-bournemouth",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/349/afc-bournemouth",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:349&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/349/afc-bournemouth",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:349&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/349/afc-bournemouth",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:349&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "6020"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "value": 6.0,
+                      "athlete": {
+                        "id": "102368",
+                        "displayName": "Evanilson",
+                        "shortName": "Evanilson",
+                        "fullName": "Evanilson",
+                        "jersey": "9",
+                        "active": true,
+                        "team": {
+                          "id": "349"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/102368/evanilson",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "349"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "value": 6.0,
+                      "athlete": {
+                        "id": "102368",
+                        "displayName": "Evanilson",
+                        "shortName": "Evanilson",
+                        "fullName": "Evanilson",
+                        "jersey": "9",
+                        "active": true,
+                        "team": {
+                          "id": "349"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/102368/evanilson",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "349"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "details": [],
+          "odds": [
+            null
+          ],
+          "wasSuspended": false,
+          "playByPlayAvailable": true,
+          "playByPlayAthletes": true
+        }
+      ],
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Tue, January 5th at 2:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "venue": {
+        "displayName": "American Express Stadium"
+      },
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "summary",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/match/_/gameId/401879176/afc-bournemouth-brighton-hove-albion",
+          "text": "Summary",
+          "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        }
+      ]
+    },
+    {
+      "id": "401879177",
+      "uid": "s:600~l:700~e:401879177",
+      "date": "2027-01-05T19:30Z",
+      "name": "Brentford at Arsenal",
+      "shortName": "BRE @ ARS",
+      "season": {
+        "year": 2026,
+        "type": 14308,
+        "slug": "2026-27-english-premier-league"
+      },
+      "competitions": [
+        {
+          "id": "401879177",
+          "uid": "s:600~l:700~e:401879177~c:401879177",
+          "date": "2027-01-05T19:30Z",
+          "startDate": "2027-01-05T19:30Z",
+          "attendance": 0,
+          "timeValid": true,
+          "recent": false,
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0'",
+            "type": {
+              "id": "1",
+              "name": "STATUS_SCHEDULED",
+              "state": "pre",
+              "completed": false,
+              "description": "Scheduled",
+              "detail": "Tue, January 5th at 2:30 PM EST",
+              "shortDetail": "Scheduled"
+            }
+          },
+          "venue": {
+            "id": "2267",
+            "fullName": "Emirates Stadium",
+            "address": {
+              "city": "London",
+              "country": "England"
+            }
+          },
+          "tickets": [
+            {
+              "summary": "Tickets as low as $168",
+              "numberAvailable": 6143,
+              "links": [
+                {
+                  "href": "https://www.vividseats.com/arsenal-fc-tickets-emirates-stadium-1-6-2027--sports-soccer/production/7188363?wsUser=717"
+                },
+                {
+                  "href": "https://www.vividseats.com/venues/emirates-stadium-tickets.html?wsUser=717"
+                }
+              ]
+            }
+          ],
+          "format": {
+            "regulation": {
+              "periods": 2
+            }
+          },
+          "altGameNote": "English Premier League",
+          "notes": [],
+          "geoBroadcasts": [],
+          "broadcasts": [],
+          "broadcast": "",
+          "competitors": [
+            {
+              "id": "359",
+              "uid": "s:600~t:359",
+              "type": "team",
+              "order": 0,
+              "homeAway": "home",
+              "winner": false,
+              "form": "WWLDD",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "11-4-1",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "359",
+                "uid": "s:600~t:359",
+                "abbreviation": "ARS",
+                "displayName": "Arsenal",
+                "shortDisplayName": "Arsenal",
+                "name": "Arsenal",
+                "location": "Arsenal",
+                "color": "e20520",
+                "alternateColor": "003399",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/359/arsenal",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/359/arsenal",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:359&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/359/arsenal",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:359&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/359/arsenal",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:359&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "2267"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "value": 6.0,
+                      "athlete": {
+                        "id": "231182",
+                        "displayName": "Kai Havertz",
+                        "shortName": "K. Havertz",
+                        "fullName": "Kai Havertz",
+                        "jersey": "29",
+                        "active": true,
+                        "team": {
+                          "id": "359"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/231182/kai-havertz",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "359"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "value": 6.0,
+                      "athlete": {
+                        "id": "231182",
+                        "displayName": "Kai Havertz",
+                        "shortName": "K. Havertz",
+                        "fullName": "Kai Havertz",
+                        "jersey": "29",
+                        "active": true,
+                        "team": {
+                          "id": "359"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/231182/kai-havertz",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "359"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "337",
+              "uid": "s:600~t:337",
+              "type": "team",
+              "order": 1,
+              "homeAway": "away",
+              "winner": false,
+              "form": "DWDDW",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "6-7-3",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "337",
+                "uid": "s:600~t:337",
+                "abbreviation": "BRE",
+                "displayName": "Brentford",
+                "shortDisplayName": "Brentford",
+                "name": "Brentford",
+                "location": "Brentford",
+                "color": "f42727",
+                "alternateColor": "0f1c3f",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/337/brentford",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/337/brentford",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:337&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/337/brentford",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:337&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/337/brentford",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:337&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "9658"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "5",
+                      "value": 5.0,
+                      "athlete": {
+                        "id": "284490",
+                        "displayName": "Keane Lewis-Potter",
+                        "shortName": "K. Lewis-Potter",
+                        "fullName": "Keane Lewis-Potter",
+                        "jersey": "23",
+                        "active": true,
+                        "team": {
+                          "id": "337"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/284490/keane-lewis-potter",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "337"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "5",
+                      "value": 5.0,
+                      "athlete": {
+                        "id": "284490",
+                        "displayName": "Keane Lewis-Potter",
+                        "shortName": "K. Lewis-Potter",
+                        "fullName": "Keane Lewis-Potter",
+                        "jersey": "23",
+                        "active": true,
+                        "team": {
+                          "id": "337"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/284490/keane-lewis-potter",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "337"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "details": [],
+          "odds": [
+            null
+          ],
+          "wasSuspended": false,
+          "playByPlayAvailable": true,
+          "playByPlayAthletes": true
+        }
+      ],
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Tue, January 5th at 2:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "venue": {
+        "displayName": "Emirates Stadium"
+      },
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "summary",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/match/_/gameId/401879177/brentford-arsenal",
           "text": "Summary",
           "shortText": "Summary",
           "isExternal": false,
@@ -7211,7 +9816,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $106",
-              "numberAvailable": 327,
+              "numberAvailable": 331,
               "links": [
                 {
                   "href": "https://www.vividseats.com/sunderland-fc-tickets-stadium-of-light-1-2-2027--sports-soccer/production/7188761?wsUser=717"
@@ -8253,7 +10858,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $109",
-              "numberAvailable": 4498,
+              "numberAvailable": 4453,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-city-fc-tickets-etihad-stadium-1-2-2027--sports-soccer/production/7188401?wsUser=717"
@@ -8774,7 +11379,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $237",
-              "numberAvailable": 981,
+              "numberAvailable": 995,
               "links": [
                 {
                   "href": "https://www.vividseats.com/liverpool-fc-tickets-anfield-stadium-1-2-2027--sports-soccer/production/7188757?wsUser=717"
@@ -9295,7 +11900,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $246",
-              "numberAvailable": 137,
+              "numberAvailable": 130,
               "links": [
                 {
                   "href": "https://www.vividseats.com/leeds-united-fc-tickets-elland-road-1-2-2027--sports-soccer/production/7188755?wsUser=717"
@@ -9815,8 +12420,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $255",
-              "numberAvailable": 2873,
+              "summary": "Tickets as low as $231",
+              "numberAvailable": 2556,
               "links": [
                 {
                   "href": "https://www.vividseats.com/chelsea-fc-tickets-stamford-bridge-1-2-2027--sports-soccer/production/7188753?wsUser=717"
@@ -10336,8 +12941,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $153",
-              "numberAvailable": 203,
+              "summary": "Tickets as low as $160",
+              "numberAvailable": 205,
               "links": [
                 {
                   "href": "https://www.vividseats.com/brentford-fc-tickets-gtech-community-stadium-1-2-2027--sports-soccer/production/7188749?wsUser=717"
@@ -10858,7 +13463,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $195",
-              "numberAvailable": 8553,
+              "numberAvailable": 8704,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arsenal-fc-tickets-emirates-stadium-1-2-2027--sports-soccer/production/7188361?wsUser=717"
@@ -11379,7 +13984,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $120",
-              "numberAvailable": 3567,
+              "numberAvailable": 2131,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tottenham-hotspur-fc-tickets-tottenham-hotspur-stadium-12-30-2026--sports-soccer/production/7188745?wsUser=717"
@@ -11838,7 +14443,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 260,
+                "moneyLine": 250,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -11953,7 +14558,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-200",
+                    "odds": "-205",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -11983,7 +14588,7 @@
                     "odds": "+150"
                   },
                   "close": {
-                    "odds": "+150",
+                    "odds": "+155",
                     "link": {
                       "rel": [
                         "home",
@@ -12008,7 +14613,7 @@
                     "odds": "+160"
                   },
                   "close": {
-                    "odds": "+160",
+                    "odds": "+165",
                     "link": {
                       "rel": [
                         "away",
@@ -12033,7 +14638,7 @@
                     "odds": "+255"
                   },
                   "close": {
-                    "odds": "+260",
+                    "odds": "+250",
                     "link": {
                       "rel": [
                         "draw",
@@ -12054,7 +14659,7 @@
                   }
                 }
               },
-              "details": "TOT +150"
+              "details": "TOT +155"
             }
           ],
           "wasSuspended": false,
@@ -12139,7 +14744,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $137",
-              "numberAvailable": 411,
+              "numberAvailable": 405,
               "links": [
                 {
                   "href": "https://www.vividseats.com/newcastle-united-fc-tickets-st-james-park-12-30-2026--sports-soccer/production/7188743?wsUser=717"
@@ -12898,8 +15503,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $123",
-              "numberAvailable": 7114,
+              "summary": "Tickets as low as $119",
+              "numberAvailable": 7036,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-united-fc-tickets-old-trafford-football-ground-12-30-2026--sports-soccer/production/7188741?wsUser=717"
@@ -13385,7 +15990,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-135",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "over",
@@ -13413,7 +16018,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "under",
@@ -13658,8 +16263,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $136",
-              "numberAvailable": 79,
+              "summary": "Tickets as low as $157",
+              "numberAvailable": 66,
               "links": [
                 {
                   "href": "https://www.vividseats.com/ipswich-town-fc-tickets-portman-road-stadium-12-30-2026--sports-soccer/production/7188739?wsUser=717"
@@ -15008,7 +17613,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-150",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -15194,7 +17799,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $181",
-              "numberAvailable": 1382,
+              "numberAvailable": 1379,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fulham-fc-tickets-craven-cottage-12-30-2026--sports-soccer/production/7188735?wsUser=717"
@@ -15953,8 +18558,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $147",
-              "numberAvailable": 822,
+              "summary": "Tickets as low as $144",
+              "numberAvailable": 793,
               "links": [
                 {
                   "href": "https://www.vividseats.com/everton-fc-tickets-goodison-park-12-30-2026--sports-soccer/production/7188733?wsUser=717"
@@ -16500,7 +19105,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+110",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -16528,7 +19133,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-160",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -16713,8 +19318,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $138",
-              "numberAvailable": 1666,
+              "summary": "Tickets as low as $139",
+              "numberAvailable": 1297,
               "links": [
                 {
                   "href": "https://www.vividseats.com/crystal-palace-fc-tickets-selhurst-park-stadium-12-30-2026--sports-soccer/production/7188731?wsUser=717"
@@ -17474,7 +20079,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $214",
-              "numberAvailable": 1393,
+              "numberAvailable": 1353,
               "links": [
                 {
                   "href": "https://www.vividseats.com/aston-villa-fc-tickets-villa-park-12-30-2026--sports-soccer/production/7188727?wsUser=717"
@@ -18020,7 +20625,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-180",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -18048,7 +20653,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+120",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -18078,7 +20683,7 @@
                     "odds": "+170"
                   },
                   "close": {
-                    "odds": "+160",
+                    "odds": "+165",
                     "link": {
                       "rel": [
                         "home",
@@ -18103,7 +20708,7 @@
                     "odds": "+125"
                   },
                   "close": {
-                    "odds": "+135",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "away",
@@ -18149,7 +20754,7 @@
                   }
                 }
               },
-              "details": "LIV +135"
+              "details": "LIV +130"
             }
           ],
           "wasSuspended": false,
@@ -18233,8 +20838,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $137",
-              "numberAvailable": 5907,
+              "summary": "Tickets as low as $128",
+              "numberAvailable": 5853,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-united-fc-tickets-old-trafford-football-ground-12-26-2026--sports-soccer/production/7188721?wsUser=717"
@@ -18720,7 +21325,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-145",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "over",
@@ -18993,8 +21598,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $106",
-              "numberAvailable": 67,
+              "summary": "Tickets as low as $101",
+              "numberAvailable": 68,
               "links": [
                 {
                   "href": "https://www.vividseats.com/ipswich-town-fc-tickets-portman-road-stadium-12-26-2026--sports-soccer/production/7188719?wsUser=717"
@@ -19540,7 +22145,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -19568,7 +22173,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-155",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -19598,7 +22203,7 @@
                     "odds": "+285"
                   },
                   "close": {
-                    "odds": "+330",
+                    "odds": "+350",
                     "link": {
                       "rel": [
                         "home",
@@ -19623,7 +22228,7 @@
                     "odds": "-125"
                   },
                   "close": {
-                    "odds": "-140",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "away",
@@ -19669,7 +22274,7 @@
                   }
                 }
               },
-              "details": "BRE -140"
+              "details": "BRE -145"
             }
           ],
           "wasSuspended": false,
@@ -19753,8 +22358,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $111",
-              "numberAvailable": 847,
+              "summary": "Tickets as low as $107",
+              "numberAvailable": 844,
               "links": [
                 {
                   "href": "https://www.vividseats.com/everton-fc-tickets-goodison-park-12-26-2026--sports-soccer/production/7188713?wsUser=717"
@@ -20464,942 +23069,6 @@
           "href": "https://www.espn.com/soccer/match/_/gameId/401879197/sunderland-everton",
           "text": "Summary",
           "shortText": "Summary",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        }
-      ]
-    },
-    {
-      "id": "401879202",
-      "uid": "s:600~l:700~e:401879202",
-      "date": "2026-12-21T20:00Z",
-      "name": "Aston Villa at Chelsea",
-      "shortName": "AVL @ CHE",
-      "season": {
-        "year": 2026,
-        "type": 14308,
-        "slug": "2026-27-english-premier-league"
-      },
-      "competitions": [
-        {
-          "id": "401879202",
-          "uid": "s:600~l:700~e:401879202~c:401879202",
-          "date": "2026-12-21T20:00Z",
-          "startDate": "2026-12-21T20:00Z",
-          "attendance": 39699,
-          "timeValid": true,
-          "recent": false,
-          "status": {
-            "clock": 5400.0,
-            "displayClock": "90'+10'",
-            "period": 2,
-            "type": {
-              "id": "28",
-              "name": "STATUS_FULL_TIME",
-              "state": "post",
-              "completed": true,
-              "description": "Full Time",
-              "detail": "FT",
-              "shortDetail": "FT"
-            }
-          },
-          "venue": {
-            "id": "249",
-            "fullName": "Stamford Bridge",
-            "address": {
-              "city": "London",
-              "country": "England"
-            }
-          },
-          "format": {
-            "regulation": {
-              "periods": 2
-            }
-          },
-          "altGameNote": "English Premier League",
-          "notes": [],
-          "geoBroadcasts": [
-            {
-              "type": {
-                "id": "1",
-                "shortName": "TV"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "USA Net"
-              },
-              "lang": "en",
-              "region": "us"
-            },
-            {
-              "type": {
-                "id": "4",
-                "shortName": "STREAMING"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "Universo"
-              },
-              "lang": "en",
-              "region": "us"
-            }
-          ],
-          "broadcasts": [
-            {
-              "market": "national",
-              "names": [
-                "USA Net",
-                "Universo"
-              ]
-            }
-          ],
-          "broadcast": "",
-          "competitors": [
-            {
-              "id": "363",
-              "uid": "s:600~t:363",
-              "type": "team",
-              "order": 0,
-              "homeAway": "home",
-              "winner": false,
-              "advance": false,
-              "form": "LDWWL",
-              "score": "0",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "7-2-7",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "363",
-                "uid": "s:600~t:363",
-                "abbreviation": "CHE",
-                "displayName": "Chelsea",
-                "shortDisplayName": "Chelsea",
-                "name": "Chelsea",
-                "location": "Chelsea",
-                "color": "144992",
-                "alternateColor": "FFFFFF",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/363/chelsea",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/363/chelsea",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:363&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/363/chelsea",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:363&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/363/chelsea",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:363&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "249"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "12"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "8"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "68.1"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "15"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "5"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "19"
-                }
-              ]
-            },
-            {
-              "id": "362",
-              "uid": "s:600~t:362",
-              "type": "team",
-              "order": 1,
-              "homeAway": "away",
-              "winner": true,
-              "advance": true,
-              "form": "WWDDW",
-              "score": "2",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "6-7-3",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "362",
-                "uid": "s:600~t:362",
-                "abbreviation": "AVL",
-                "displayName": "Aston Villa",
-                "shortDisplayName": "Aston Villa",
-                "name": "Aston Villa",
-                "location": "Aston Villa",
-                "color": "660e36",
-                "alternateColor": "000000",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/362/aston-villa",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/362/aston-villa",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:362&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/362/aston-villa",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:362&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/362/aston-villa",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:362&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "307"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "24"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "2"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "31.9"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "6"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "3"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "2"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "8"
-                }
-              ]
-            }
-          ],
-          "details": [
-            {
-              "type": {
-                "id": "137",
-                "text": "Goal - Header"
-              },
-              "clock": {
-                "value": 514.0,
-                "displayValue": "9'"
-              },
-              "team": {
-                "id": "362"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "382839",
-                  "displayName": "Alysson",
-                  "shortName": "Alysson",
-                  "fullName": "Alysson",
-                  "jersey": "47",
-                  "team": {
-                    "id": "362"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/382839/alysson",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "AM-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 1242.0,
-                "displayValue": "21'"
-              },
-              "team": {
-                "id": "362"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "162843",
-                  "displayName": "John McGinn",
-                  "shortName": "J. McGinn",
-                  "fullName": "John McGinn",
-                  "jersey": "7",
-                  "team": {
-                    "id": "362"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/162843/john-mcginn",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "AM"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 2130.0,
-                "displayValue": "36'"
-              },
-              "team": {
-                "id": "363"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "296410",
-                  "displayName": "Levi Colwill",
-                  "shortName": "L. Colwill",
-                  "fullName": "Levi Colwill",
-                  "jersey": "6",
-                  "team": {
-                    "id": "363"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/296410/levi-colwill",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "CD-L"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 2131.0,
-                "displayValue": "36'"
-              },
-              "team": {
-                "id": "362"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "265958",
-                  "displayName": "Zion Suzuki",
-                  "shortName": "Z. Suzuki",
-                  "fullName": "Zion Suzuki",
-                  "jersey": "1",
-                  "team": {
-                    "id": "362"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/265958/zion-suzuki",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "G"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "70",
-                "text": "Goal"
-              },
-              "clock": {
-                "value": 2177.0,
-                "displayValue": "37'"
-              },
-              "team": {
-                "id": "362"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "382839",
-                  "displayName": "Alysson",
-                  "shortName": "Alysson",
-                  "fullName": "Alysson",
-                  "jersey": "47",
-                  "team": {
-                    "id": "362"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/382839/alysson",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "AM-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 2500.0,
-                "displayValue": "42'"
-              },
-              "team": {
-                "id": "362"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "301524",
-                  "displayName": "João Gomes",
-                  "shortName": "J. Gomes",
-                  "fullName": "João Gomes",
-                  "jersey": "35",
-                  "team": {
-                    "id": "362"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/301524/joao-gomes",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "LM"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "93",
-                "text": "Red Card"
-              },
-              "clock": {
-                "value": 3285.0,
-                "displayValue": "55'"
-              },
-              "team": {
-                "id": "362"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": true,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "301524",
-                  "displayName": "João Gomes",
-                  "shortName": "J. Gomes",
-                  "fullName": "João Gomes",
-                  "jersey": "35",
-                  "team": {
-                    "id": "362"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/301524/joao-gomes",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "LM"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 4037.0,
-                "displayValue": "68'"
-              },
-              "team": {
-                "id": "362"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "382839",
-                  "displayName": "Alysson",
-                  "shortName": "Alysson",
-                  "fullName": "Alysson",
-                  "jersey": "47",
-                  "team": {
-                    "id": "362"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/382839/alysson",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "AM-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 5400.0,
-                "displayValue": "90'+7'"
-              },
-              "team": {
-                "id": "363"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "320760",
-                  "displayName": "Valentín Barco",
-                  "shortName": "V. Barco",
-                  "fullName": "Valentín Barco",
-                  "jersey": "4",
-                  "team": {
-                    "id": "363"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/320760/valentin-barco",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "SUB"
-                }
-              ]
-            }
-          ],
-          "headlines": [
-            {
-              "description": "Aston Villa hung on with 10 men to beat Chelsea 2-0 in a pulsating game at Stamford Bridge to extend their unbeaten Premier League run to 12 games.",
-              "type": "Recap",
-              "shortLinkText": "10-man Villa survive VAR drama to win at Chelsea"
-            }
-          ],
-          "odds": [
-            null
-          ],
-          "wasSuspended": false,
-          "playByPlayAvailable": true,
-          "playByPlayAthletes": true
-        }
-      ],
-      "status": {
-        "clock": 5400.0,
-        "displayClock": "90'+10'",
-        "period": 2,
-        "type": {
-          "id": "28",
-          "name": "STATUS_FULL_TIME",
-          "state": "post",
-          "completed": true,
-          "description": "Full Time",
-          "detail": "FT",
-          "shortDetail": "FT"
-        }
-      },
-      "venue": {
-        "displayName": "Stamford Bridge"
-      },
-      "links": [
-        {
-          "language": "en-US",
-          "rel": [
-            "summary",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/match/_/gameId/401879202/aston-villa-chelsea",
-          "text": "Summary",
-          "shortText": "Summary",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "highlights",
-            "desktop"
-          ],
-          "href": "https://www.espn.com/soccer/video/_/gameId/401879202",
-          "text": "Highlights",
-          "shortText": "Highlights",
-          "isExternal": false,
-          "isPremium": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "recap",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/report/_/gameId/401879202",
-          "text": "Report",
-          "shortText": "Report",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "team-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401879202/league/eng.1",
-          "text": "Team Stats",
-          "shortText": "Team Stats",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "player-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401879202/league/eng.1",
-          "text": "Player Stats",
-          "shortText": "Player Stats",
           "isExternal": false,
           "isPremium": false,
           "isHidden": false
