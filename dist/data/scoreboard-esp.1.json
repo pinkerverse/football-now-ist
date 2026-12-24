@@ -1651,7 +1651,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $164",
-              "numberAvailable": 3862,
+              "numberAvailable": 3829,
               "links": [
                 {
                   "href": "https://www.vividseats.com/real-madrid-tickets-estadio-santiago-bernabeu-1-3-2027--sports-soccer/production/7236275?wsUser=717"
@@ -3746,7 +3746,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 300,
+                "moneyLine": 310,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -3833,7 +3833,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -3861,7 +3861,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-135",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -3891,7 +3891,7 @@
                     "odds": "+310"
                   },
                   "close": {
-                    "odds": "+270",
+                    "odds": "+295",
                     "link": {
                       "rel": [
                         "home",
@@ -3916,7 +3916,7 @@
                     "odds": "-135"
                   },
                   "close": {
-                    "odds": "-125",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "away",
@@ -3941,7 +3941,7 @@
                     "odds": "+295"
                   },
                   "close": {
-                    "odds": "+300",
+                    "odds": "+310",
                     "link": {
                       "rel": [
                         "draw",
@@ -3962,7 +3962,7 @@
                   }
                 }
               },
-              "details": "ATH -125"
+              "details": "ATH -135"
             }
           ],
           "wasSuspended": false,
@@ -5607,7 +5607,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $289",
-              "numberAvailable": 105,
+              "numberAvailable": 100,
               "links": [
                 {
                   "href": "https://www.vividseats.com/rcd-espanyol-tickets-rcde-stadium-1-3-2027--sports-soccer/production/7236607?wsUser=717"
@@ -6091,7 +6091,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 550,
+                "moneyLine": 600,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -6118,7 +6118,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-125",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "over",
@@ -6146,7 +6146,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-110",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "under",
@@ -6178,7 +6178,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "+120",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -6206,7 +6206,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-185",
+                    "odds": "-195",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -6236,7 +6236,7 @@
                     "odds": "+650"
                   },
                   "close": {
-                    "odds": "+900",
+                    "odds": "+950",
                     "link": {
                       "rel": [
                         "home",
@@ -6261,7 +6261,7 @@
                     "odds": "-340"
                   },
                   "close": {
-                    "odds": "-450",
+                    "odds": "-475",
                     "link": {
                       "rel": [
                         "away",
@@ -6286,7 +6286,7 @@
                     "odds": "+500"
                   },
                   "close": {
-                    "odds": "+550",
+                    "odds": "+600",
                     "link": {
                       "rel": [
                         "draw",
@@ -6307,7 +6307,7 @@
                   }
                 }
               },
-              "details": "BAR -450"
+              "details": "BAR -475"
             }
           ],
           "wasSuspended": false,
