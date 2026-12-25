@@ -44,7 +44,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $118",
-              "numberAvailable": 292,
+              "numberAvailable": 284,
               "links": [
                 {
                   "href": "https://www.vividseats.com/sunderland-fc-tickets-stadium-of-light-1-6-2027--sports-soccer/production/7188779?wsUser=717"
@@ -564,8 +564,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $236",
-              "numberAvailable": 335,
+              "summary": "Tickets as low as $152",
+              "numberAvailable": 333,
               "links": [
                 {
                   "href": "https://www.vividseats.com/brighton-and-hove-albion-fc-tickets-american-express-community-stadium-1-2-2027--sports-soccer/production/7188751?wsUser=717"
@@ -2404,8 +2404,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $148",
-              "numberAvailable": 1020,
+              "summary": "Tickets as low as $135",
+              "numberAvailable": 658,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tottenham-hotspur-fc-tickets-tottenham-hotspur-stadium-12-26-2026--sports-soccer/production/7188725?wsUser=717"
@@ -2942,7 +2942,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+110",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "under",
@@ -3002,7 +3002,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-160",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -3187,8 +3187,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $126",
-              "numberAvailable": 258,
+              "summary": "Tickets as low as $127",
+              "numberAvailable": 83,
               "links": [
                 {
                   "href": "https://www.vividseats.com/newcastle-united-fc-tickets-st-james-park-12-26-2026--sports-soccer/production/7188723?wsUser=717"
@@ -3702,7 +3702,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 310,
+                "moneyLine": 300,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -3789,7 +3789,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-110",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -3817,7 +3817,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-125",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -3847,7 +3847,7 @@
                     "odds": "+280"
                   },
                   "close": {
-                    "odds": "+275",
+                    "odds": "+265",
                     "link": {
                       "rel": [
                         "home",
@@ -3872,7 +3872,7 @@
                     "odds": "-125"
                   },
                   "close": {
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "away",
@@ -3897,7 +3897,7 @@
                     "odds": "+300"
                   },
                   "close": {
-                    "odds": "+310",
+                    "odds": "+300",
                     "link": {
                       "rel": [
                         "draw",
@@ -3918,7 +3918,7 @@
                   }
                 }
               },
-              "details": "MNC -115"
+              "details": "MNC -110"
             }
           ],
           "wasSuspended": false,
@@ -4002,8 +4002,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $455",
-              "numberAvailable": 12,
+              "summary": "Tickets as low as $229",
+              "numberAvailable": 20,
               "links": [
                 {
                   "href": "https://www.vividseats.com/hull-city-afc-tickets-mkm-stadium-12-26-2026--sports-soccer/production/7188717?wsUser=717"
@@ -4496,7 +4496,7 @@
           "details": [],
           "odds": [
             {
-              "overUnder": 2.5,
+              "overUnder": 3.5,
               "link": {
                 "language": "en-US",
                 "rel": [
@@ -4517,7 +4517,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 350,
+                "moneyLine": 380,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -4543,14 +4543,14 @@
                     "odds": "-175"
                   },
                   "close": {
-                    "line": "o2.5",
-                    "odds": "-170",
+                    "line": "o3.5",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "over",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195514%3Foutcomes%3D0OU87686651O250_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195514%3Foutcomes%3D0OU87686651O350_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -4559,7 +4559,7 @@
                           "gameId": 401878733,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:2.5"
+                          "betDetails": "Over:3.5"
                         }
                       }
                     }
@@ -4571,14 +4571,14 @@
                     "odds": "+130"
                   },
                   "close": {
-                    "line": "u2.5",
-                    "odds": "+140",
+                    "line": "u3.5",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "under",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195514%3Foutcomes%3D0OU87686651U250_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195514%3Foutcomes%3D0OU87686651U350_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -4587,7 +4587,7 @@
                           "gameId": 401878733,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:2.5"
+                          "betDetails": "Under:3.5"
                         }
                       }
                     }
@@ -4604,7 +4604,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-190",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -4632,7 +4632,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+135",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -4662,7 +4662,7 @@
                     "odds": "+475"
                   },
                   "close": {
-                    "odds": "+475",
+                    "odds": "+500",
                     "link": {
                       "rel": [
                         "home",
@@ -4687,7 +4687,7 @@
                     "odds": "-205"
                   },
                   "close": {
-                    "odds": "-185",
+                    "odds": "-210",
                     "link": {
                       "rel": [
                         "away",
@@ -4712,7 +4712,7 @@
                     "odds": "+350"
                   },
                   "close": {
-                    "odds": "+350",
+                    "odds": "+380",
                     "link": {
                       "rel": [
                         "draw",
@@ -4733,7 +4733,7 @@
                   }
                 }
               },
-              "details": "LIV -185"
+              "details": "LIV -210"
             }
           ],
           "wasSuspended": false,
@@ -4817,8 +4817,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $78",
-              "numberAvailable": 403,
+              "summary": "Tickets as low as $100",
+              "numberAvailable": 174,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fulham-fc-tickets-craven-cottage-12-26-2026--sports-soccer/production/7188715?wsUser=717"
@@ -5300,7 +5300,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 270,
+                "moneyLine": 275,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -5387,7 +5387,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -5415,7 +5415,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-120",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -5445,7 +5445,7 @@
                     "odds": "+265"
                   },
                   "close": {
-                    "odds": "+300",
+                    "odds": "+320",
                     "link": {
                       "rel": [
                         "home",
@@ -5470,7 +5470,7 @@
                     "odds": "-105"
                   },
                   "close": {
-                    "odds": "-110",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "away",
@@ -5495,7 +5495,7 @@
                     "odds": "+255"
                   },
                   "close": {
-                    "odds": "+270",
+                    "odds": "+275",
                     "link": {
                       "rel": [
                         "draw",
@@ -5516,7 +5516,7 @@
                   }
                 }
               },
-              "details": "BHA -110"
+              "details": "BHA -115"
             }
           ],
           "wasSuspended": false,
@@ -5600,8 +5600,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $185",
-              "numberAvailable": 449,
+              "summary": "Tickets as low as $250",
+              "numberAvailable": 185,
               "links": [
                 {
                   "href": "https://www.vividseats.com/crystal-palace-fc-tickets-selhurst-park-stadium-12-26-2026--sports-soccer/production/7188711?wsUser=717"
@@ -6399,7 +6399,7 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $327",
+              "summary": "Tickets as low as $292",
               "numberAvailable": 30,
               "links": [
                 {
@@ -7213,8 +7213,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $147",
-              "numberAvailable": 1051,
+              "summary": "Tickets as low as $204",
+              "numberAvailable": 1007,
               "links": [
                 {
                   "href": "https://www.vividseats.com/aston-villa-fc-tickets-villa-park-12-26-2026--sports-soccer/production/7188707?wsUser=717"
@@ -7782,7 +7782,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "under",
@@ -7872,7 +7872,7 @@
                     "odds": "+125"
                   },
                   "close": {
-                    "odds": "+120",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "home",
@@ -7897,7 +7897,7 @@
                     "odds": "+200"
                   },
                   "close": {
-                    "odds": "+225",
+                    "odds": "+235",
                     "link": {
                       "rel": [
                         "away",
@@ -7943,7 +7943,7 @@
                   }
                 }
               },
-              "details": "AVL +120"
+              "details": "AVL +115"
             }
           ],
           "wasSuspended": false,
@@ -8548,8 +8548,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $119",
-              "numberAvailable": 5494,
+              "summary": "Tickets as low as $117",
+              "numberAvailable": 5516,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-united-fc-tickets-old-trafford-football-ground-1-6-2027--sports-soccer/production/7188775?wsUser=717"
@@ -9070,7 +9070,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $255",
-              "numberAvailable": 265,
+              "numberAvailable": 269,
               "links": [
                 {
                   "href": "https://www.vividseats.com/leeds-united-fc-tickets-elland-road-1-6-2027--sports-soccer/production/7188773?wsUser=717"
@@ -9591,7 +9591,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $172",
-              "numberAvailable": 90,
+              "numberAvailable": 88,
               "links": [
                 {
                   "href": "https://www.vividseats.com/ipswich-town-fc-tickets-portman-road-stadium-1-6-2027--sports-soccer/production/7188771?wsUser=717"
@@ -10112,7 +10112,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $121",
-              "numberAvailable": 1600,
+              "numberAvailable": 1635,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fulham-fc-tickets-craven-cottage-1-6-2027--sports-soccer/production/7188769?wsUser=717"
@@ -10633,7 +10633,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $110",
-              "numberAvailable": 932,
+              "numberAvailable": 1128,
               "links": [
                 {
                   "href": "https://www.vividseats.com/everton-fc-tickets-goodison-park-1-6-2027--sports-soccer/production/7188767?wsUser=717"
@@ -11154,7 +11154,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $128",
-              "numberAvailable": 1680,
+              "numberAvailable": 1674,
               "links": [
                 {
                   "href": "https://www.vividseats.com/crystal-palace-fc-tickets-selhurst-park-stadium-1-6-2027--sports-soccer/production/7188765?wsUser=717"
@@ -11675,7 +11675,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $107",
-              "numberAvailable": 297,
+              "numberAvailable": 367,
               "links": [
                 {
                   "href": "https://www.vividseats.com/brighton-and-hove-albion-fc-tickets-american-express-community-stadium-1-6-2027--sports-soccer/production/7188763?wsUser=717"
@@ -12195,8 +12195,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $174",
-              "numberAvailable": 5997,
+              "summary": "Tickets as low as $173",
+              "numberAvailable": 5908,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arsenal-fc-tickets-emirates-stadium-1-6-2027--sports-soccer/production/7188363?wsUser=717"
@@ -12717,7 +12717,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $103",
-              "numberAvailable": 294,
+              "numberAvailable": 286,
               "links": [
                 {
                   "href": "https://www.vividseats.com/sunderland-fc-tickets-stadium-of-light-1-2-2027--sports-soccer/production/7188761?wsUser=717"
@@ -13238,7 +13238,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $158",
-              "numberAvailable": 170,
+              "numberAvailable": 160,
               "links": [
                 {
                   "href": "https://www.vividseats.com/nottingham-forest-fc-tickets-the-city-ground-1-2-2027--sports-soccer/production/7188759?wsUser=717"
@@ -13759,7 +13759,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $115",
-              "numberAvailable": 4440,
+              "numberAvailable": 4397,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-city-fc-tickets-etihad-stadium-1-2-2027--sports-soccer/production/7188401?wsUser=717"
@@ -14279,8 +14279,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $228",
-              "numberAvailable": 967,
+              "summary": "Tickets as low as $229",
+              "numberAvailable": 972,
               "links": [
                 {
                   "href": "https://www.vividseats.com/liverpool-fc-tickets-anfield-stadium-1-2-2027--sports-soccer/production/7188757?wsUser=717"
@@ -14801,7 +14801,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $229",
-              "numberAvailable": 74,
+              "numberAvailable": 71,
               "links": [
                 {
                   "href": "https://www.vividseats.com/leeds-united-fc-tickets-elland-road-1-2-2027--sports-soccer/production/7188755?wsUser=717"
@@ -15321,8 +15321,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $230",
-              "numberAvailable": 2619,
+              "summary": "Tickets as low as $229",
+              "numberAvailable": 2624,
               "links": [
                 {
                   "href": "https://www.vividseats.com/chelsea-fc-tickets-stamford-bridge-1-2-2027--sports-soccer/production/7188753?wsUser=717"
@@ -16363,8 +16363,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $189",
-              "numberAvailable": 9211,
+              "summary": "Tickets as low as $195",
+              "numberAvailable": 7842,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arsenal-fc-tickets-emirates-stadium-1-2-2027--sports-soccer/production/7188361?wsUser=717"
@@ -16884,8 +16884,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $139",
-              "numberAvailable": 2120,
+              "summary": "Tickets as low as $137",
+              "numberAvailable": 1290,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tottenham-hotspur-fc-tickets-tottenham-hotspur-stadium-12-30-2026--sports-soccer/production/7188745?wsUser=717"
@@ -17668,7 +17668,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $137",
-              "numberAvailable": 386,
+              "numberAvailable": 382,
               "links": [
                 {
                   "href": "https://www.vividseats.com/newcastle-united-fc-tickets-st-james-park-12-30-2026--sports-soccer/production/7188743?wsUser=717"
@@ -18428,7 +18428,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $123",
-              "numberAvailable": 5345,
+              "numberAvailable": 5289,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-united-fc-tickets-old-trafford-football-ground-12-30-2026--sports-soccer/production/7188741?wsUser=717"
@@ -19188,7 +19188,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $143",
-              "numberAvailable": 58,
+              "numberAvailable": 64,
               "links": [
                 {
                   "href": "https://www.vividseats.com/ipswich-town-fc-tickets-portman-road-stadium-12-30-2026--sports-soccer/production/7188739?wsUser=717"
@@ -20745,8 +20745,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $174",
-              "numberAvailable": 982,
+              "summary": "Tickets as low as $240",
+              "numberAvailable": 822,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fulham-fc-tickets-craven-cottage-12-30-2026--sports-soccer/production/7188735?wsUser=717"
@@ -21505,8 +21505,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $120",
-              "numberAvailable": 689,
+              "summary": "Tickets as low as $126",
+              "numberAvailable": 634,
               "links": [
                 {
                   "href": "https://www.vividseats.com/everton-fc-tickets-goodison-park-12-30-2026--sports-soccer/production/7188733?wsUser=717"
@@ -22304,8 +22304,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $135",
-              "numberAvailable": 1281,
+              "summary": "Tickets as low as $145",
+              "numberAvailable": 1251,
               "links": [
                 {
                   "href": "https://www.vividseats.com/crystal-palace-fc-tickets-selhurst-park-stadium-12-30-2026--sports-soccer/production/7188731?wsUser=717"
@@ -23088,7 +23088,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $199",
-              "numberAvailable": 1324,
+              "numberAvailable": 1301,
               "links": [
                 {
                   "href": "https://www.vividseats.com/aston-villa-fc-tickets-villa-park-12-30-2026--sports-soccer/production/7188727?wsUser=717"
@@ -23847,8 +23847,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $150",
-              "numberAvailable": 5274,
+              "summary": "Tickets as low as $182",
+              "numberAvailable": 3534,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-united-fc-tickets-old-trafford-football-ground-12-26-2026--sports-soccer/production/7188721?wsUser=717"
@@ -24373,7 +24373,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-155",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "over",
@@ -24401,7 +24401,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+125",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "under",
@@ -24461,7 +24461,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-130",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -24516,7 +24516,7 @@
                     "odds": "+220"
                   },
                   "close": {
-                    "odds": "+250",
+                    "odds": "+240",
                     "link": {
                       "rel": [
                         "away",
@@ -24646,8 +24646,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $63",
-              "numberAvailable": 39,
+              "summary": "Tickets as low as $188",
+              "numberAvailable": 16,
               "links": [
                 {
                   "href": "https://www.vividseats.com/ipswich-town-fc-tickets-portman-road-stadium-12-26-2026--sports-soccer/production/7188719?wsUser=717"
@@ -25129,7 +25129,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 320,
+                "moneyLine": 330,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -25216,7 +25216,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+115",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -25244,7 +25244,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-160",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -25274,7 +25274,7 @@
                     "odds": "+285"
                   },
                   "close": {
-                    "odds": "+360",
+                    "odds": "+370",
                     "link": {
                       "rel": [
                         "home",
@@ -25299,7 +25299,7 @@
                     "odds": "-125"
                   },
                   "close": {
-                    "odds": "-145",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "away",
@@ -25324,7 +25324,7 @@
                     "odds": "+295"
                   },
                   "close": {
-                    "odds": "+320",
+                    "odds": "+330",
                     "link": {
                       "rel": [
                         "draw",
@@ -25345,7 +25345,7 @@
                   }
                 }
               },
-              "details": "BRE -145"
+              "details": "BRE -150"
             }
           ],
           "wasSuspended": false,
@@ -25429,8 +25429,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $114",
-              "numberAvailable": 231,
+              "summary": "Tickets as low as $118",
+              "numberAvailable": 140,
               "links": [
                 {
                   "href": "https://www.vividseats.com/everton-fc-tickets-goodison-park-12-26-2026--sports-soccer/production/7188713?wsUser=717"
@@ -25928,7 +25928,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 245,
+                "moneyLine": 240,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -26015,7 +26015,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-125",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -26043,7 +26043,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-110",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -26073,7 +26073,7 @@
                     "odds": "-105"
                   },
                   "close": {
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "home",
@@ -26098,7 +26098,7 @@
                     "odds": "+290"
                   },
                   "close": {
-                    "odds": "+350",
+                    "odds": "+330",
                     "link": {
                       "rel": [
                         "away",
@@ -26123,7 +26123,7 @@
                     "odds": "+235"
                   },
                   "close": {
-                    "odds": "+245",
+                    "odds": "+240",
                     "link": {
                       "rel": [
                         "draw",
@@ -26144,7 +26144,7 @@
                   }
                 }
               },
-              "details": "EVE -115"
+              "details": "EVE -110"
             }
           ],
           "wasSuspended": false,
