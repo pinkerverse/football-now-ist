@@ -2405,7 +2405,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $135",
-              "numberAvailable": 658,
+              "numberAvailable": 617,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tottenham-hotspur-fc-tickets-tottenham-hotspur-stadium-12-26-2026--sports-soccer/production/7188725?wsUser=717"
@@ -2887,7 +2887,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 255,
+                "moneyLine": 250,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -2942,7 +2942,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "under",
@@ -3057,7 +3057,7 @@
                     "odds": "+235"
                   },
                   "close": {
-                    "odds": "+210",
+                    "odds": "+220",
                     "link": {
                       "rel": [
                         "away",
@@ -3082,7 +3082,7 @@
                     "odds": "+245"
                   },
                   "close": {
-                    "odds": "+255",
+                    "odds": "+250",
                     "link": {
                       "rel": [
                         "draw",
@@ -3188,7 +3188,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $127",
-              "numberAvailable": 83,
+              "numberAvailable": 89,
               "links": [
                 {
                   "href": "https://www.vividseats.com/newcastle-united-fc-tickets-st-james-park-12-26-2026--sports-soccer/production/7188723?wsUser=717"
@@ -4818,7 +4818,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $100",
-              "numberAvailable": 174,
+              "numberAvailable": 176,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fulham-fc-tickets-craven-cottage-12-26-2026--sports-soccer/production/7188715?wsUser=717"
@@ -7214,7 +7214,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $204",
-              "numberAvailable": 1007,
+              "numberAvailable": 22,
               "links": [
                 {
                   "href": "https://www.vividseats.com/aston-villa-fc-tickets-villa-park-12-26-2026--sports-soccer/production/7188707?wsUser=717"
@@ -7782,7 +7782,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+100",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "under",
@@ -7842,7 +7842,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-150",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "awaySpread",
