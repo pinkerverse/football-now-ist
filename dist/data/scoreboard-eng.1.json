@@ -13696,8 +13696,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $173",
-              "numberAvailable": 132,
+              "summary": "Tickets as low as $215",
+              "numberAvailable": 107,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tottenham-hotspur-fc-tickets-tottenham-hotspur-stadium-12-30-2026--sports-soccer/production/7188745?wsUser=717"
@@ -14179,7 +14179,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 245,
+                "moneyLine": 240,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -14206,7 +14206,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-130",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "over",
@@ -14234,7 +14234,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "under",
@@ -14266,7 +14266,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-155",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -14294,7 +14294,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+110",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -14324,7 +14324,7 @@
                     "odds": "+150"
                   },
                   "close": {
-                    "odds": "+220",
+                    "odds": "+205",
                     "link": {
                       "rel": [
                         "home",
@@ -14349,7 +14349,7 @@
                     "odds": "+160"
                   },
                   "close": {
-                    "odds": "+125",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "away",
@@ -14374,7 +14374,7 @@
                     "odds": "+255"
                   },
                   "close": {
-                    "odds": "+245",
+                    "odds": "+240",
                     "link": {
                       "rel": [
                         "draw",
@@ -14395,7 +14395,7 @@
                   }
                 }
               },
-              "details": "BHA +125"
+              "details": "BHA +135"
             }
           ],
           "wasSuspended": false,
@@ -17326,7 +17326,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 260,
+                "moneyLine": 250,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -17353,7 +17353,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "over",
@@ -17381,7 +17381,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "under",
@@ -17441,7 +17441,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -17471,7 +17471,7 @@
                     "odds": "+370"
                   },
                   "close": {
-                    "odds": "+370",
+                    "odds": "+360",
                     "link": {
                       "rel": [
                         "home",
@@ -17496,7 +17496,7 @@
                     "odds": "-135"
                   },
                   "close": {
-                    "odds": "-125",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "away",
@@ -17521,7 +17521,7 @@
                     "odds": "+260"
                   },
                   "close": {
-                    "odds": "+260",
+                    "odds": "+250",
                     "link": {
                       "rel": [
                         "draw",
@@ -17542,7 +17542,7 @@
                   }
                 }
               },
-              "details": "LEE -125"
+              "details": "LEE -120"
             }
           ],
           "wasSuspended": false,
@@ -18409,8 +18409,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $131",
-              "numberAvailable": 138,
+              "summary": "Tickets as low as $154",
+              "numberAvailable": 82,
               "links": [
                 {
                   "href": "https://www.vividseats.com/everton-fc-tickets-goodison-park-12-30-2026--sports-soccer/production/7188733?wsUser=717"
@@ -18935,7 +18935,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-170",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "over",
@@ -19053,7 +19053,7 @@
                     "odds": "+350"
                   },
                   "close": {
-                    "odds": "+400",
+                    "odds": "+425",
                     "link": {
                       "rel": [
                         "home",
