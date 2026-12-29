@@ -13696,8 +13696,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $168",
-              "numberAvailable": 209,
+              "summary": "Tickets as low as $173",
+              "numberAvailable": 132,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tottenham-hotspur-fc-tickets-tottenham-hotspur-stadium-12-30-2026--sports-soccer/production/7188745?wsUser=717"
@@ -14179,7 +14179,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 240,
+                "moneyLine": 245,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -14206,7 +14206,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-120",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "over",
@@ -14234,7 +14234,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "under",
@@ -14266,7 +14266,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-190",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -14294,7 +14294,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+135",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -14324,7 +14324,7 @@
                     "odds": "+150"
                   },
                   "close": {
-                    "odds": "+190",
+                    "odds": "+220",
                     "link": {
                       "rel": [
                         "home",
@@ -14349,7 +14349,7 @@
                     "odds": "+160"
                   },
                   "close": {
-                    "odds": "+145",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "away",
@@ -14374,7 +14374,7 @@
                     "odds": "+255"
                   },
                   "close": {
-                    "odds": "+240",
+                    "odds": "+245",
                     "link": {
                       "rel": [
                         "draw",
@@ -14395,7 +14395,7 @@
                   }
                 }
               },
-              "details": "BHA +145"
+              "details": "BHA +125"
             }
           ],
           "wasSuspended": false,
@@ -17326,7 +17326,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 255,
+                "moneyLine": 260,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -17413,7 +17413,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -17441,7 +17441,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-125",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -17471,7 +17471,7 @@
                     "odds": "+370"
                   },
                   "close": {
-                    "odds": "+340",
+                    "odds": "+370",
                     "link": {
                       "rel": [
                         "home",
@@ -17496,7 +17496,7 @@
                     "odds": "-135"
                   },
                   "close": {
-                    "odds": "-115",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "away",
@@ -17521,7 +17521,7 @@
                     "odds": "+260"
                   },
                   "close": {
-                    "odds": "+255",
+                    "odds": "+260",
                     "link": {
                       "rel": [
                         "draw",
@@ -17542,7 +17542,7 @@
                   }
                 }
               },
-              "details": "LEE -115"
+              "details": "LEE -125"
             }
           ],
           "wasSuspended": false,
@@ -18410,7 +18410,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $131",
-              "numberAvailable": 132,
+              "numberAvailable": 138,
               "links": [
                 {
                   "href": "https://www.vividseats.com/everton-fc-tickets-goodison-park-12-30-2026--sports-soccer/production/7188733?wsUser=717"
@@ -18963,7 +18963,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+135",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "under",
@@ -18995,7 +18995,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+125",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -19078,7 +19078,7 @@
                     "odds": "-150"
                   },
                   "close": {
-                    "odds": "-160",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "away",
@@ -19124,7 +19124,7 @@
                   }
                 }
               },
-              "details": "MNC -160"
+              "details": "MNC -165"
             }
           ],
           "wasSuspended": false,
