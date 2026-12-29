@@ -43,8 +43,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $89",
-              "numberAvailable": 484,
+              "summary": "Tickets as low as $85",
+              "numberAvailable": 102,
               "links": [
                 {
                   "href": "https://www.vividseats.com/valencia-cf-tickets-mestalla-stadium-1-10-2027--sports-soccer/production/7236637?wsUser=717"
@@ -2910,7 +2910,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 550,
+                "moneyLine": 500,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -2937,7 +2937,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "over",
@@ -2965,7 +2965,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "under",
@@ -2997,7 +2997,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "+110",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -3025,7 +3025,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-170",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -3080,7 +3080,7 @@
                     "odds": "-370"
                   },
                   "close": {
-                    "odds": "-400",
+                    "odds": "-390",
                     "link": {
                       "rel": [
                         "away",
@@ -3105,7 +3105,7 @@
                     "odds": "+500"
                   },
                   "close": {
-                    "odds": "+550",
+                    "odds": "+500",
                     "link": {
                       "rel": [
                         "draw",
@@ -3126,7 +3126,7 @@
                   }
                 }
               },
-              "details": "BAR -400"
+              "details": "BAR -390"
             }
           ],
           "wasSuspended": false,
@@ -5586,8 +5586,8 @@
               ]
             },
             {
-              "summary": "Tickets as low as $90",
-              "numberAvailable": 300,
+              "summary": "Tickets as low as $79",
+              "numberAvailable": 288,
               "links": [
                 {
                   "href": "https://www.vividseats.com/atletico-madrid-tickets-riyadh-air-metropolitano-1-9-2027--sports-soccer/production/8078847?wsUser=717"
@@ -7706,7 +7706,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-140",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "over",
@@ -7734,7 +7734,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+100",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "under",
@@ -7766,7 +7766,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+120",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -7794,7 +7794,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-185",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -7824,7 +7824,7 @@
                     "odds": "+135"
                   },
                   "close": {
-                    "odds": "+135",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "home",
@@ -7849,7 +7849,7 @@
                     "odds": "+180"
                   },
                   "close": {
-                    "odds": "+180",
+                    "odds": "+185",
                     "link": {
                       "rel": [
                         "away",
@@ -7895,7 +7895,7 @@
                   }
                 }
               },
-              "details": "ALA +135"
+              "details": "ALA +130"
             }
           ],
           "wasSuspended": false,
@@ -7980,7 +7980,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $81",
-              "numberAvailable": 22,
+              "numberAvailable": 29,
               "links": [
                 {
                   "href": "https://www.vividseats.com/villarreal-cf-tickets-estadio-de-la-ceramica-1-3-2027--sports-soccer/production/7236619?wsUser=717"
@@ -8552,7 +8552,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+125",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "under",
@@ -8642,7 +8642,7 @@
                     "odds": "-120"
                   },
                   "close": {
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "home",
@@ -8667,7 +8667,7 @@
                     "odds": "+280"
                   },
                   "close": {
-                    "odds": "+255",
+                    "odds": "+265",
                     "link": {
                       "rel": [
                         "away",
@@ -8713,7 +8713,7 @@
                   }
                 }
               },
-              "details": "VIL -105"
+              "details": "VIL -110"
             }
           ],
           "wasSuspended": false,
@@ -9268,7 +9268,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 310,
+                "moneyLine": 320,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -9295,7 +9295,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-160",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "over",
@@ -9355,7 +9355,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-170",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -9383,7 +9383,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+115",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -9413,7 +9413,7 @@
                     "odds": "-135"
                   },
                   "close": {
-                    "odds": "-150",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "home",
@@ -9438,7 +9438,7 @@
                     "odds": "+320"
                   },
                   "close": {
-                    "odds": "+370",
+                    "odds": "+380",
                     "link": {
                       "rel": [
                         "away",
@@ -9463,7 +9463,7 @@
                     "odds": "+290"
                   },
                   "close": {
-                    "odds": "+310",
+                    "odds": "+320",
                     "link": {
                       "rel": [
                         "draw",
@@ -9484,7 +9484,7 @@
                   }
                 }
               },
-              "details": "RSO -150"
+              "details": "RSO -155"
             }
           ],
           "wasSuspended": false,
@@ -9568,8 +9568,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $167",
-              "numberAvailable": 4384,
+              "summary": "Tickets as low as $166",
+              "numberAvailable": 2953,
               "links": [
                 {
                   "href": "https://www.vividseats.com/real-madrid-tickets-estadio-santiago-bernabeu-1-3-2027--sports-soccer/production/7236275?wsUser=717"
@@ -10098,7 +10098,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-120",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "over",
@@ -10126,7 +10126,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "under",
@@ -10158,7 +10158,7 @@
                   },
                   "close": {
                     "line": "-2.5",
-                    "odds": "-120",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -10186,7 +10186,7 @@
                   },
                   "close": {
                     "line": "+2.5",
-                    "odds": "-120",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -10241,7 +10241,7 @@
                     "odds": "+1600"
                   },
                   "close": {
-                    "odds": "+1800",
+                    "odds": "+1900",
                     "link": {
                       "rel": [
                         "away",
@@ -10930,7 +10930,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "under",
@@ -11751,7 +11751,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -11779,7 +11779,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-150",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -11809,7 +11809,7 @@
                     "odds": "+310"
                   },
                   "close": {
-                    "odds": "+310",
+                    "odds": "+320",
                     "link": {
                       "rel": [
                         "home",
@@ -11834,7 +11834,7 @@
                     "odds": "-135"
                   },
                   "close": {
-                    "odds": "-135",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "away",
@@ -11880,7 +11880,7 @@
                   }
                 }
               },
-              "details": "ATH -135"
+              "details": "ATH -140"
             }
           ],
           "wasSuspended": false,
@@ -12521,14 +12521,14 @@
                     "odds": "-215"
                   },
                   "close": {
-                    "line": "+0.5",
-                    "odds": "-210",
+                    "line": "-0.5",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195665%3Foutcomes%3D0HC87687156P50_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195665%3Foutcomes%3D0HC87687156N50_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -12537,7 +12537,7 @@
                           "gameId": 401882752,
                           "betSide": "home",
                           "betType": "straight",
-                          "betDetails": "Spread:MCF+0.5"
+                          "betDetails": "Spread:MCF-0.5"
                         }
                       }
                     }
@@ -12549,14 +12549,14 @@
                     "odds": "+135"
                   },
                   "close": {
-                    "line": "-0.5",
-                    "odds": "+140",
+                    "line": "+0.5",
+                    "odds": "-200",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195665%3Foutcomes%3D0HC87687156N50_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195665%3Foutcomes%3D0HC87687156P50_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -12565,7 +12565,7 @@
                           "gameId": 401882752,
                           "betSide": "away",
                           "betType": "straight",
-                          "betDetails": "Spread:ELC-0.5"
+                          "betDetails": "Spread:ELC+0.5"
                         }
                       }
                     }
@@ -12580,7 +12580,7 @@
                     "odds": "+155"
                   },
                   "close": {
-                    "odds": "+155",
+                    "odds": "+150",
                     "link": {
                       "rel": [
                         "home",
@@ -12605,7 +12605,7 @@
                     "odds": "+155"
                   },
                   "close": {
-                    "odds": "+160",
+                    "odds": "+165",
                     "link": {
                       "rel": [
                         "away",
@@ -12651,7 +12651,7 @@
                   }
                 }
               },
-              "details": "MCF +155"
+              "details": "MCF +150"
             }
           ],
           "wasSuspended": false,
@@ -13311,7 +13311,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+140",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -13339,7 +13339,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-205",
+                    "odds": "-200",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -13394,7 +13394,7 @@
                     "odds": "+165"
                   },
                   "close": {
-                    "odds": "+175",
+                    "odds": "+180",
                     "link": {
                       "rel": [
                         "away",
@@ -13524,8 +13524,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $281",
-              "numberAvailable": 98,
+              "summary": "Tickets as low as $261",
+              "numberAvailable": 118,
               "links": [
                 {
                   "href": "https://www.vividseats.com/rcd-espanyol-tickets-rcde-stadium-1-3-2027--sports-soccer/production/7236607?wsUser=717"
@@ -14114,7 +14114,7 @@
                   },
                   "close": {
                     "line": "+2.5",
-                    "odds": "-175",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -14142,7 +14142,7 @@
                   },
                   "close": {
                     "line": "-2.5",
-                    "odds": "+120",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -14172,7 +14172,7 @@
                     "odds": "+650"
                   },
                   "close": {
-                    "odds": "+1100",
+                    "odds": "+1200",
                     "link": {
                       "rel": [
                         "home",
@@ -14197,7 +14197,7 @@
                     "odds": "-340"
                   },
                   "close": {
-                    "odds": "-525",
+                    "odds": "-575",
                     "link": {
                       "rel": [
                         "away",
@@ -14243,7 +14243,7 @@
                   }
                 }
               },
-              "details": "BAR -525"
+              "details": "BAR -575"
             }
           ],
           "wasSuspended": false,
@@ -15647,7 +15647,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-160",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "over",
@@ -15790,7 +15790,7 @@
                     "odds": "+360"
                   },
                   "close": {
-                    "odds": "+370",
+                    "odds": "+350",
                     "link": {
                       "rel": [
                         "away",
