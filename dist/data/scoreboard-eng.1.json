@@ -43,8 +43,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $109",
-              "numberAvailable": 283,
+              "summary": "Tickets as low as $100",
+              "numberAvailable": 272,
               "links": [
                 {
                   "href": "https://www.vividseats.com/sunderland-fc-tickets-stadium-of-light-1-6-2027--sports-soccer/production/7188779?wsUser=717"
@@ -565,7 +565,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $140",
-              "numberAvailable": 270,
+              "numberAvailable": 132,
               "links": [
                 {
                   "href": "https://www.vividseats.com/brighton-and-hove-albion-fc-tickets-american-express-community-stadium-1-2-2027--sports-soccer/production/7188751?wsUser=717"
@@ -583,8 +583,47 @@
           },
           "altGameNote": "English Premier League",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "USA Net"
+              },
+              "lang": "en",
+              "region": "us"
+            },
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Tele"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "USA Net",
+                "Tele"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -1039,7 +1078,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 310,
+                "moneyLine": 330,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -1066,7 +1105,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+125",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "over",
@@ -1126,7 +1165,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-160",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -1154,7 +1193,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+110",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -1184,7 +1223,7 @@
                     "odds": "-165"
                   },
                   "close": {
-                    "odds": "-145",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "home",
@@ -1209,7 +1248,7 @@
                     "odds": "+390"
                   },
                   "close": {
-                    "odds": "+350",
+                    "odds": "+360",
                     "link": {
                       "rel": [
                         "away",
@@ -1234,7 +1273,7 @@
                     "odds": "+330"
                   },
                   "close": {
-                    "odds": "+310",
+                    "odds": "+330",
                     "link": {
                       "rel": [
                         "draw",
@@ -1255,7 +1294,7 @@
                   }
                 }
               },
-              "details": "BHA -145"
+              "details": "BHA -150"
             }
           ],
           "wasSuspended": false,
@@ -1358,8 +1397,31 @@
           },
           "altGameNote": "English Premier League",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "NBC"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "NBC"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -1799,7 +1861,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 270,
+                "moneyLine": 275,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -1826,7 +1888,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-170",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "over",
@@ -1914,7 +1976,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-160",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -1969,7 +2031,7 @@
                     "odds": "+205"
                   },
                   "close": {
-                    "odds": "+200",
+                    "odds": "+205",
                     "link": {
                       "rel": [
                         "away",
@@ -1994,7 +2056,7 @@
                     "odds": "+275"
                   },
                   "close": {
-                    "odds": "+270",
+                    "odds": "+275",
                     "link": {
                       "rel": [
                         "draw",
@@ -2075,7 +2137,7 @@
           "startDate": "2026-12-30T19:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
             "clock": 0.0,
             "displayClock": "0'",
@@ -2267,7 +2329,53 @@
                   "id": "1680"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -2473,7 +2581,53 @@
                   "id": "9658"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -2597,7 +2751,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 310,
+                "moneyLine": 290,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -2624,7 +2778,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-165",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "over",
@@ -2652,7 +2806,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+130",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "under",
@@ -2684,7 +2838,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -2712,7 +2866,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-150",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -2742,7 +2896,7 @@
                     "odds": "+275"
                   },
                   "close": {
-                    "odds": "+340",
+                    "odds": "+320",
                     "link": {
                       "rel": [
                         "home",
@@ -2767,7 +2921,7 @@
                     "odds": "-125"
                   },
                   "close": {
-                    "odds": "-135",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "away",
@@ -2792,7 +2946,7 @@
                     "odds": "+300"
                   },
                   "close": {
-                    "odds": "+310",
+                    "odds": "+290",
                     "link": {
                       "rel": [
                         "draw",
@@ -2813,7 +2967,7 @@
                   }
                 }
               },
-              "details": "BRE -135"
+              "details": "BRE -125"
             }
           ],
           "wasSuspended": false,
@@ -2898,7 +3052,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $121",
-              "numberAvailable": 192,
+              "numberAvailable": 196,
               "links": [
                 {
                   "href": "https://www.vividseats.com/nottingham-forest-fc-tickets-the-city-ground-1-6-2027--sports-soccer/production/7188777?wsUser=717"
@@ -3418,8 +3572,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $119",
-              "numberAvailable": 6742,
+              "summary": "Tickets as low as $118",
+              "numberAvailable": 6856,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-united-fc-tickets-old-trafford-football-ground-1-6-2027--sports-soccer/production/7188775?wsUser=717"
@@ -3940,7 +4094,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $221",
-              "numberAvailable": 273,
+              "numberAvailable": 266,
               "links": [
                 {
                   "href": "https://www.vividseats.com/leeds-united-fc-tickets-elland-road-1-6-2027--sports-soccer/production/7188773?wsUser=717"
@@ -4093,8 +4247,8 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "9",
-                      "value": 9.0,
+                      "displayValue": "10",
+                      "value": 10.0,
                       "athlete": {
                         "id": "197717",
                         "displayName": "Dominic Calvert-Lewin",
@@ -4133,8 +4287,8 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "9",
-                      "value": 9.0,
+                      "displayValue": "10",
+                      "value": 10.0,
                       "athlete": {
                         "id": "197717",
                         "displayName": "Dominic Calvert-Lewin",
@@ -4461,7 +4615,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $172",
-              "numberAvailable": 74,
+              "numberAvailable": 76,
               "links": [
                 {
                   "href": "https://www.vividseats.com/ipswich-town-fc-tickets-portman-road-stadium-1-6-2027--sports-soccer/production/7188771?wsUser=717"
@@ -4981,8 +5135,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $142",
-              "numberAvailable": 1566,
+              "summary": "Tickets as low as $133",
+              "numberAvailable": 1580,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fulham-fc-tickets-craven-cottage-1-6-2027--sports-soccer/production/7188769?wsUser=717"
@@ -5502,8 +5656,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $110",
-              "numberAvailable": 1517,
+              "summary": "Tickets as low as $109",
+              "numberAvailable": 1509,
               "links": [
                 {
                   "href": "https://www.vividseats.com/everton-fc-tickets-goodison-park-1-6-2027--sports-soccer/production/7188767?wsUser=717"
@@ -6023,8 +6177,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $144",
-              "numberAvailable": 1638,
+              "summary": "Tickets as low as $127",
+              "numberAvailable": 1637,
               "links": [
                 {
                   "href": "https://www.vividseats.com/crystal-palace-fc-tickets-selhurst-park-stadium-1-6-2027--sports-soccer/production/7188765?wsUser=717"
@@ -6544,7 +6698,7 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $96",
+              "summary": "Tickets as low as $151",
               "numberAvailable": 182,
               "links": [
                 {
@@ -7066,7 +7220,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $169",
-              "numberAvailable": 5918,
+              "numberAvailable": 6046,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arsenal-fc-tickets-emirates-stadium-1-6-2027--sports-soccer/production/7188363?wsUser=717"
@@ -7587,7 +7741,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $161",
-              "numberAvailable": 84,
+              "numberAvailable": 69,
               "links": [
                 {
                   "href": "https://www.vividseats.com/sunderland-fc-tickets-stadium-of-light-1-2-2027--sports-soccer/production/7188761?wsUser=717"
@@ -7605,8 +7759,31 @@
           },
           "altGameNote": "English Premier League",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Peacock"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Peacock"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -8073,7 +8250,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+120",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "over",
@@ -8101,7 +8278,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-155",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "under",
@@ -8133,7 +8310,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -8161,7 +8338,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -8191,7 +8368,7 @@
                     "odds": "+100"
                   },
                   "close": {
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "home",
@@ -8216,7 +8393,7 @@
                     "odds": "+285"
                   },
                   "close": {
-                    "odds": "+290",
+                    "odds": "+295",
                     "link": {
                       "rel": [
                         "away",
@@ -8262,7 +8439,7 @@
                   }
                 }
               },
-              "details": "SUN +100"
+              "details": "SUN +105"
             }
           ],
           "wasSuspended": false,
@@ -8347,7 +8524,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $158",
-              "numberAvailable": 154,
+              "numberAvailable": 161,
               "links": [
                 {
                   "href": "https://www.vividseats.com/nottingham-forest-fc-tickets-the-city-ground-1-2-2027--sports-soccer/production/7188759?wsUser=717"
@@ -8365,8 +8542,31 @@
           },
           "altGameNote": "English Premier League",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Peacock"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Peacock"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -8833,7 +9033,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "over",
@@ -8893,7 +9093,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-120",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -8951,7 +9151,7 @@
                     "odds": "-105"
                   },
                   "close": {
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "home",
@@ -8976,7 +9176,7 @@
                     "odds": "+295"
                   },
                   "close": {
-                    "odds": "+300",
+                    "odds": "+310",
                     "link": {
                       "rel": [
                         "away",
@@ -9022,7 +9222,7 @@
                   }
                 }
               },
-              "details": "NFO -110"
+              "details": "NFO -105"
             }
           ],
           "wasSuspended": false,
@@ -9106,8 +9306,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $111",
-              "numberAvailable": 4226,
+              "summary": "Tickets as low as $115",
+              "numberAvailable": 4064,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-city-fc-tickets-etihad-stadium-1-2-2027--sports-soccer/production/7188401?wsUser=717"
@@ -9545,7 +9745,7 @@
           "details": [],
           "odds": [
             {
-              "overUnder": 3.5,
+              "overUnder": 2.5,
               "link": {
                 "language": "en-US",
                 "rel": [
@@ -9566,7 +9766,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 340,
+                "moneyLine": 320,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -9592,14 +9792,14 @@
                     "odds": "+115"
                   },
                   "close": {
-                    "line": "o3.5",
-                    "odds": "+120",
+                    "line": "o2.5",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "over",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35259475%3Foutcomes%3D0OU87833678O350_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35259475%3Foutcomes%3D0OU87833678O250_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -9608,7 +9808,7 @@
                           "gameId": 401879180,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:3.5"
+                          "betDetails": "Over:2.5"
                         }
                       }
                     }
@@ -9620,14 +9820,14 @@
                     "odds": "-150"
                   },
                   "close": {
-                    "line": "u3.5",
-                    "odds": "-155",
+                    "line": "u2.5",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "under",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35259475%3Foutcomes%3D0OU87833678U350_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35259475%3Foutcomes%3D0OU87833678U250_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -9636,7 +9836,7 @@
                           "gameId": 401879180,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:3.5"
+                          "betDetails": "Under:2.5"
                         }
                       }
                     }
@@ -9653,7 +9853,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-180",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -9681,7 +9881,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+120",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -9711,7 +9911,7 @@
                     "odds": "-165"
                   },
                   "close": {
-                    "odds": "-160",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "home",
@@ -9736,7 +9936,7 @@
                     "odds": "+370"
                   },
                   "close": {
-                    "odds": "+370",
+                    "odds": "+340",
                     "link": {
                       "rel": [
                         "away",
@@ -9761,7 +9961,7 @@
                     "odds": "+340"
                   },
                   "close": {
-                    "odds": "+340",
+                    "odds": "+320",
                     "link": {
                       "rel": [
                         "draw",
@@ -9782,7 +9982,7 @@
                   }
                 }
               },
-              "details": "MNC -160"
+              "details": "MNC -150"
             }
           ],
           "wasSuspended": false,
@@ -9866,8 +10066,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $206",
-              "numberAvailable": 770,
+              "summary": "Tickets as low as $202",
+              "numberAvailable": 550,
               "links": [
                 {
                   "href": "https://www.vividseats.com/liverpool-fc-tickets-anfield-stadium-1-2-2027--sports-soccer/production/7188757?wsUser=717"
@@ -9885,8 +10085,47 @@
           },
           "altGameNote": "English Premier League",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "USA Net"
+              },
+              "lang": "en",
+              "region": "us"
+            },
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Tele"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "USA Net",
+                "Tele"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -10353,7 +10592,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "over",
@@ -10381,7 +10620,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "under",
@@ -10413,7 +10652,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-160",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -10441,7 +10680,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "+110",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -10471,7 +10710,7 @@
                     "odds": "-380"
                   },
                   "close": {
-                    "odds": "-400",
+                    "odds": "-380",
                     "link": {
                       "rel": [
                         "home",
@@ -10542,7 +10781,7 @@
                   }
                 }
               },
-              "details": "LIV -400"
+              "details": "LIV -380"
             }
           ],
           "wasSuspended": false,
@@ -10627,7 +10866,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $169",
-              "numberAvailable": 58,
+              "numberAvailable": 34,
               "links": [
                 {
                   "href": "https://www.vividseats.com/leeds-united-fc-tickets-elland-road-1-2-2027--sports-soccer/production/7188755?wsUser=717"
@@ -10645,8 +10884,47 @@
           },
           "altGameNote": "English Premier League",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "1",
+                "shortName": "TV"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "USA Net"
+              },
+              "lang": "en",
+              "region": "us"
+            },
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Universo"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "USA Net",
+                "Universo"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -10780,8 +11058,8 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "9",
-                      "value": 9.0,
+                      "displayValue": "10",
+                      "value": 10.0,
                       "athlete": {
                         "id": "197717",
                         "displayName": "Dominic Calvert-Lewin",
@@ -10820,8 +11098,8 @@
                   "abbreviation": "G",
                   "leaders": [
                     {
-                      "displayValue": "9",
-                      "value": 9.0,
+                      "displayValue": "10",
+                      "value": 10.0,
                       "athlete": {
                         "id": "197717",
                         "displayName": "Dominic Calvert-Lewin",
@@ -11101,7 +11379,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 255,
+                "moneyLine": 265,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -11128,7 +11406,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+110",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "over",
@@ -11156,7 +11434,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "under",
@@ -11188,7 +11466,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-130",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -11216,7 +11494,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-110",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -11246,7 +11524,7 @@
                     "odds": "-115"
                   },
                   "close": {
-                    "odds": "-115",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "home",
@@ -11271,7 +11549,7 @@
                     "odds": "+320"
                   },
                   "close": {
-                    "odds": "+340",
+                    "odds": "+360",
                     "link": {
                       "rel": [
                         "away",
@@ -11296,7 +11574,7 @@
                     "odds": "+245"
                   },
                   "close": {
-                    "odds": "+255",
+                    "odds": "+265",
                     "link": {
                       "rel": [
                         "draw",
@@ -11317,7 +11595,7 @@
                   }
                 }
               },
-              "details": "LEE -115"
+              "details": "LEE -125"
             }
           ],
           "wasSuspended": false,
@@ -11401,8 +11679,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $216",
-              "numberAvailable": 1281,
+              "summary": "Tickets as low as $201",
+              "numberAvailable": 1250,
               "links": [
                 {
                   "href": "https://www.vividseats.com/chelsea-fc-tickets-stamford-bridge-1-2-2027--sports-soccer/production/7188753?wsUser=717"
@@ -11876,7 +12154,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 290,
+                "moneyLine": 295,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -12046,7 +12324,7 @@
                     "odds": "+285"
                   },
                   "close": {
-                    "odds": "+285",
+                    "odds": "+290",
                     "link": {
                       "rel": [
                         "away",
@@ -12071,7 +12349,7 @@
                     "odds": "+290"
                   },
                   "close": {
-                    "odds": "+290",
+                    "odds": "+295",
                     "link": {
                       "rel": [
                         "draw",
@@ -12176,8 +12454,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $220",
-              "numberAvailable": 205,
+              "summary": "Tickets as low as $291",
+              "numberAvailable": 216,
               "links": [
                 {
                   "href": "https://www.vividseats.com/brentford-fc-tickets-gtech-community-stadium-1-2-2027--sports-soccer/production/7188749?wsUser=717"
@@ -12195,8 +12473,31 @@
           },
           "altGameNote": "English Premier League",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Peacock"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Peacock"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -12615,7 +12916,7 @@
           "details": [],
           "odds": [
             {
-              "overUnder": 3.5,
+              "overUnder": 2.5,
               "link": {
                 "language": "en-US",
                 "rel": [
@@ -12662,14 +12963,14 @@
                     "odds": "+135"
                   },
                   "close": {
-                    "line": "o3.5",
-                    "odds": "+135",
+                    "line": "o2.5",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "over",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258564%3Foutcomes%3D0OU87831970O350_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258564%3Foutcomes%3D0OU87831970O250_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -12678,7 +12979,7 @@
                           "gameId": 401879184,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:3.5"
+                          "betDetails": "Over:2.5"
                         }
                       }
                     }
@@ -12690,14 +12991,14 @@
                     "odds": "-175"
                   },
                   "close": {
-                    "line": "u3.5",
-                    "odds": "-175",
+                    "line": "u2.5",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "under",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258564%3Foutcomes%3D0OU87831970U350_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258564%3Foutcomes%3D0OU87831970U250_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -12706,7 +13007,7 @@
                           "gameId": 401879184,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:3.5"
+                          "betDetails": "Under:2.5"
                         }
                       }
                     }
@@ -12723,7 +13024,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-175",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -12781,7 +13082,7 @@
                     "odds": "-165"
                   },
                   "close": {
-                    "odds": "-160",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "home",
@@ -12806,7 +13107,7 @@
                     "odds": "+390"
                   },
                   "close": {
-                    "odds": "+370",
+                    "odds": "+380",
                     "link": {
                       "rel": [
                         "away",
@@ -12852,7 +13153,7 @@
                   }
                 }
               },
-              "details": "BRE -160"
+              "details": "BRE -155"
             }
           ],
           "wasSuspended": false,
@@ -12937,7 +13238,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $172",
-              "numberAvailable": 7900,
+              "numberAvailable": 7611,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arsenal-fc-tickets-emirates-stadium-1-2-2027--sports-soccer/production/7188361?wsUser=717"
@@ -12955,8 +13256,31 @@
           },
           "altGameNote": "English Premier League",
           "notes": [],
-          "geoBroadcasts": [],
-          "broadcasts": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Peacock"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Peacock"
+              ]
+            }
+          ],
           "broadcast": "",
           "competitors": [
             {
@@ -13396,7 +13720,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 600,
+                "moneyLine": 650,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -13511,7 +13835,7 @@
                   },
                   "close": {
                     "line": "+2.5",
-                    "odds": "-190",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -13541,7 +13865,7 @@
                     "odds": "-525"
                   },
                   "close": {
-                    "odds": "-525",
+                    "odds": "-500",
                     "link": {
                       "rel": [
                         "home",
@@ -13566,7 +13890,7 @@
                     "odds": "+1100"
                   },
                   "close": {
-                    "odds": "+1100",
+                    "odds": "+1200",
                     "link": {
                       "rel": [
                         "away",
@@ -13591,7 +13915,7 @@
                     "odds": "+650"
                   },
                   "close": {
-                    "odds": "+600",
+                    "odds": "+650",
                     "link": {
                       "rel": [
                         "draw",
@@ -13612,7 +13936,7 @@
                   }
                 }
               },
-              "details": "ARS -525"
+              "details": "ARS -500"
             }
           ],
           "wasSuspended": false,
@@ -13654,969 +13978,6 @@
       ]
     },
     {
-      "id": "401879186",
-      "uid": "s:600~l:700~e:401879186",
-      "date": "2026-12-29T19:30Z",
-      "name": "Brighton & Hove Albion at Tottenham Hotspur",
-      "shortName": "BHA @ TOT",
-      "season": {
-        "year": 2026,
-        "type": 14308,
-        "slug": "2026-27-english-premier-league"
-      },
-      "competitions": [
-        {
-          "id": "401879186",
-          "uid": "s:600~l:700~e:401879186~c:401879186",
-          "date": "2026-12-29T19:30Z",
-          "startDate": "2026-12-29T19:30Z",
-          "attendance": 61489,
-          "timeValid": true,
-          "recent": false,
-          "status": {
-            "clock": 5400.0,
-            "displayClock": "90'+4'",
-            "period": 2,
-            "type": {
-              "id": "28",
-              "name": "STATUS_FULL_TIME",
-              "state": "post",
-              "completed": true,
-              "description": "Full Time",
-              "detail": "FT",
-              "shortDetail": "FT"
-            }
-          },
-          "venue": {
-            "id": "7827",
-            "fullName": "Tottenham Hotspur Stadium",
-            "address": {
-              "city": "London",
-              "country": "England"
-            }
-          },
-          "format": {
-            "regulation": {
-              "periods": 2
-            }
-          },
-          "altGameNote": "English Premier League",
-          "notes": [],
-          "geoBroadcasts": [
-            {
-              "type": {
-                "id": "4",
-                "shortName": "STREAMING"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "Peacock"
-              },
-              "lang": "en",
-              "region": "us"
-            }
-          ],
-          "broadcasts": [
-            {
-              "market": "national",
-              "names": [
-                "Peacock"
-              ]
-            }
-          ],
-          "broadcast": "",
-          "competitors": [
-            {
-              "id": "367",
-              "uid": "s:600~t:367",
-              "type": "team",
-              "order": 0,
-              "homeAway": "home",
-              "winner": false,
-              "form": "DWLLD",
-              "score": "1",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "6-6-6",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "367",
-                "uid": "s:600~t:367",
-                "abbreviation": "TOT",
-                "displayName": "Tottenham Hotspur",
-                "shortDisplayName": "Spurs",
-                "name": "Tottenham Hotspur",
-                "location": "Tottenham Hotspur",
-                "color": "ffffff",
-                "alternateColor": "0B1426",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/367/tottenham-hotspur",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/367/tottenham-hotspur",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:367&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/367/tottenham-hotspur",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:367&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/367/tottenham-hotspur",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:367&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "7827"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "8"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "3"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "1"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "53.5"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "5"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "3"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "1"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "11"
-                }
-              ]
-            },
-            {
-              "id": "331",
-              "uid": "s:600~t:331",
-              "type": "team",
-              "order": 1,
-              "homeAway": "away",
-              "winner": false,
-              "form": "DWWDW",
-              "score": "1",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "10-4-4",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "331",
-                "uid": "s:600~t:331",
-                "abbreviation": "BHA",
-                "displayName": "Brighton & Hove Albion",
-                "shortDisplayName": "Brighton",
-                "name": "Brighton & Hove Albion",
-                "location": "Brighton & Hove Albion",
-                "color": "0606fa",
-                "alternateColor": "005F60",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/331/brighton-hove-albion",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/331/brighton-hove-albion",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:331&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/331/brighton-hove-albion",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:331&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/331/brighton-hove-albion",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:331&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "10378"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "17"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "4"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "1"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "46.5"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "12"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "5"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "1"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "15"
-                }
-              ]
-            }
-          ],
-          "details": [
-            {
-              "type": {
-                "id": "70",
-                "text": "Goal"
-              },
-              "clock": {
-                "value": 211.0,
-                "displayValue": "4'"
-              },
-              "team": {
-                "id": "367"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "303745",
-                  "displayName": "Omar Marmoush",
-                  "shortName": "O. Marmoush",
-                  "fullName": "Omar Marmoush",
-                  "jersey": "22",
-                  "team": {
-                    "id": "367"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/303745/omar-marmoush",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "F"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 1240.0,
-                "displayValue": "21'"
-              },
-              "team": {
-                "id": "367"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "266696",
-                  "displayName": "Conor Gallagher",
-                  "shortName": "C. Gallagher",
-                  "fullName": "Conor Gallagher",
-                  "jersey": "8",
-                  "team": {
-                    "id": "367"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/266696/conor-gallagher",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "RM"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "173",
-                "text": "Goal - Volley"
-              },
-              "clock": {
-                "value": 1923.0,
-                "displayValue": "33'"
-              },
-              "team": {
-                "id": "331"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "387655",
-                  "displayName": "Charalambos Kostoulas",
-                  "shortName": "C. Kostoulas",
-                  "fullName": "Charalambos Kostoulas",
-                  "jersey": "19",
-                  "team": {
-                    "id": "331"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/387655/charalambos-kostoulas",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "F"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 2243.0,
-                "displayValue": "38'"
-              },
-              "team": {
-                "id": "367"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "303745",
-                  "displayName": "Omar Marmoush",
-                  "shortName": "O. Marmoush",
-                  "fullName": "Omar Marmoush",
-                  "jersey": "22",
-                  "team": {
-                    "id": "367"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/303745/omar-marmoush",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "F"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 2243.0,
-                "displayValue": "38'"
-              },
-              "team": {
-                "id": "331"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "238318",
-                  "displayName": "Ferdi Kadioglu",
-                  "shortName": "F. Kadioglu",
-                  "fullName": "Ferdi Kadioglu",
-                  "jersey": "24",
-                  "team": {
-                    "id": "331"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/238318/ferdi-kadioglu",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "RB"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 2399.0,
-                "displayValue": "40'"
-              },
-              "team": {
-                "id": "331"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "387655",
-                  "displayName": "Charalambos Kostoulas",
-                  "shortName": "C. Kostoulas",
-                  "fullName": "Charalambos Kostoulas",
-                  "jersey": "19",
-                  "team": {
-                    "id": "331"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/387655/charalambos-kostoulas",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "F"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 3111.0,
-                "displayValue": "52'"
-              },
-              "team": {
-                "id": "331"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "192278",
-                  "displayName": "Diego Gómez",
-                  "shortName": "D. Gómez",
-                  "fullName": "Diego Gómez",
-                  "jersey": "25",
-                  "team": {
-                    "id": "331"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/192278/diego-gomez",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "AM-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 4792.0,
-                "displayValue": "80'"
-              },
-              "team": {
-                "id": "367"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "194450",
-                  "displayName": "James Maddison",
-                  "shortName": "J. Maddison",
-                  "fullName": "James Maddison",
-                  "jersey": "10",
-                  "team": {
-                    "id": "367"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/194450/james-maddison",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "SUB"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 5190.0,
-                "displayValue": "87'"
-              },
-              "team": {
-                "id": "367"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "268533",
-                  "displayName": "Pedro Porro",
-                  "shortName": "P. Porro",
-                  "fullName": "Pedro Porro",
-                  "jersey": "23",
-                  "team": {
-                    "id": "367"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/268533/pedro-porro",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "AM-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 5400.0,
-                "displayValue": "90'+2'"
-              },
-              "team": {
-                "id": "331"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "282186",
-                  "displayName": "Mats Wieffer",
-                  "shortName": "M. Wieffer",
-                  "fullName": "Mats Wieffer",
-                  "jersey": "27",
-                  "team": {
-                    "id": "331"
-                  },
-                  "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/282186.png",
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/282186/mats-wieffer",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "SUB"
-                }
-              ]
-            }
-          ],
-          "headlines": [
-            {
-              "description": "Omar Marmoush responded to Roberto De Zerbi's criticism with only a second Tottenham goal, but squandered second-half chances meant they were forced to settle for a 1-1 draw at home to Brighton.",
-              "type": "Recap",
-              "shortLinkText": "Marmoush responds to De Zerbi criticism with goal as Spurs draw with Brighton"
-            }
-          ],
-          "odds": [
-            null
-          ],
-          "wasSuspended": false,
-          "playByPlayAvailable": true,
-          "playByPlayAthletes": true
-        }
-      ],
-      "status": {
-        "clock": 5400.0,
-        "displayClock": "90'+4'",
-        "period": 2,
-        "type": {
-          "id": "28",
-          "name": "STATUS_FULL_TIME",
-          "state": "post",
-          "completed": true,
-          "description": "Full Time",
-          "detail": "FT",
-          "shortDetail": "FT"
-        }
-      },
-      "venue": {
-        "displayName": "Tottenham Hotspur Stadium"
-      },
-      "links": [
-        {
-          "language": "en-US",
-          "rel": [
-            "summary",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/match/_/gameId/401879186/brighton-hove-albion-tottenham-hotspur",
-          "text": "Summary",
-          "shortText": "Summary",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "highlights",
-            "desktop"
-          ],
-          "href": "https://www.espn.com/soccer/video/_/gameId/401879186",
-          "text": "Highlights",
-          "shortText": "Highlights",
-          "isExternal": false,
-          "isPremium": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "recap",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/report/_/gameId/401879186",
-          "text": "Report",
-          "shortText": "Report",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "team-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401879186/league/eng.1",
-          "text": "Team Stats",
-          "shortText": "Team Stats",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "player-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401879186/league/eng.1",
-          "text": "Player Stats",
-          "shortText": "Player Stats",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        }
-      ]
-    },
-    {
       "id": "401879187",
       "uid": "s:600~l:700~e:401879187",
       "date": "2026-12-30T19:30Z",
@@ -14635,7 +13996,7 @@
           "startDate": "2026-12-30T19:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
             "clock": 0.0,
             "displayClock": "0'",
@@ -14659,8 +14020,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $136",
-              "numberAvailable": 38,
+              "summary": "Tickets as low as $156",
+              "numberAvailable": 19,
               "links": [
                 {
                   "href": "https://www.vividseats.com/newcastle-united-fc-tickets-st-james-park-12-30-2026--sports-soccer/production/7188743?wsUser=717"
@@ -14827,7 +14188,53 @@
                   "id": "152"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -15033,7 +14440,53 @@
                   "id": "131"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -15142,7 +14595,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 255,
+                "moneyLine": 265,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -15169,7 +14622,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-120",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "over",
@@ -15197,7 +14650,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "under",
@@ -15229,7 +14682,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-110",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -15257,7 +14710,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-130",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -15287,7 +14740,7 @@
                     "odds": "+110"
                   },
                   "close": {
-                    "odds": "+100",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "home",
@@ -15312,7 +14765,7 @@
                     "odds": "+225"
                   },
                   "close": {
-                    "odds": "+270",
+                    "odds": "+290",
                     "link": {
                       "rel": [
                         "away",
@@ -15337,7 +14790,7 @@
                     "odds": "+255"
                   },
                   "close": {
-                    "odds": "+255",
+                    "odds": "+265",
                     "link": {
                       "rel": [
                         "draw",
@@ -15358,7 +14811,7 @@
                   }
                 }
               },
-              "details": "NEW +100"
+              "details": "NEW -110"
             }
           ],
           "wasSuspended": false,
@@ -15418,7 +14871,7 @@
           "startDate": "2026-12-30T19:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
             "clock": 0.0,
             "displayClock": "0'",
@@ -15442,8 +14895,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $139",
-              "numberAvailable": 342,
+              "summary": "Tickets as low as $129",
+              "numberAvailable": 320,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-united-fc-tickets-old-trafford-football-ground-12-30-2026--sports-soccer/production/7188741?wsUser=717"
@@ -15610,7 +15063,53 @@
                   "id": "250"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -15816,7 +15315,53 @@
                   "id": "194"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -15925,7 +15470,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 330,
+                "moneyLine": 340,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -15952,7 +15497,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-135",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "over",
@@ -15980,7 +15525,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+110",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "under",
@@ -16011,14 +15556,14 @@
                     "odds": "-165"
                   },
                   "close": {
-                    "line": "-0.5",
-                    "odds": "-190",
+                    "line": "-1.5",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35232581%3Foutcomes%3D0HC87775314N50_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35232581%3Foutcomes%3D0HC87775314N150_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -16027,7 +15572,7 @@
                           "gameId": 401879188,
                           "betSide": "home",
                           "betType": "straight",
-                          "betDetails": "Spread:MAN-0.5"
+                          "betDetails": "Spread:MAN-1.5"
                         }
                       }
                     }
@@ -16039,14 +15584,14 @@
                     "odds": "+110"
                   },
                   "close": {
-                    "line": "+0.5",
-                    "odds": "+135",
+                    "line": "+1.5",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35232581%3Foutcomes%3D0HC87775314P50_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35232581%3Foutcomes%3D0HC87775314P150_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -16055,7 +15600,7 @@
                           "gameId": 401879188,
                           "betSide": "away",
                           "betType": "straight",
-                          "betDetails": "Spread:SUN+0.5"
+                          "betDetails": "Spread:SUN+1.5"
                         }
                       }
                     }
@@ -16070,7 +15615,7 @@
                     "odds": "-150"
                   },
                   "close": {
-                    "odds": "-170",
+                    "odds": "-195",
                     "link": {
                       "rel": [
                         "home",
@@ -16095,7 +15640,7 @@
                     "odds": "+360"
                   },
                   "close": {
-                    "odds": "+450",
+                    "odds": "+550",
                     "link": {
                       "rel": [
                         "away",
@@ -16120,7 +15665,7 @@
                     "odds": "+290"
                   },
                   "close": {
-                    "odds": "+330",
+                    "odds": "+340",
                     "link": {
                       "rel": [
                         "draw",
@@ -16141,7 +15686,7 @@
                   }
                 }
               },
-              "details": "MAN -170"
+              "details": "MAN -195"
             }
           ],
           "wasSuspended": false,
@@ -16201,7 +15746,7 @@
           "startDate": "2026-12-30T20:15Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
             "clock": 0.0,
             "displayClock": "0'",
@@ -16393,7 +15938,53 @@
                   "id": "257"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -16599,7 +16190,53 @@
                   "id": "249"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -16708,7 +16345,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 300,
+                "moneyLine": 295,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -16795,7 +16432,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+120",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -16823,7 +16460,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-165",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -16878,7 +16515,7 @@
                     "odds": "-150"
                   },
                   "close": {
-                    "odds": "-150",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "away",
@@ -16903,7 +16540,7 @@
                     "odds": "+320"
                   },
                   "close": {
-                    "odds": "+300",
+                    "odds": "+295",
                     "link": {
                       "rel": [
                         "draw",
@@ -16924,7 +16561,7 @@
                   }
                 }
               },
-              "details": "CHE -150"
+              "details": "CHE -145"
             }
           ],
           "wasSuspended": false,
@@ -16966,882 +16603,6 @@
       ]
     },
     {
-      "id": "401879190",
-      "uid": "s:600~l:700~e:401879190",
-      "date": "2026-12-29T19:30Z",
-      "name": "Leeds United at Hull City",
-      "shortName": "LEE @ HUL",
-      "season": {
-        "year": 2026,
-        "type": 14308,
-        "slug": "2026-27-english-premier-league"
-      },
-      "competitions": [
-        {
-          "id": "401879190",
-          "uid": "s:600~l:700~e:401879190~c:401879190",
-          "date": "2026-12-29T19:30Z",
-          "startDate": "2026-12-29T19:30Z",
-          "attendance": 24468,
-          "timeValid": true,
-          "recent": false,
-          "status": {
-            "clock": 5400.0,
-            "displayClock": "90'+3'",
-            "period": 2,
-            "type": {
-              "id": "28",
-              "name": "STATUS_FULL_TIME",
-              "state": "post",
-              "completed": true,
-              "description": "Full Time",
-              "detail": "FT",
-              "shortDetail": "FT"
-            }
-          },
-          "venue": {
-            "id": "3670",
-            "fullName": "The MKM Stadium",
-            "address": {
-              "city": "Hull",
-              "country": "England"
-            }
-          },
-          "format": {
-            "regulation": {
-              "periods": 2
-            }
-          },
-          "altGameNote": "English Premier League",
-          "notes": [],
-          "geoBroadcasts": [
-            {
-              "type": {
-                "id": "4",
-                "shortName": "STREAMING"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "Peacock"
-              },
-              "lang": "en",
-              "region": "us"
-            }
-          ],
-          "broadcasts": [
-            {
-              "market": "national",
-              "names": [
-                "Peacock"
-              ]
-            }
-          ],
-          "broadcast": "",
-          "competitors": [
-            {
-              "id": "306",
-              "uid": "s:600~t:306",
-              "type": "team",
-              "order": 0,
-              "homeAway": "home",
-              "winner": false,
-              "advance": false,
-              "form": "LDLWW",
-              "score": "0",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "6-7-5",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "306",
-                "uid": "s:600~t:306",
-                "abbreviation": "HUL",
-                "displayName": "Hull City",
-                "shortDisplayName": "Hull",
-                "name": "Hull City",
-                "location": "Hull City",
-                "color": "f28800",
-                "alternateColor": "ffffff",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/306/hull-city",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/306/hull-city",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:306&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/306/hull-city",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:306&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/306/hull-city",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:306&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "3670"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "13"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "2"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "28.9"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "1"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "2"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "2"
-                }
-              ]
-            },
-            {
-              "id": "357",
-              "uid": "s:600~t:357",
-              "type": "team",
-              "order": 1,
-              "homeAway": "away",
-              "winner": true,
-              "advance": true,
-              "form": "WLWDW",
-              "score": "5",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "8-6-4",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "357",
-                "uid": "s:600~t:357",
-                "abbreviation": "LEE",
-                "displayName": "Leeds United",
-                "shortDisplayName": "Leeds",
-                "name": "Leeds United",
-                "location": "Leeds United",
-                "color": "ffffff",
-                "alternateColor": "FFCD00",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/357/leeds-united",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/357/leeds-united",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:357&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/357/leeds-united",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:357&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/357/leeds-united",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:357&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "190"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "4"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "7"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "3"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "71.1"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "9"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "6"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "5"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "15"
-                }
-              ]
-            }
-          ],
-          "details": [
-            {
-              "type": {
-                "id": "98",
-                "text": "Penalty - Scored"
-              },
-              "clock": {
-                "value": 275.0,
-                "displayValue": "5'"
-              },
-              "team": {
-                "id": "357"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": true,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "197717",
-                  "displayName": "Dominic Calvert-Lewin",
-                  "shortName": "D. Calvert-Lewin",
-                  "fullName": "Dominic Calvert-Lewin",
-                  "jersey": "9",
-                  "team": {
-                    "id": "357"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/197717/dominic-calvert-lewin",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "F"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 1465.0,
-                "displayValue": "25'"
-              },
-              "team": {
-                "id": "306"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "250478",
-                  "displayName": "Sorba Thomas",
-                  "shortName": "S. Thomas",
-                  "fullName": "Sorba Thomas",
-                  "jersey": "7",
-                  "team": {
-                    "id": "306"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/250478/sorba-thomas",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "AM-L"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "70",
-                "text": "Goal"
-              },
-              "clock": {
-                "value": 2181.0,
-                "displayValue": "37'"
-              },
-              "team": {
-                "id": "357"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "231863",
-                  "displayName": "James Justin",
-                  "shortName": "J. Justin",
-                  "fullName": "James Justin",
-                  "jersey": "24",
-                  "team": {
-                    "id": "357"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/231863/james-justin",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "LM"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "137",
-                "text": "Goal - Header"
-              },
-              "clock": {
-                "value": 2346.0,
-                "displayValue": "40'"
-              },
-              "team": {
-                "id": "357"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "212237",
-                  "displayName": "Nico Elvedi",
-                  "shortName": "N. Elvedi",
-                  "fullName": "Nico Elvedi",
-                  "jersey": "30",
-                  "team": {
-                    "id": "357"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/212237/nico-elvedi",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "CD"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 2951.0,
-                "displayValue": "50'"
-              },
-              "team": {
-                "id": "306"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "178051",
-                  "displayName": "Semi Ajayi",
-                  "shortName": "S. Ajayi",
-                  "fullName": "Semi Ajayi",
-                  "jersey": "6",
-                  "team": {
-                    "id": "306"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/178051/semi-ajayi",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "CD-R"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 4331.0,
-                "displayValue": "73'"
-              },
-              "team": {
-                "id": "306"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "153613",
-                  "displayName": "Matt Crooks",
-                  "shortName": "M. Crooks",
-                  "fullName": "Matt Crooks",
-                  "jersey": "25",
-                  "team": {
-                    "id": "306"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/153613/matt-crooks",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "LM"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "70",
-                "text": "Goal"
-              },
-              "clock": {
-                "value": 4755.0,
-                "displayValue": "80'"
-              },
-              "team": {
-                "id": "357"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "304802",
-                  "displayName": "Anton Stach",
-                  "shortName": "A. Stach",
-                  "fullName": "Anton Stach",
-                  "jersey": "18",
-                  "team": {
-                    "id": "357"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/304802/anton-stach",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "SUB"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "70",
-                "text": "Goal"
-              },
-              "clock": {
-                "value": 5208.0,
-                "displayValue": "87'"
-              },
-              "team": {
-                "id": "357"
-              },
-              "scoreValue": 1,
-              "scoringPlay": true,
-              "redCard": false,
-              "yellowCard": false,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "304802",
-                  "displayName": "Anton Stach",
-                  "shortName": "A. Stach",
-                  "fullName": "Anton Stach",
-                  "jersey": "18",
-                  "team": {
-                    "id": "357"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/304802/anton-stach",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "SUB"
-                }
-              ]
-            }
-          ],
-          "headlines": [
-            {
-              "description": "Leeds United ran riot at the MKM Stadium, totally overwhelming Hull to record a stunning 5-0 victory in the Yorkshire derby to go fourth in the Premier League.",
-              "type": "Recap",
-              "shortLinkText": "Leeds thrash Hull to go fourth as Calvert-Lewin scores again"
-            }
-          ],
-          "odds": [
-            null
-          ],
-          "wasSuspended": false,
-          "playByPlayAvailable": true,
-          "playByPlayAthletes": true
-        }
-      ],
-      "status": {
-        "clock": 5400.0,
-        "displayClock": "90'+3'",
-        "period": 2,
-        "type": {
-          "id": "28",
-          "name": "STATUS_FULL_TIME",
-          "state": "post",
-          "completed": true,
-          "description": "Full Time",
-          "detail": "FT",
-          "shortDetail": "FT"
-        }
-      },
-      "venue": {
-        "displayName": "The MKM Stadium"
-      },
-      "links": [
-        {
-          "language": "en-US",
-          "rel": [
-            "summary",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/match/_/gameId/401879190/leeds-united-hull-city",
-          "text": "Summary",
-          "shortText": "Summary",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "highlights",
-            "desktop"
-          ],
-          "href": "https://www.espn.com/soccer/video/_/gameId/401879190",
-          "text": "Highlights",
-          "shortText": "Highlights",
-          "isExternal": false,
-          "isPremium": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "recap",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/report/_/gameId/401879190",
-          "text": "Report",
-          "shortText": "Report",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "team-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401879190/league/eng.1",
-          "text": "Team Stats",
-          "shortText": "Team Stats",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "player-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401879190/league/eng.1",
-          "text": "Player Stats",
-          "shortText": "Player Stats",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        }
-      ]
-    },
-    {
       "id": "401879191",
       "uid": "s:600~l:700~e:401879191",
       "date": "2026-12-30T19:30Z",
@@ -17860,7 +16621,7 @@
           "startDate": "2026-12-30T19:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
             "clock": 0.0,
             "displayClock": "0'",
@@ -17884,8 +16645,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $186",
-              "numberAvailable": 78,
+              "summary": "Tickets as low as $122",
+              "numberAvailable": 67,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fulham-fc-tickets-craven-cottage-12-30-2026--sports-soccer/production/7188735?wsUser=717"
@@ -18052,7 +16813,53 @@
                   "id": "279"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -18258,7 +17065,53 @@
                   "id": "2267"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -18367,7 +17220,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 320,
+                "moneyLine": 310,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -18482,7 +17335,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-210",
+                    "odds": "-200",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -18537,7 +17390,7 @@
                     "odds": "-170"
                   },
                   "close": {
-                    "odds": "-190",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "away",
@@ -18562,7 +17415,7 @@
                     "odds": "+300"
                   },
                   "close": {
-                    "odds": "+320",
+                    "odds": "+310",
                     "link": {
                       "rel": [
                         "draw",
@@ -18583,7 +17436,7 @@
                   }
                 }
               },
-              "details": "ARS -190"
+              "details": "ARS -185"
             }
           ],
           "wasSuspended": false,
@@ -18625,632 +17478,6 @@
       ]
     },
     {
-      "id": "401879192",
-      "uid": "s:600~l:700~e:401879192",
-      "date": "2026-12-29T20:15Z",
-      "name": "Manchester City at Everton",
-      "shortName": "MNC @ EVE",
-      "season": {
-        "year": 2026,
-        "type": 14308,
-        "slug": "2026-27-english-premier-league"
-      },
-      "competitions": [
-        {
-          "id": "401879192",
-          "uid": "s:600~l:700~e:401879192~c:401879192",
-          "date": "2026-12-29T20:15Z",
-          "startDate": "2026-12-29T20:15Z",
-          "attendance": 0,
-          "timeValid": true,
-          "recent": false,
-          "status": {
-            "clock": 5400.0,
-            "displayClock": "90'+3'",
-            "period": 2,
-            "type": {
-              "id": "28",
-              "name": "STATUS_FULL_TIME",
-              "state": "post",
-              "completed": true,
-              "description": "Full Time",
-              "detail": "FT",
-              "shortDetail": "FT"
-            }
-          },
-          "venue": {
-            "id": "10318",
-            "fullName": "Hill Dickinson Stadium",
-            "address": {
-              "city": "Liverpool",
-              "country": "England"
-            }
-          },
-          "format": {
-            "regulation": {
-              "periods": 2
-            }
-          },
-          "altGameNote": "English Premier League",
-          "notes": [],
-          "geoBroadcasts": [
-            {
-              "type": {
-                "id": "1",
-                "shortName": "TV"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "USA Net"
-              },
-              "lang": "en",
-              "region": "us"
-            },
-            {
-              "type": {
-                "id": "4",
-                "shortName": "STREAMING"
-              },
-              "market": {
-                "id": "1",
-                "type": "National"
-              },
-              "media": {
-                "shortName": "Universo"
-              },
-              "lang": "en",
-              "region": "us"
-            }
-          ],
-          "broadcasts": [
-            {
-              "market": "national",
-              "names": [
-                "USA Net",
-                "Universo"
-              ]
-            }
-          ],
-          "broadcast": "",
-          "competitors": [
-            {
-              "id": "368",
-              "uid": "s:600~t:368",
-              "type": "team",
-              "order": 0,
-              "homeAway": "home",
-              "winner": false,
-              "form": "DLLWL",
-              "score": "0",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "4-7-7",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "368",
-                "uid": "s:600~t:368",
-                "abbreviation": "EVE",
-                "displayName": "Everton",
-                "shortDisplayName": "Everton",
-                "name": "Everton",
-                "location": "Everton",
-                "color": "0606fa",
-                "alternateColor": "ffffff",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/368/everton",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/368/everton",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/368/everton",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/368/everton",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "10318"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "11"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "4"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "42.3"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "8"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "3"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "11"
-                }
-              ]
-            },
-            {
-              "id": "382",
-              "uid": "s:600~t:382",
-              "type": "team",
-              "order": 1,
-              "homeAway": "away",
-              "winner": false,
-              "form": "DWWWD",
-              "score": "0",
-              "records": [
-                {
-                  "name": "All Splits",
-                  "type": "total",
-                  "summary": "10-5-3",
-                  "abbreviation": "Total"
-                }
-              ],
-              "team": {
-                "id": "382",
-                "uid": "s:600~t:382",
-                "abbreviation": "MNC",
-                "displayName": "Manchester City",
-                "shortDisplayName": "Man City",
-                "name": "Manchester City",
-                "location": "Manchester City",
-                "color": "99c5ea",
-                "alternateColor": "000000",
-                "isActive": true,
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-                "links": [
-                  {
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/club/_/id/382/manchester-city",
-                    "text": "Clubhouse",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/stats/_/id/382/manchester-city",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:382&section=stats",
-                    "text": "Stats",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/382/manchester-city",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:382&section=scores",
-                    "text": "Fixtures",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "desktop",
-                      "team"
-                    ],
-                    "href": "https://www.espn.com/soccer/team/squad/_/id/382/manchester-city",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  },
-                  {
-                    "rel": [
-                      "squad",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:382&section=squad",
-                    "text": "Squad",
-                    "isExternal": false,
-                    "isPremium": false,
-                    "isHidden": false
-                  }
-                ],
-                "venue": {
-                  "id": "4036"
-                }
-              },
-              "statistics": [
-                {
-                  "name": "appearances",
-                  "abbreviation": "APP",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "foulsCommitted",
-                  "abbreviation": "FC",
-                  "displayValue": "9"
-                },
-                {
-                  "name": "wonCorners",
-                  "abbreviation": "CW",
-                  "displayValue": "4"
-                },
-                {
-                  "name": "goalAssists",
-                  "abbreviation": "A",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "possessionPct",
-                  "abbreviation": "PP",
-                  "displayValue": "57.7"
-                },
-                {
-                  "name": "shotAssists",
-                  "abbreviation": "SHAST",
-                  "displayValue": "7"
-                },
-                {
-                  "name": "shotsOnTarget",
-                  "abbreviation": "SOG",
-                  "displayValue": "1"
-                },
-                {
-                  "name": "totalGoals",
-                  "abbreviation": "G",
-                  "displayValue": "0"
-                },
-                {
-                  "name": "totalShots",
-                  "abbreviation": "SHOT",
-                  "displayValue": "9"
-                }
-              ]
-            }
-          ],
-          "details": [
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 1354.0,
-                "displayValue": "23'"
-              },
-              "team": {
-                "id": "382"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "283672",
-                  "displayName": "Jérémy Doku",
-                  "shortName": "J. Doku",
-                  "fullName": "Jérémy Doku",
-                  "jersey": "11",
-                  "team": {
-                    "id": "382"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/283672/jeremy-doku",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "AM-L"
-                }
-              ]
-            },
-            {
-              "type": {
-                "id": "94",
-                "text": "Yellow Card"
-              },
-              "clock": {
-                "value": 5001.0,
-                "displayValue": "84'"
-              },
-              "team": {
-                "id": "382"
-              },
-              "scoreValue": 0,
-              "scoringPlay": false,
-              "redCard": false,
-              "yellowCard": true,
-              "penaltyKick": false,
-              "ownGoal": false,
-              "shootout": false,
-              "athletesInvolved": [
-                {
-                  "id": "285450",
-                  "displayName": "Enzo Fernández",
-                  "shortName": "E. Fernández",
-                  "fullName": "Enzo Fernández",
-                  "jersey": "17",
-                  "team": {
-                    "id": "382"
-                  },
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/soccer/player/_/id/285450/enzo-fernandez",
-                      "isHidden": false
-                    }
-                  ],
-                  "position": "SUB"
-                }
-              ]
-            }
-          ],
-          "headlines": [
-            {
-              "description": "A lackluster Manchester City missed the chance to put pressure on Premier League leaders Arsenal after a 0-0 draw at Everton.\n",
-              "type": "Recap",
-              "shortLinkText": "Haaland's scoring streak ends as Man City held to draw by Everton"
-            }
-          ],
-          "odds": [
-            null
-          ],
-          "wasSuspended": false,
-          "playByPlayAvailable": true,
-          "playByPlayAthletes": true
-        }
-      ],
-      "status": {
-        "clock": 5400.0,
-        "displayClock": "90'+3'",
-        "period": 2,
-        "type": {
-          "id": "28",
-          "name": "STATUS_FULL_TIME",
-          "state": "post",
-          "completed": true,
-          "description": "Full Time",
-          "detail": "FT",
-          "shortDetail": "FT"
-        }
-      },
-      "venue": {
-        "displayName": "Hill Dickinson Stadium"
-      },
-      "links": [
-        {
-          "language": "en-US",
-          "rel": [
-            "summary",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-everton",
-          "text": "Summary",
-          "shortText": "Summary",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "highlights",
-            "desktop"
-          ],
-          "href": "https://www.espn.com/soccer/video/_/gameId/401879192",
-          "text": "Highlights",
-          "shortText": "Highlights",
-          "isExternal": false,
-          "isPremium": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "recap",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/report/_/gameId/401879192",
-          "text": "Report",
-          "shortText": "Report",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "team-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401879192/league/eng.1",
-          "text": "Team Stats",
-          "shortText": "Team Stats",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        },
-        {
-          "language": "en-US",
-          "rel": [
-            "player-stats",
-            "desktop",
-            "event"
-          ],
-          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401879192/league/eng.1",
-          "text": "Player Stats",
-          "shortText": "Player Stats",
-          "isExternal": false,
-          "isPremium": false,
-          "isHidden": false
-        }
-      ]
-    },
-    {
       "id": "401879193",
       "uid": "s:600~l:700~e:401879193",
       "date": "2026-12-30T19:30Z",
@@ -19269,7 +17496,7 @@
           "startDate": "2026-12-30T19:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
             "clock": 0.0,
             "displayClock": "0'",
@@ -19461,7 +17688,53 @@
                   "id": "135"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -19667,7 +17940,53 @@
                   "id": "6020"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -19776,7 +18095,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 265,
+                "moneyLine": 255,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -19803,7 +18122,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "over",
@@ -19831,7 +18150,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "under",
@@ -19863,7 +18182,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-130",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -19891,7 +18210,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -19921,7 +18240,7 @@
                     "odds": "+215"
                   },
                   "close": {
-                    "odds": "+260",
+                    "odds": "+240",
                     "link": {
                       "rel": [
                         "home",
@@ -19946,7 +18265,7 @@
                     "odds": "+105"
                   },
                   "close": {
-                    "odds": "+100",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "away",
@@ -19971,7 +18290,7 @@
                     "odds": "+275"
                   },
                   "close": {
-                    "odds": "+265",
+                    "odds": "+255",
                     "link": {
                       "rel": [
                         "draw",
@@ -19992,7 +18311,7 @@
                   }
                 }
               },
-              "details": "BOU +100"
+              "details": "BOU +110"
             }
           ],
           "wasSuspended": false,
@@ -20052,7 +18371,7 @@
           "startDate": "2026-12-30T20:15Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
             "clock": 0.0,
             "displayClock": "0'",
@@ -20076,8 +18395,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $242",
-              "numberAvailable": 49,
+              "summary": "Tickets as low as $194",
+              "numberAvailable": 28,
               "links": [
                 {
                   "href": "https://www.vividseats.com/aston-villa-fc-tickets-villa-park-12-30-2026--sports-soccer/production/7188727?wsUser=717"
@@ -20260,7 +18579,53 @@
                   "id": "307"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -20466,7 +18831,53 @@
                   "id": "192"
                 }
               },
-              "statistics": [],
+              "statistics": [
+                {
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
+                  "abbreviation": "G",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "goals",
@@ -20575,7 +18986,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 285,
+                "moneyLine": 270,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -20602,7 +19013,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "over",
@@ -20630,7 +19041,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-125",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "under",
@@ -20661,14 +19072,14 @@
                     "odds": "-175"
                   },
                   "close": {
-                    "line": "-0.5",
-                    "odds": "+135",
+                    "line": "+0.5",
+                    "odds": "-195",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35232580%3Foutcomes%3D0HC87775280N50_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35232580%3Foutcomes%3D0HC87775280P50_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -20677,7 +19088,7 @@
                           "gameId": 401879194,
                           "betSide": "home",
                           "betType": "straight",
-                          "betDetails": "Spread:AVL-0.5"
+                          "betDetails": "Spread:AVL+0.5"
                         }
                       }
                     }
@@ -20689,14 +19100,14 @@
                     "odds": "+115"
                   },
                   "close": {
-                    "line": "+0.5",
-                    "odds": "-190",
+                    "line": "-0.5",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35232580%3Foutcomes%3D0HC87775280P50_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35232580%3Foutcomes%3D0HC87775280N50_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -20705,7 +19116,7 @@
                           "gameId": 401879194,
                           "betSide": "away",
                           "betType": "straight",
-                          "betDetails": "Spread:LIV+0.5"
+                          "betDetails": "Spread:LIV-0.5"
                         }
                       }
                     }
@@ -20720,7 +19131,7 @@
                     "odds": "+170"
                   },
                   "close": {
-                    "odds": "+150",
+                    "odds": "+160",
                     "link": {
                       "rel": [
                         "home",
@@ -20770,7 +19181,7 @@
                     "odds": "+290"
                   },
                   "close": {
-                    "odds": "+285",
+                    "odds": "+270",
                     "link": {
                       "rel": [
                         "draw",
@@ -20791,7 +19202,7 @@
                   }
                 }
               },
-              "details": "AVL +150"
+              "details": "LIV +155"
             }
           ],
           "wasSuspended": false,
