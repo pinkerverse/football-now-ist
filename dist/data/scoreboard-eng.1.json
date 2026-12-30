@@ -2684,7 +2684,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -2712,7 +2712,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-150",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -13672,7 +13672,7 @@
           "startDate": "2026-12-29T19:30Z",
           "attendance": 61489,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -14563,6 +14563,18 @@
         {
           "language": "en-US",
           "rel": [
+            "highlights",
+            "desktop"
+          ],
+          "href": "https://www.espn.com/soccer/video/_/gameId/401879186",
+          "text": "Highlights",
+          "shortText": "Highlights",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
             "recap",
             "desktop",
             "event"
@@ -15431,7 +15443,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $142",
-              "numberAvailable": 3487,
+              "numberAvailable": 3458,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-united-fc-tickets-old-trafford-football-ground-12-30-2026--sports-soccer/production/7188741?wsUser=717"
@@ -15940,7 +15952,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-150",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "over",
@@ -15968,7 +15980,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+120",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "under",
@@ -16000,7 +16012,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-185",
+                    "odds": "-190",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -16696,7 +16708,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 330,
+                "moneyLine": 320,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -16723,7 +16735,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-160",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "over",
@@ -16751,7 +16763,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+130",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "under",
@@ -16783,7 +16795,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+125",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -16811,7 +16823,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-170",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -16841,7 +16853,7 @@
                     "odds": "+330"
                   },
                   "close": {
-                    "odds": "+390",
+                    "odds": "+380",
                     "link": {
                       "rel": [
                         "home",
@@ -16866,7 +16878,7 @@
                     "odds": "-150"
                   },
                   "close": {
-                    "odds": "-155",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "away",
@@ -16891,7 +16903,7 @@
                     "odds": "+320"
                   },
                   "close": {
-                    "odds": "+330",
+                    "odds": "+320",
                     "link": {
                       "rel": [
                         "draw",
@@ -16912,7 +16924,7 @@
                   }
                 }
               },
-              "details": "CHE -155"
+              "details": "CHE -150"
             }
           ],
           "wasSuspended": false,
@@ -16972,7 +16984,7 @@
           "startDate": "2026-12-29T19:30Z",
           "attendance": 24468,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+3'",
@@ -17776,6 +17788,18 @@
         {
           "language": "en-US",
           "rel": [
+            "highlights",
+            "desktop"
+          ],
+          "href": "https://www.espn.com/soccer/video/_/gameId/401879190",
+          "text": "Highlights",
+          "shortText": "Highlights",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
             "recap",
             "desktop",
             "event"
@@ -17860,8 +17884,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $186",
-              "numberAvailable": 231,
+              "summary": "Tickets as low as $187",
+              "numberAvailable": 282,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fulham-fc-tickets-craven-cottage-12-30-2026--sports-soccer/production/7188735?wsUser=717"
@@ -18430,7 +18454,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-190",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -18513,7 +18537,7 @@
                     "odds": "-170"
                   },
                   "close": {
-                    "odds": "-195",
+                    "odds": "-200",
                     "link": {
                       "rel": [
                         "away",
@@ -18559,7 +18583,7 @@
                   }
                 }
               },
-              "details": "ARS -195"
+              "details": "ARS -200"
             }
           ],
           "wasSuspended": false,
@@ -19173,6 +19197,18 @@
         {
           "language": "en-US",
           "rel": [
+            "highlights",
+            "desktop"
+          ],
+          "href": "https://www.espn.com/soccer/video/_/gameId/401879192",
+          "text": "Highlights",
+          "shortText": "Highlights",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
             "recap",
             "desktop",
             "event"
@@ -19257,8 +19293,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $107",
-              "numberAvailable": 76,
+              "summary": "Tickets as low as $137",
+              "numberAvailable": 70,
               "links": [
                 {
                   "href": "https://www.vividseats.com/crystal-palace-fc-tickets-selhurst-park-stadium-12-30-2026--sports-soccer/production/7188731?wsUser=717"
@@ -20041,7 +20077,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $212",
-              "numberAvailable": 71,
+              "numberAvailable": 59,
               "links": [
                 {
                   "href": "https://www.vividseats.com/aston-villa-fc-tickets-villa-park-12-30-2026--sports-soccer/production/7188727?wsUser=717"
