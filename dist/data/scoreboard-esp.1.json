@@ -44,7 +44,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $93",
-              "numberAvailable": 122,
+              "numberAvailable": 104,
               "links": [
                 {
                   "href": "https://www.vividseats.com/valencia-cf-tickets-mestalla-stadium-1-10-2027--sports-soccer/production/7236637?wsUser=717"
@@ -1495,7 +1495,7 @@
                     "odds": "-110"
                   },
                   "close": {
-                    "odds": "-110",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "home",
@@ -1520,7 +1520,7 @@
                     "odds": "+290"
                   },
                   "close": {
-                    "odds": "+295",
+                    "odds": "+300",
                     "link": {
                       "rel": [
                         "away",
@@ -1566,7 +1566,7 @@
                   }
                 }
               },
-              "details": "SEV -110"
+              "details": "SEV -115"
             }
           ],
           "wasSuspended": false,
@@ -2937,7 +2937,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-125",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "over",
@@ -2997,7 +2997,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "+105",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -3025,7 +3025,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-165",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -3869,7 +3869,7 @@
                     "odds": "+125"
                   },
                   "close": {
-                    "odds": "+125",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "away",
@@ -3915,7 +3915,7 @@
                   }
                 }
               },
-              "details": "BET +125"
+              "details": "BET +130"
             }
           ],
           "wasSuspended": false,
@@ -4485,7 +4485,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 210,
+                "moneyLine": 215,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -4512,7 +4512,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+125",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "over",
@@ -4540,7 +4540,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-170",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "under",
@@ -4600,7 +4600,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-195",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -4655,7 +4655,7 @@
                     "odds": "+205"
                   },
                   "close": {
-                    "odds": "+200",
+                    "odds": "+215",
                     "link": {
                       "rel": [
                         "away",
@@ -4680,7 +4680,7 @@
                     "odds": "+215"
                   },
                   "close": {
-                    "odds": "+210",
+                    "odds": "+215",
                     "link": {
                       "rel": [
                         "draw",
@@ -5587,7 +5587,7 @@
             },
             {
               "summary": "Tickets as low as $79",
-              "numberAvailable": 285,
+              "numberAvailable": 283,
               "links": [
                 {
                   "href": "https://www.vividseats.com/atletico-madrid-tickets-riyadh-air-metropolitano-1-9-2027--sports-soccer/production/8078847?wsUser=717"
@@ -7063,7 +7063,7 @@
                     "odds": "+240"
                   },
                   "close": {
-                    "odds": "+250",
+                    "odds": "+245",
                     "link": {
                       "rel": [
                         "away",
@@ -7679,7 +7679,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 245,
+                "moneyLine": 255,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -7706,7 +7706,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-145",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "over",
@@ -7766,7 +7766,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+115",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -7794,7 +7794,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-180",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -7824,7 +7824,7 @@
                     "odds": "+135"
                   },
                   "close": {
-                    "odds": "+130",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "home",
@@ -7849,7 +7849,7 @@
                     "odds": "+180"
                   },
                   "close": {
-                    "odds": "+185",
+                    "odds": "+190",
                     "link": {
                       "rel": [
                         "away",
@@ -7874,7 +7874,7 @@
                     "odds": "+245"
                   },
                   "close": {
-                    "odds": "+245",
+                    "odds": "+255",
                     "link": {
                       "rel": [
                         "draw",
@@ -7895,7 +7895,7 @@
                   }
                 }
               },
-              "details": "ALA +130"
+              "details": "ALA +125"
             }
           ],
           "wasSuspended": false,
@@ -7979,8 +7979,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $81",
-              "numberAvailable": 29,
+              "summary": "Tickets as low as $93",
+              "numberAvailable": 18,
               "links": [
                 {
                   "href": "https://www.vividseats.com/villarreal-cf-tickets-estadio-de-la-ceramica-1-3-2027--sports-soccer/production/7236619?wsUser=717"
@@ -8497,7 +8497,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 280,
+                "moneyLine": 285,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -8552,7 +8552,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+130",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "under",
@@ -8612,7 +8612,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-125",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -8667,7 +8667,7 @@
                     "odds": "+280"
                   },
                   "close": {
-                    "odds": "+265",
+                    "odds": "+270",
                     "link": {
                       "rel": [
                         "away",
@@ -8692,7 +8692,7 @@
                     "odds": "+275"
                   },
                   "close": {
-                    "odds": "+280",
+                    "odds": "+285",
                     "link": {
                       "rel": [
                         "draw",
@@ -9383,7 +9383,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+120",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -9568,8 +9568,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $165",
-              "numberAvailable": 2787,
+              "summary": "Tickets as low as $141",
+              "numberAvailable": 3459,
               "links": [
                 {
                   "href": "https://www.vividseats.com/real-madrid-tickets-estadio-santiago-bernabeu-1-3-2027--sports-soccer/production/7236275?wsUser=717"
@@ -10071,7 +10071,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 1000,
+                "moneyLine": 1100,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -10098,7 +10098,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "-125",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "over",
@@ -10186,7 +10186,7 @@
                   },
                   "close": {
                     "line": "+2.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -10241,7 +10241,7 @@
                     "odds": "+1600"
                   },
                   "close": {
-                    "odds": "+2000",
+                    "odds": "+2200",
                     "link": {
                       "rel": [
                         "away",
@@ -10266,7 +10266,7 @@
                     "odds": "+900"
                   },
                   "close": {
-                    "odds": "+1000",
+                    "odds": "+1100",
                     "link": {
                       "rel": [
                         "draw",
@@ -11664,7 +11664,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 320,
+                "moneyLine": 330,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -11779,7 +11779,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-160",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -11809,7 +11809,7 @@
                     "odds": "+310"
                   },
                   "close": {
-                    "odds": "+320",
+                    "odds": "+330",
                     "link": {
                       "rel": [
                         "home",
@@ -11859,7 +11859,7 @@
                     "odds": "+295"
                   },
                   "close": {
-                    "odds": "+320",
+                    "odds": "+330",
                     "link": {
                       "rel": [
                         "draw",
@@ -12435,7 +12435,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 255,
+                "moneyLine": 260,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -12550,7 +12550,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-200",
+                    "odds": "-190",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -12580,7 +12580,7 @@
                     "odds": "+155"
                   },
                   "close": {
-                    "odds": "+150",
+                    "odds": "+155",
                     "link": {
                       "rel": [
                         "home",
@@ -12630,7 +12630,7 @@
                     "odds": "+250"
                   },
                   "close": {
-                    "odds": "+255",
+                    "odds": "+260",
                     "link": {
                       "rel": [
                         "draw",
@@ -12651,7 +12651,7 @@
                   }
                 }
               },
-              "details": "MCF +150"
+              "details": "MCF +155"
             }
           ],
           "wasSuspended": false,
@@ -13224,7 +13224,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 235,
+                "moneyLine": 230,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -13251,7 +13251,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "over",
@@ -13279,7 +13279,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-115",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "under",
@@ -13339,7 +13339,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-205",
+                    "odds": "-210",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -13369,7 +13369,7 @@
                     "odds": "+155"
                   },
                   "close": {
-                    "odds": "+160",
+                    "odds": "+165",
                     "link": {
                       "rel": [
                         "home",
@@ -13394,7 +13394,7 @@
                     "odds": "+165"
                   },
                   "close": {
-                    "odds": "+175",
+                    "odds": "+170",
                     "link": {
                       "rel": [
                         "away",
@@ -13419,7 +13419,7 @@
                     "odds": "+235"
                   },
                   "close": {
-                    "odds": "+235",
+                    "odds": "+230",
                     "link": {
                       "rel": [
                         "draw",
@@ -13440,7 +13440,7 @@
                   }
                 }
               },
-              "details": "LEV +160"
+              "details": "LEV +165"
             }
           ],
           "wasSuspended": false,
@@ -13524,8 +13524,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $255",
-              "numberAvailable": 149,
+              "summary": "Tickets as low as $405",
+              "numberAvailable": 41,
               "links": [
                 {
                   "href": "https://www.vividseats.com/rcd-espanyol-tickets-rcde-stadium-1-3-2027--sports-soccer/production/7236607?wsUser=717"
@@ -14082,7 +14082,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "+105",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "under",
@@ -14114,7 +14114,7 @@
                   },
                   "close": {
                     "line": "+2.5",
-                    "odds": "-155",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -14142,7 +14142,7 @@
                   },
                   "close": {
                     "line": "-2.5",
-                    "odds": "+110",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -14816,7 +14816,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 245,
+                "moneyLine": 250,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -14871,7 +14871,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "under",
@@ -14903,7 +14903,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-115",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -14931,7 +14931,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-125",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -14986,7 +14986,7 @@
                     "odds": "+340"
                   },
                   "close": {
-                    "odds": "+290",
+                    "odds": "+300",
                     "link": {
                       "rel": [
                         "away",
@@ -15011,7 +15011,7 @@
                     "odds": "+260"
                   },
                   "close": {
-                    "odds": "+245",
+                    "odds": "+250",
                     "link": {
                       "rel": [
                         "draw",
