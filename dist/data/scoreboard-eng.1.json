@@ -2137,7 +2137,7 @@
           "startDate": "2026-12-30T19:30Z",
           "attendance": 31428,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",
@@ -13970,7 +13970,7 @@
           "startDate": "2026-12-30T19:30Z",
           "attendance": 52616,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+7'",
@@ -14770,7 +14770,7 @@
             {
               "description": "Nottingham Forest staged an impressive second-half comeback to earn a 2-2 draw with Newcastle at St James' Park.",
               "type": "Recap",
-              "shortLinkText": "10-man Newcastle give up 2-0 lead, draw with Forest"
+              "shortLinkText": "Newcastle give up 2-0 lead, draw with Forest"
             }
           ],
           "odds": [
@@ -14876,7 +14876,7 @@
           "startDate": "2026-12-30T19:30Z",
           "attendance": 74091,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+3'",
@@ -15796,7 +15796,7 @@
           "startDate": "2026-12-30T20:15Z",
           "attendance": 29697,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+5'",
@@ -16660,7 +16660,7 @@
           "startDate": "2026-12-30T19:30Z",
           "attendance": 27568,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -17406,7 +17406,7 @@
           "startDate": "2026-12-30T19:30Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+6'",
@@ -18271,7 +18271,7 @@
           "startDate": "2026-12-30T20:15Z",
           "attendance": 36888,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+7'",
