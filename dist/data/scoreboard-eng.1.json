@@ -44,7 +44,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $82",
-              "numberAvailable": 272,
+              "numberAvailable": 259,
               "links": [
                 {
                   "href": "https://www.vividseats.com/sunderland-fc-tickets-stadium-of-light-1-6-2027--sports-soccer/production/7188779?wsUser=717"
@@ -503,7 +503,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 300,
+                "moneyLine": 310,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -590,7 +590,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+110",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -618,7 +618,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-165",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -648,7 +648,7 @@
                     "odds": "+370"
                   },
                   "close": {
-                    "odds": "+370",
+                    "odds": "+380",
                     "link": {
                       "rel": [
                         "home",
@@ -673,7 +673,7 @@
                     "odds": "-150"
                   },
                   "close": {
-                    "odds": "-150",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "away",
@@ -698,7 +698,7 @@
                     "odds": "+300"
                   },
                   "close": {
-                    "odds": "+300",
+                    "odds": "+310",
                     "link": {
                       "rel": [
                         "draw",
@@ -719,7 +719,7 @@
                   }
                 }
               },
-              "details": "LIV -150"
+              "details": "LIV -155"
             }
           ],
           "wasSuspended": false,
@@ -1317,7 +1317,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 320,
+                "moneyLine": 310,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -1404,7 +1404,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-135",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -1432,7 +1432,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -1462,7 +1462,7 @@
                     "odds": "-165"
                   },
                   "close": {
-                    "odds": "-125",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "home",
@@ -1487,7 +1487,7 @@
                     "odds": "+390"
                   },
                   "close": {
-                    "odds": "+290",
+                    "odds": "+310",
                     "link": {
                       "rel": [
                         "away",
@@ -1512,7 +1512,7 @@
                     "odds": "+330"
                   },
                   "close": {
-                    "odds": "+320",
+                    "odds": "+310",
                     "link": {
                       "rel": [
                         "draw",
@@ -1533,7 +1533,7 @@
                   }
                 }
               },
-              "details": "BHA -125"
+              "details": "BHA -130"
             }
           ],
           "wasSuspended": false,
@@ -1662,6 +1662,21 @@
                 "type": "National"
               },
               "media": {
+                "shortName": "Peacock"
+              },
+              "lang": "en",
+              "region": "us"
+            },
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
                 "shortName": "Universo"
               },
               "lang": "en",
@@ -1673,6 +1688,7 @@
               "market": "national",
               "names": [
                 "NBC",
+                "Peacock",
                 "Universo"
               ]
             }
@@ -2116,7 +2132,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 270,
+                "moneyLine": 265,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -2143,7 +2159,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-170",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "over",
@@ -2171,7 +2187,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+135",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "under",
@@ -2203,7 +2219,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+120",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -2231,7 +2247,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-165",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -2261,7 +2277,7 @@
                     "odds": "+115"
                   },
                   "close": {
-                    "odds": "+130",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "home",
@@ -2286,7 +2302,7 @@
                     "odds": "+205"
                   },
                   "close": {
-                    "odds": "+190",
+                    "odds": "+210",
                     "link": {
                       "rel": [
                         "away",
@@ -2311,7 +2327,7 @@
                     "odds": "+275"
                   },
                   "close": {
-                    "odds": "+270",
+                    "odds": "+265",
                     "link": {
                       "rel": [
                         "draw",
@@ -2332,7 +2348,7 @@
                   }
                 }
               },
-              "details": "BOU +130"
+              "details": "BOU +120"
             }
           ],
           "wasSuspended": false,
@@ -2417,7 +2433,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $121",
-              "numberAvailable": 196,
+              "numberAvailable": 192,
               "links": [
                 {
                   "href": "https://www.vividseats.com/nottingham-forest-fc-tickets-the-city-ground-1-6-2027--sports-soccer/production/7188777?wsUser=717"
@@ -2931,7 +2947,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "under",
@@ -3177,7 +3193,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $118",
-              "numberAvailable": 6706,
+              "numberAvailable": 6726,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-united-fc-tickets-old-trafford-football-ground-1-6-2027--sports-soccer/production/7188775?wsUser=717"
@@ -3952,7 +3968,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $221",
-              "numberAvailable": 259,
+              "numberAvailable": 248,
               "links": [
                 {
                   "href": "https://www.vividseats.com/leeds-united-fc-tickets-elland-road-1-6-2027--sports-soccer/production/7188773?wsUser=717"
@@ -4411,7 +4427,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 270,
+                "moneyLine": 260,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -4466,7 +4482,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+110",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "under",
@@ -4498,7 +4514,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-135",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -4526,7 +4542,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-110",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -4556,7 +4572,7 @@
                     "odds": "+200"
                   },
                   "close": {
-                    "odds": "+245",
+                    "odds": "+220",
                     "link": {
                       "rel": [
                         "home",
@@ -4581,7 +4597,7 @@
                     "odds": "+120"
                   },
                   "close": {
-                    "odds": "+100",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "away",
@@ -4606,7 +4622,7 @@
                     "odds": "+265"
                   },
                   "close": {
-                    "odds": "+270",
+                    "odds": "+260",
                     "link": {
                       "rel": [
                         "draw",
@@ -4627,7 +4643,7 @@
                   }
                 }
               },
-              "details": "MNC +100"
+              "details": "MNC +110"
             }
           ],
           "wasSuspended": false,
@@ -4712,7 +4728,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $269",
-              "numberAvailable": 70,
+              "numberAvailable": 62,
               "links": [
                 {
                   "href": "https://www.vividseats.com/ipswich-town-fc-tickets-portman-road-stadium-1-6-2027--sports-soccer/production/7188771?wsUser=717"
@@ -5198,7 +5214,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "over",
@@ -5226,7 +5242,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+100",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "under",
@@ -5286,7 +5302,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-145",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -5471,8 +5487,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $128",
-              "numberAvailable": 1553,
+              "summary": "Tickets as low as $122",
+              "numberAvailable": 1518,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fulham-fc-tickets-craven-cottage-1-6-2027--sports-soccer/production/7188769?wsUser=717"
@@ -6231,8 +6247,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $127",
-              "numberAvailable": 1446,
+              "summary": "Tickets as low as $126",
+              "numberAvailable": 1417,
               "links": [
                 {
                   "href": "https://www.vividseats.com/everton-fc-tickets-goodison-park-1-6-2027--sports-soccer/production/7188767?wsUser=717"
@@ -6992,7 +7008,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $144",
-              "numberAvailable": 1639,
+              "numberAvailable": 1635,
               "links": [
                 {
                   "href": "https://www.vividseats.com/crystal-palace-fc-tickets-selhurst-park-stadium-1-6-2027--sports-soccer/production/7188765?wsUser=717"
@@ -8341,7 +8357,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+110",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -8526,8 +8542,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $163",
-              "numberAvailable": 7372,
+              "summary": "Tickets as low as $155",
+              "numberAvailable": 7360,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arsenal-fc-tickets-emirates-stadium-1-6-2027--sports-soccer/production/7188363?wsUser=717"
@@ -9088,7 +9104,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+130",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -9116,7 +9132,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-190",
+                    "odds": "-200",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -9301,8 +9317,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $161",
-              "numberAvailable": 53,
+              "summary": "Tickets as low as $197",
+              "numberAvailable": 37,
               "links": [
                 {
                   "href": "https://www.vividseats.com/sunderland-fc-tickets-stadium-of-light-1-2-2027--sports-soccer/production/7188761?wsUser=717"
@@ -9784,7 +9800,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 230,
+                "moneyLine": 225,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -9811,7 +9827,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+125",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "over",
@@ -9839,7 +9855,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-150",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "under",
@@ -9871,7 +9887,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -9954,7 +9970,7 @@
                     "odds": "+285"
                   },
                   "close": {
-                    "odds": "+295",
+                    "odds": "+300",
                     "link": {
                       "rel": [
                         "away",
@@ -9979,7 +9995,7 @@
                     "odds": "+230"
                   },
                   "close": {
-                    "odds": "+230",
+                    "odds": "+225",
                     "link": {
                       "rel": [
                         "draw",
@@ -10084,8 +10100,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $647",
-              "numberAvailable": 60,
+              "summary": "Tickets as low as $659",
+              "numberAvailable": 52,
               "links": [
                 {
                   "href": "https://www.vividseats.com/nottingham-forest-fc-tickets-the-city-ground-1-2-2027--sports-soccer/production/7188759?wsUser=717"
@@ -10682,7 +10698,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-110",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -10867,8 +10883,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $115",
-              "numberAvailable": 2044,
+              "summary": "Tickets as low as $111",
+              "numberAvailable": 712,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-city-fc-tickets-etihad-stadium-1-2-2027--sports-soccer/production/7188401?wsUser=717"
@@ -11350,7 +11366,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 330,
+                "moneyLine": 320,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -11437,7 +11453,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-160",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -11495,7 +11511,7 @@
                     "odds": "-165"
                   },
                   "close": {
-                    "odds": "-145",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "home",
@@ -11520,7 +11536,7 @@
                     "odds": "+370"
                   },
                   "close": {
-                    "odds": "+350",
+                    "odds": "+370",
                     "link": {
                       "rel": [
                         "away",
@@ -11545,7 +11561,7 @@
                     "odds": "+340"
                   },
                   "close": {
-                    "odds": "+330",
+                    "odds": "+320",
                     "link": {
                       "rel": [
                         "draw",
@@ -11566,7 +11582,7 @@
                   }
                 }
               },
-              "details": "MNC -145"
+              "details": "MNC -150"
             }
           ],
           "wasSuspended": false,
@@ -11650,8 +11666,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $294",
-              "numberAvailable": 139,
+              "summary": "Tickets as low as $402",
+              "numberAvailable": 37,
               "links": [
                 {
                   "href": "https://www.vividseats.com/liverpool-fc-tickets-anfield-stadium-1-2-2027--sports-soccer/production/7188757?wsUser=717"
@@ -12236,7 +12252,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-160",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -12264,7 +12280,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "+115",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -12425,18 +12441,19 @@
           "startDate": "2027-01-01T20:00Z",
           "attendance": 0,
           "timeValid": true,
-          "recent": false,
+          "recent": true,
           "status": {
-            "clock": 0.0,
-            "displayClock": "0'",
+            "clock": 2700.0,
+            "displayClock": "45'+4'",
+            "period": 1,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
+              "id": "23",
+              "name": "STATUS_HALFTIME",
+              "state": "in",
               "completed": false,
-              "description": "Scheduled",
-              "detail": "Fri, January 1st at 3:00 PM EST",
-              "shortDetail": "Scheduled"
+              "description": "Halftime",
+              "detail": "HT",
+              "shortDetail": "HT"
             }
           },
           "venue": {
@@ -12519,7 +12536,7 @@
               "homeAway": "home",
               "winner": false,
               "form": "WLWDW",
-              "score": "0",
+              "score": "3",
               "records": [
                 {
                   "name": "All Splits",
@@ -12633,87 +12650,51 @@
                   "id": "190"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "10",
-                      "value": 10.0,
-                      "athlete": {
-                        "id": "197717",
-                        "displayName": "Dominic Calvert-Lewin",
-                        "shortName": "D. Calvert-Lewin",
-                        "fullName": "Dominic Calvert-Lewin",
-                        "jersey": "9",
-                        "active": true,
-                        "team": {
-                          "id": "357"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/197717/dominic-calvert-lewin",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "357"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "1"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "5"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "2"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "53.6"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "6"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "5"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "10",
-                      "value": 10.0,
-                      "athlete": {
-                        "id": "197717",
-                        "displayName": "Dominic Calvert-Lewin",
-                        "shortName": "D. Calvert-Lewin",
-                        "fullName": "Dominic Calvert-Lewin",
-                        "jersey": "9",
-                        "active": true,
-                        "team": {
-                          "id": "357"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/197717/dominic-calvert-lewin",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "357"
-                      }
-                    }
-                  ]
+                  "displayValue": "3"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "7"
                 }
               ]
             },
@@ -12839,92 +12820,189 @@
                   "id": "10318"
                 }
               },
-              "statistics": [],
-              "leaders": [
+              "statistics": [
                 {
-                  "name": "goals",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
-                  "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "7",
-                      "value": 7.0,
-                      "athlete": {
-                        "id": "301166",
-                        "displayName": "Thierno Barry",
-                        "shortName": "T. Barry",
-                        "fullName": "Thierno Barry",
-                        "jersey": "11",
-                        "active": true,
-                        "team": {
-                          "id": "368"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/301166/thierno-barry",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "368"
-                      }
-                    }
-                  ]
+                  "name": "appearances",
+                  "abbreviation": "APP",
+                  "displayValue": "0"
                 },
                 {
-                  "name": "goalsLeaders",
-                  "displayName": "Goals",
-                  "shortDisplayName": "Goals",
+                  "name": "foulsCommitted",
+                  "abbreviation": "FC",
+                  "displayValue": "1"
+                },
+                {
+                  "name": "wonCorners",
+                  "abbreviation": "CW",
+                  "displayValue": "1"
+                },
+                {
+                  "name": "goalAssists",
+                  "abbreviation": "A",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "possessionPct",
+                  "abbreviation": "PP",
+                  "displayValue": "46.4"
+                },
+                {
+                  "name": "shotAssists",
+                  "abbreviation": "SHAST",
+                  "displayValue": "1"
+                },
+                {
+                  "name": "shotsOnTarget",
+                  "abbreviation": "SOG",
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalGoals",
                   "abbreviation": "G",
-                  "leaders": [
-                    {
-                      "displayValue": "7",
-                      "value": 7.0,
-                      "athlete": {
-                        "id": "301166",
-                        "displayName": "Thierno Barry",
-                        "shortName": "T. Barry",
-                        "fullName": "Thierno Barry",
-                        "jersey": "11",
-                        "active": true,
-                        "team": {
-                          "id": "368"
-                        },
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/soccer/player/_/id/301166/thierno-barry",
-                            "isHidden": false
-                          }
-                        ],
-                        "position": {
-                          "abbreviation": "F"
-                        }
-                      },
-                      "team": {
-                        "id": "368"
-                      }
-                    }
-                  ]
+                  "displayValue": "0"
+                },
+                {
+                  "name": "totalShots",
+                  "abbreviation": "SHOT",
+                  "displayValue": "2"
                 }
               ]
             }
           ],
-          "details": [],
+          "details": [
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
+              },
+              "clock": {
+                "value": 530.0,
+                "displayValue": "9'"
+              },
+              "team": {
+                "id": "357"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "270641",
+                  "displayName": "Noah Okafor",
+                  "shortName": "N. Okafor",
+                  "fullName": "Noah Okafor",
+                  "jersey": "19",
+                  "team": {
+                    "id": "357"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/270641/noah-okafor",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "CF-L"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
+              },
+              "clock": {
+                "value": 1399.0,
+                "displayValue": "24'"
+              },
+              "team": {
+                "id": "357"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "251658",
+                  "displayName": "Sean Longstaff",
+                  "shortName": "S. Longstaff",
+                  "fullName": "Sean Longstaff",
+                  "jersey": "8",
+                  "team": {
+                    "id": "357"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/251658/sean-longstaff",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "CF-R"
+                }
+              ]
+            },
+            {
+              "type": {
+                "id": "70",
+                "text": "Goal"
+              },
+              "clock": {
+                "value": 2699.0,
+                "displayValue": "45'"
+              },
+              "team": {
+                "id": "357"
+              },
+              "scoreValue": 1,
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "197717",
+                  "displayName": "Dominic Calvert-Lewin",
+                  "shortName": "D. Calvert-Lewin",
+                  "fullName": "Dominic Calvert-Lewin",
+                  "jersey": "9",
+                  "team": {
+                    "id": "357"
+                  },
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/soccer/player/_/id/197717/dominic-calvert-lewin",
+                      "isHidden": false
+                    }
+                  ],
+                  "position": "F"
+                }
+              ]
+            }
+          ],
           "odds": [
             {
               "overUnder": 2.5,
@@ -12963,7 +13041,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 250,
+                "moneyLine": 245,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -12990,13 +13068,17 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+115",
+                    "odds": "+135"
+                  },
+                  "current": {
+                    "line": "o4.5",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "over",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258559%3Foutcomes%3D0OU87831800O250_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258559%3Foutcomes%3D0OU87831824O450_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -13005,7 +13087,7 @@
                           "gameId": 401879182,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:2.5"
+                          "betDetails": "Over:4.5"
                         }
                       }
                     }
@@ -13018,13 +13100,17 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-145",
+                    "odds": "-165"
+                  },
+                  "current": {
+                    "line": "u4.5",
+                    "odds": "-168",
                     "link": {
                       "rel": [
                         "under",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258559%3Foutcomes%3D0OU87831800U250_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258559%3Foutcomes%3D0OU87831824U450_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -13033,7 +13119,7 @@
                           "gameId": 401879182,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:2.5"
+                          "betDetails": "Under:4.5"
                         }
                       }
                     }
@@ -13050,13 +13136,17 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-130",
+                    "odds": "-135"
+                  },
+                  "current": {
+                    "line": "-3.5",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258559%3Foutcomes%3D0HC87831805N50_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258559%3Foutcomes%3D0HC87831825N350_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -13065,7 +13155,7 @@
                           "gameId": 401879182,
                           "betSide": "home",
                           "betType": "straight",
-                          "betDetails": "Spread:LEE-0.5"
+                          "betDetails": "Spread:LEE-3.5"
                         }
                       }
                     }
@@ -13078,13 +13168,17 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-105",
+                    "odds": "-105"
+                  },
+                  "current": {
+                    "line": "+3.5",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258559%3Foutcomes%3D0HC87831805P50_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258559%3Foutcomes%3D0HC87831825P350_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -13093,7 +13187,7 @@
                           "gameId": 401879182,
                           "betSide": "away",
                           "betType": "straight",
-                          "betDetails": "Spread:EVE+0.5"
+                          "betDetails": "Spread:EVE+3.5"
                         }
                       }
                     }
@@ -13108,13 +13202,15 @@
                     "odds": "-115"
                   },
                   "close": {
-                    "odds": "-120",
+                    "odds": "-125"
+                  },
+                  "current": {
+                    "odds": "OFF",
                     "link": {
                       "rel": [
                         "home",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258559%3Foutcomes%3D0ML87831780_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -13133,13 +13229,15 @@
                     "odds": "+320"
                   },
                   "close": {
-                    "odds": "+360",
+                    "odds": "+380"
+                  },
+                  "current": {
+                    "odds": "OFF",
                     "link": {
                       "rel": [
                         "away",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258559%3Foutcomes%3D0ML87831780_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -13158,13 +13256,16 @@
                     "odds": "+245"
                   },
                   "close": {
-                    "odds": "+250",
+                    "odds": "+245"
+                  },
+                  "current": {
+                    "odds": "+4500",
                     "link": {
                       "rel": [
                         "draw",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258559%3Foutcomes%3D0ML87831780_2",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258559%3Foutcomes%3D0ML87831819_2",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -13179,7 +13280,7 @@
                   }
                 }
               },
-              "details": "LEE -120"
+              "details": "LEE -125"
             }
           ],
           "wasSuspended": false,
@@ -13188,16 +13289,17 @@
         }
       ],
       "status": {
-        "clock": 0.0,
-        "displayClock": "0'",
+        "clock": 2700.0,
+        "displayClock": "45'+4'",
+        "period": 1,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
+          "id": "23",
+          "name": "STATUS_HALFTIME",
+          "state": "in",
           "completed": false,
-          "description": "Scheduled",
-          "detail": "Fri, January 1st at 3:00 PM EST",
-          "shortDetail": "Scheduled"
+          "description": "Halftime",
+          "detail": "HT",
+          "shortDetail": "HT"
         }
       },
       "venue": {
@@ -13207,13 +13309,41 @@
         {
           "language": "en-US",
           "rel": [
-            "summary",
+            "live",
             "desktop",
             "event"
           ],
-          "href": "https://www.espn.com/soccer/match/_/gameId/401879182/everton-leeds-united",
-          "text": "Summary",
-          "shortText": "Summary",
+          "href": "https://www.espn.com/soccer/match/_/gameId/401879182",
+          "text": "Gamecast",
+          "shortText": "Live",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "team-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/team-stats/_/gameId/401879182/league/eng.1",
+          "text": "Team Stats",
+          "shortText": "Team Stats",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "player-stats",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/player-stats/_/gameId/401879182/league/eng.1",
+          "text": "Player Stats",
+          "shortText": "Player Stats",
           "isExternal": false,
           "isPremium": false,
           "isHidden": false
@@ -13263,8 +13393,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $219",
-              "numberAvailable": 1090,
+              "summary": "Tickets as low as $212",
+              "numberAvailable": 346,
               "links": [
                 {
                   "href": "https://www.vividseats.com/chelsea-fc-tickets-stamford-bridge-1-2-2027--sports-soccer/production/7188753?wsUser=717"
@@ -14077,8 +14207,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $261",
-              "numberAvailable": 102,
+              "summary": "Tickets as low as $303",
+              "numberAvailable": 88,
               "links": [
                 {
                   "href": "https://www.vividseats.com/brentford-fc-tickets-gtech-community-stadium-1-2-2027--sports-soccer/production/7188749?wsUser=717"
@@ -14539,7 +14669,7 @@
           "details": [],
           "odds": [
             {
-              "overUnder": 3.5,
+              "overUnder": 2.5,
               "link": {
                 "language": "en-US",
                 "rel": [
@@ -14586,14 +14716,14 @@
                     "odds": "+135"
                   },
                   "close": {
-                    "line": "o3.5",
-                    "odds": "+140",
+                    "line": "o2.5",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "over",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258564%3Foutcomes%3D0OU87831970O350_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258564%3Foutcomes%3D0OU87831970O250_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -14602,7 +14732,7 @@
                           "gameId": 401879184,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:3.5"
+                          "betDetails": "Over:2.5"
                         }
                       }
                     }
@@ -14614,14 +14744,14 @@
                     "odds": "-175"
                   },
                   "close": {
-                    "line": "u3.5",
-                    "odds": "-175",
+                    "line": "u2.5",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "under",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258564%3Foutcomes%3D0OU87831970U350_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258564%3Foutcomes%3D0OU87831970U250_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -14630,7 +14760,7 @@
                           "gameId": 401879184,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:3.5"
+                          "betDetails": "Under:2.5"
                         }
                       }
                     }
@@ -14646,14 +14776,14 @@
                     "odds": "-185"
                   },
                   "close": {
-                    "line": "-0.5",
-                    "odds": "-180",
+                    "line": "-1.5",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "homeSpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258564%3Foutcomes%3D0HC87831975N50_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258564%3Foutcomes%3D0HC87831975N150_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -14662,7 +14792,7 @@
                           "gameId": 401879184,
                           "betSide": "home",
                           "betType": "straight",
-                          "betDetails": "Spread:BRE-0.5"
+                          "betDetails": "Spread:BRE-1.5"
                         }
                       }
                     }
@@ -14674,14 +14804,14 @@
                     "odds": "+125"
                   },
                   "close": {
-                    "line": "+0.5",
-                    "odds": "+130",
+                    "line": "+1.5",
+                    "odds": "-185",
                     "link": {
                       "rel": [
                         "awaySpread",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258564%3Foutcomes%3D0HC87831975P50_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258564%3Foutcomes%3D0HC87831975P150_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -14690,7 +14820,7 @@
                           "gameId": 401879184,
                           "betSide": "away",
                           "betType": "straight",
-                          "betDetails": "Spread:CRY+0.5"
+                          "betDetails": "Spread:CRY+1.5"
                         }
                       }
                     }
@@ -14705,7 +14835,7 @@
                     "odds": "-165"
                   },
                   "close": {
-                    "odds": "-165",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "home",
@@ -14730,7 +14860,7 @@
                     "odds": "+390"
                   },
                   "close": {
-                    "odds": "+400",
+                    "odds": "+450",
                     "link": {
                       "rel": [
                         "away",
@@ -14776,7 +14906,7 @@
                   }
                 }
               },
-              "details": "BRE -165"
+              "details": "BRE -180"
             }
           ],
           "wasSuspended": false,
@@ -14860,8 +14990,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $163",
-              "numberAvailable": 1273,
+              "summary": "Tickets as low as $180",
+              "numberAvailable": 1261,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arsenal-fc-tickets-emirates-stadium-1-2-2027--sports-soccer/production/7188361?wsUser=717"
@@ -15343,7 +15473,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 700,
+                "moneyLine": 750,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -15370,7 +15500,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+110",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "over",
@@ -15430,7 +15560,7 @@
                   },
                   "close": {
                     "line": "-2.5",
-                    "odds": "+115",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -15458,7 +15588,7 @@
                   },
                   "close": {
                     "line": "+2.5",
-                    "odds": "-165",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -15488,7 +15618,7 @@
                     "odds": "-525"
                   },
                   "close": {
-                    "odds": "-575",
+                    "odds": "-650",
                     "link": {
                       "rel": [
                         "home",
@@ -15513,7 +15643,7 @@
                     "odds": "+1100"
                   },
                   "close": {
-                    "odds": "+1300",
+                    "odds": "+1600",
                     "link": {
                       "rel": [
                         "away",
@@ -15538,7 +15668,7 @@
                     "odds": "+650"
                   },
                   "close": {
-                    "odds": "+700",
+                    "odds": "+750",
                     "link": {
                       "rel": [
                         "draw",
@@ -15559,7 +15689,7 @@
                   }
                 }
               },
-              "details": "ARS -575"
+              "details": "ARS -650"
             }
           ],
           "wasSuspended": false,

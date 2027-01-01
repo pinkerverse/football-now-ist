@@ -617,7 +617,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-140",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -645,7 +645,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+100",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -1301,7 +1301,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 265,
+                "moneyLine": 250,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -1328,7 +1328,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+130",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "over",
@@ -1356,7 +1356,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-175",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "under",
@@ -1388,7 +1388,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-180",
+                    "odds": "-195",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -1416,7 +1416,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+120",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -1471,7 +1471,7 @@
                     "odds": "+100"
                   },
                   "close": {
-                    "odds": "+130",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "away",
@@ -1496,7 +1496,7 @@
                     "odds": "+260"
                   },
                   "close": {
-                    "odds": "+265",
+                    "odds": "+250",
                     "link": {
                       "rel": [
                         "draw",
@@ -1517,7 +1517,7 @@
                   }
                 }
               },
-              "details": "INT +130"
+              "details": "INT +140"
             }
           ],
           "wasSuspended": false,
@@ -2957,7 +2957,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-170",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -2985,7 +2985,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "+120",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -3015,7 +3015,7 @@
                     "odds": "-550"
                   },
                   "close": {
-                    "odds": "-475",
+                    "odds": "-450",
                     "link": {
                       "rel": [
                         "home",
@@ -3040,7 +3040,7 @@
                     "odds": "+850"
                   },
                   "close": {
-                    "odds": "+850",
+                    "odds": "+800",
                     "link": {
                       "rel": [
                         "away",
@@ -3086,7 +3086,7 @@
                   }
                 }
               },
-              "details": "INT -475"
+              "details": "INT -450"
             }
           ],
           "wasSuspended": false,
@@ -5538,7 +5538,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $93",
-              "numberAvailable": 151,
+              "numberAvailable": 121,
               "links": [
                 {
                   "href": "https://www.vividseats.com/atalanta-bc-tickets-bergamo-new-balance-arena-1-5-2027/production/7145737?wsUser=717"
@@ -7321,7 +7321,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 270,
+                "moneyLine": 265,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -7408,7 +7408,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+100",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -7436,7 +7436,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-140",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -7466,7 +7466,7 @@
                     "odds": "+340"
                   },
                   "close": {
-                    "odds": "+320",
+                    "odds": "+300",
                     "link": {
                       "rel": [
                         "home",
@@ -7491,7 +7491,7 @@
                     "odds": "-155"
                   },
                   "close": {
-                    "odds": "-135",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "away",
@@ -7516,7 +7516,7 @@
                     "odds": "+265"
                   },
                   "close": {
-                    "odds": "+270",
+                    "odds": "+265",
                     "link": {
                       "rel": [
                         "draw",
@@ -7537,7 +7537,7 @@
                   }
                 }
               },
-              "details": "MIL -135"
+              "details": "MIL -125"
             }
           ],
           "wasSuspended": false,
@@ -10181,7 +10181,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 275,
+                "moneyLine": 270,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -10268,7 +10268,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-120",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -10296,7 +10296,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-115",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -10326,7 +10326,7 @@
                     "odds": "+155"
                   },
                   "close": {
-                    "odds": "+245",
+                    "odds": "+220",
                     "link": {
                       "rel": [
                         "home",
@@ -10351,7 +10351,7 @@
                     "odds": "+140"
                   },
                   "close": {
-                    "odds": "-110",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "away",
@@ -10376,7 +10376,7 @@
                     "odds": "+240"
                   },
                   "close": {
-                    "odds": "+275",
+                    "odds": "+270",
                     "link": {
                       "rel": [
                         "draw",
@@ -10397,7 +10397,7 @@
                   }
                 }
               },
-              "details": "LAZ -110"
+              "details": "LAZ +100"
             }
           ],
           "wasSuspended": false,
@@ -11729,6 +11729,538 @@
             "event"
           ],
           "href": "https://www.espn.com/soccer/match/_/gameId/401875020/napoli-parma",
+          "text": "Summary",
+          "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        }
+      ]
+    },
+    {
+      "id": "401875030",
+      "uid": "s:600~l:730~e:401875030",
+      "date": "2027-01-15T19:45Z",
+      "name": "AS Roma at Atalanta",
+      "shortName": "ROMA @ ATA",
+      "season": {
+        "year": 2026,
+        "type": 14240,
+        "slug": "2026-27-italian-serie-a"
+      },
+      "competitions": [
+        {
+          "id": "401875030",
+          "uid": "s:600~l:730~e:401875030~c:401875030",
+          "date": "2027-01-15T19:45Z",
+          "startDate": "2027-01-15T19:45Z",
+          "attendance": 0,
+          "timeValid": true,
+          "recent": false,
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0'",
+            "type": {
+              "id": "1",
+              "name": "STATUS_SCHEDULED",
+              "state": "pre",
+              "completed": false,
+              "description": "Scheduled",
+              "detail": "Fri, January 15th at 2:45 PM EST",
+              "shortDetail": "Scheduled"
+            }
+          },
+          "venue": {
+            "id": "4253",
+            "fullName": "New Balance Arena",
+            "address": {
+              "city": "Bergamo",
+              "country": "Italy"
+            }
+          },
+          "format": {
+            "regulation": {
+              "periods": 2
+            }
+          },
+          "altGameNote": "Serie A",
+          "notes": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Paramount+"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Paramount+"
+              ]
+            }
+          ],
+          "broadcast": "",
+          "competitors": [
+            {
+              "id": "105",
+              "uid": "s:600~t:105",
+              "type": "team",
+              "order": 0,
+              "homeAway": "home",
+              "winner": false,
+              "form": "DWWWD",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "6-5-5",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "105",
+                "uid": "s:600~t:105",
+                "abbreviation": "ATA",
+                "displayName": "Atalanta",
+                "shortDisplayName": "Atalanta",
+                "name": "Atalanta",
+                "location": "Atalanta",
+                "color": "1157bf",
+                "alternateColor": "ffffff",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/105/atalanta",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/105/atalanta",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:105&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/105/atalanta",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:105&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/105/atalanta",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:105&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "4253"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "11",
+                      "value": 11.0,
+                      "athlete": {
+                        "id": "258158",
+                        "displayName": "Nikola Krstovic",
+                        "shortName": "N. Krstovic",
+                        "fullName": "Nikola Krstovic",
+                        "jersey": "90",
+                        "active": true,
+                        "team": {
+                          "id": "105"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/258158/nikola-krstovic",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "105"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "11",
+                      "value": 11.0,
+                      "athlete": {
+                        "id": "258158",
+                        "displayName": "Nikola Krstovic",
+                        "shortName": "N. Krstovic",
+                        "fullName": "Nikola Krstovic",
+                        "jersey": "90",
+                        "active": true,
+                        "team": {
+                          "id": "105"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/258158/nikola-krstovic",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "105"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "104",
+              "uid": "s:600~t:104",
+              "type": "team",
+              "order": 1,
+              "homeAway": "away",
+              "winner": false,
+              "form": "LLDLW",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "10-3-3",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "104",
+                "uid": "s:600~t:104",
+                "abbreviation": "ROMA",
+                "displayName": "AS Roma",
+                "shortDisplayName": "AS Roma",
+                "name": "AS Roma",
+                "location": "AS Roma",
+                "color": "990a2c",
+                "alternateColor": "F5F3E5",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/104/as-roma",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/104/as-roma",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:104&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/104/as-roma",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:104&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/104/as-roma",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:104&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "10409"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "14",
+                      "value": 14.0,
+                      "athlete": {
+                        "id": "259481",
+                        "displayName": "Donyell Malen",
+                        "shortName": "D. Malen",
+                        "fullName": "Donyell Malen",
+                        "jersey": "14",
+                        "active": true,
+                        "team": {
+                          "id": "104"
+                        },
+                        "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/259481.png",
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/259481/donyell-malen",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "104"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "14",
+                      "value": 14.0,
+                      "athlete": {
+                        "id": "259481",
+                        "displayName": "Donyell Malen",
+                        "shortName": "D. Malen",
+                        "fullName": "Donyell Malen",
+                        "jersey": "14",
+                        "active": true,
+                        "team": {
+                          "id": "104"
+                        },
+                        "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/259481.png",
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/259481/donyell-malen",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "104"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "details": [],
+          "odds": [
+            null
+          ],
+          "wasSuspended": false,
+          "playByPlayAvailable": true,
+          "playByPlayAthletes": true
+        }
+      ],
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Fri, January 15th at 2:45 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "venue": {
+        "displayName": "New Balance Arena"
+      },
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "summary",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/match/_/gameId/401875030/as-roma-atalanta",
           "text": "Summary",
           "shortText": "Summary",
           "isExternal": false,
@@ -14432,7 +14964,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-160",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -15658,7 +16190,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+145",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "over",
@@ -15686,7 +16218,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-185",
+                    "odds": "-175",
                     "link": {
                       "rel": [
                         "under",
@@ -15746,7 +16278,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-215",
+                    "odds": "-220",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -17213,7 +17745,7 @@
                   },
                   "close": {
                     "line": "o4.5",
-                    "odds": "+125",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "over",
@@ -17241,7 +17773,7 @@
                   },
                   "close": {
                     "line": "u4.5",
-                    "odds": "-155",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "under",
@@ -20823,6 +21355,536 @@
             "event"
           ],
           "href": "https://www.espn.com/soccer/match/_/gameId/401875126/monza-genoa",
+          "text": "Summary",
+          "shortText": "Summary",
+          "isExternal": false,
+          "isPremium": false,
+          "isHidden": false
+        }
+      ]
+    },
+    {
+      "id": "401875129",
+      "uid": "s:600~l:730~e:401875129",
+      "date": "2027-01-15T17:30Z",
+      "name": "Internazionale at Parma",
+      "shortName": "INT @ PAR",
+      "season": {
+        "year": 2026,
+        "type": 14240,
+        "slug": "2026-27-italian-serie-a"
+      },
+      "competitions": [
+        {
+          "id": "401875129",
+          "uid": "s:600~l:730~e:401875129~c:401875129",
+          "date": "2027-01-15T17:30Z",
+          "startDate": "2027-01-15T17:30Z",
+          "attendance": 0,
+          "timeValid": true,
+          "recent": false,
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0'",
+            "type": {
+              "id": "1",
+              "name": "STATUS_SCHEDULED",
+              "state": "pre",
+              "completed": false,
+              "description": "Scheduled",
+              "detail": "Fri, January 15th at 12:30 PM EST",
+              "shortDetail": "Scheduled"
+            }
+          },
+          "venue": {
+            "id": "10548",
+            "fullName": "Ennio Tardini",
+            "address": {
+              "city": "Parma",
+              "country": "Italy"
+            }
+          },
+          "format": {
+            "regulation": {
+              "periods": 2
+            }
+          },
+          "altGameNote": "Serie A",
+          "notes": [],
+          "geoBroadcasts": [
+            {
+              "type": {
+                "id": "4",
+                "shortName": "STREAMING"
+              },
+              "market": {
+                "id": "1",
+                "type": "National"
+              },
+              "media": {
+                "shortName": "Paramount+"
+              },
+              "lang": "en",
+              "region": "us"
+            }
+          ],
+          "broadcasts": [
+            {
+              "market": "national",
+              "names": [
+                "Paramount+"
+              ]
+            }
+          ],
+          "broadcast": "",
+          "competitors": [
+            {
+              "id": "115",
+              "uid": "s:600~t:115",
+              "type": "team",
+              "order": 0,
+              "homeAway": "home",
+              "winner": false,
+              "form": "LWLLL",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "3-2-11",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "115",
+                "uid": "s:600~t:115",
+                "abbreviation": "PAR",
+                "displayName": "Parma",
+                "shortDisplayName": "Parma",
+                "name": "Parma",
+                "location": "Parma",
+                "color": "19161D",
+                "alternateColor": "ffdd30",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/115/parma",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/115/parma",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:115&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/115/parma",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:115&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/115/parma",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:115&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "10548"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "3",
+                      "value": 3.0,
+                      "athlete": {
+                        "id": "413818",
+                        "displayName": "Simone Lontani",
+                        "shortName": "S. Lontani",
+                        "fullName": "Simone Lontani",
+                        "jersey": "76",
+                        "active": true,
+                        "team": {
+                          "id": "115"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/413818/simone-lontani",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "115"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "3",
+                      "value": 3.0,
+                      "athlete": {
+                        "id": "413818",
+                        "displayName": "Simone Lontani",
+                        "shortName": "S. Lontani",
+                        "fullName": "Simone Lontani",
+                        "jersey": "76",
+                        "active": true,
+                        "team": {
+                          "id": "115"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/413818/simone-lontani",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "115"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "110",
+              "uid": "s:600~t:110",
+              "type": "team",
+              "order": 1,
+              "homeAway": "away",
+              "winner": false,
+              "form": "LWDLD",
+              "score": "0",
+              "records": [
+                {
+                  "name": "All Splits",
+                  "type": "total",
+                  "summary": "11-4-1",
+                  "abbreviation": "Total"
+                }
+              ],
+              "team": {
+                "id": "110",
+                "uid": "s:600~t:110",
+                "abbreviation": "INT",
+                "displayName": "Internazionale",
+                "shortDisplayName": "Inter Milan",
+                "name": "Internazionale",
+                "location": "Internazionale",
+                "color": "00239c",
+                "alternateColor": "ffffff",
+                "isActive": true,
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+                "links": [
+                  {
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/club/_/id/110/internazionale",
+                    "text": "Clubhouse",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/stats/_/id/110/internazionale",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:110&section=stats",
+                    "text": "Stats",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/fixtures/_/id/110/internazionale",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:110&section=scores",
+                    "text": "Fixtures",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "desktop",
+                      "team"
+                    ],
+                    "href": "https://www.espn.com/soccer/team/squad/_/id/110/internazionale",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  },
+                  {
+                    "rel": [
+                      "squad",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:110&section=squad",
+                    "text": "Squad",
+                    "isExternal": false,
+                    "isPremium": false,
+                    "isHidden": false
+                  }
+                ],
+                "venue": {
+                  "id": "26"
+                }
+              },
+              "statistics": [],
+              "leaders": [
+                {
+                  "name": "goals",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "10",
+                      "value": 10.0,
+                      "athlete": {
+                        "id": "217331",
+                        "displayName": "Marcus Thuram",
+                        "shortName": "M. Thuram",
+                        "fullName": "Marcus Thuram",
+                        "jersey": "9",
+                        "active": true,
+                        "team": {
+                          "id": "110"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/217331/marcus-thuram",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "110"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "goalsLeaders",
+                  "displayName": "Goals",
+                  "shortDisplayName": "Goals",
+                  "abbreviation": "G",
+                  "leaders": [
+                    {
+                      "displayValue": "10",
+                      "value": 10.0,
+                      "athlete": {
+                        "id": "217331",
+                        "displayName": "Marcus Thuram",
+                        "shortName": "M. Thuram",
+                        "fullName": "Marcus Thuram",
+                        "jersey": "9",
+                        "active": true,
+                        "team": {
+                          "id": "110"
+                        },
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/soccer/player/_/id/217331/marcus-thuram",
+                            "isHidden": false
+                          }
+                        ],
+                        "position": {
+                          "abbreviation": "F"
+                        }
+                      },
+                      "team": {
+                        "id": "110"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "details": [],
+          "odds": [
+            null
+          ],
+          "wasSuspended": false,
+          "playByPlayAvailable": true,
+          "playByPlayAthletes": true
+        }
+      ],
+      "status": {
+        "clock": 0.0,
+        "displayClock": "0'",
+        "type": {
+          "id": "1",
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false,
+          "description": "Scheduled",
+          "detail": "Fri, January 15th at 12:30 PM EST",
+          "shortDetail": "Scheduled"
+        }
+      },
+      "venue": {
+        "displayName": "Ennio Tardini"
+      },
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "summary",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/soccer/match/_/gameId/401875129/internazionale-parma",
           "text": "Summary",
           "shortText": "Summary",
           "isExternal": false,
