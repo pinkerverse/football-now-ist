@@ -10268,7 +10268,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -10326,7 +10326,7 @@
                     "odds": "+155"
                   },
                   "close": {
-                    "odds": "+220",
+                    "odds": "+225",
                     "link": {
                       "rel": [
                         "home",
