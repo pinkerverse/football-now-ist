@@ -804,7 +804,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $144",
-              "numberAvailable": 62,
+              "numberAvailable": 1,
               "links": [
                 {
                   "href": "https://www.vividseats.com/brighton-and-hove-albion-fc-tickets-american-express-community-stadium-1-2-2027--sports-soccer/production/7188751?wsUser=717"
@@ -1344,7 +1344,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+130",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "over",
@@ -1372,7 +1372,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-160",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "under",
@@ -1404,7 +1404,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-140",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -1462,7 +1462,7 @@
                     "odds": "-165"
                   },
                   "close": {
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "home",
@@ -1487,7 +1487,7 @@
                     "odds": "+390"
                   },
                   "close": {
-                    "odds": "+310",
+                    "odds": "+300",
                     "link": {
                       "rel": [
                         "away",
@@ -1533,7 +1533,7 @@
                   }
                 }
               },
-              "details": "BHA -130"
+              "details": "BHA -125"
             }
           ],
           "wasSuspended": false,
@@ -2111,7 +2111,7 @@
           "details": [],
           "odds": [
             {
-              "overUnder": 2.5,
+              "overUnder": 3.5,
               "link": {
                 "language": "en-US",
                 "rel": [
@@ -2132,7 +2132,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 265,
+                "moneyLine": 270,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -2158,14 +2158,14 @@
                     "odds": "-175"
                   },
                   "close": {
-                    "line": "o2.5",
-                    "odds": "-175",
+                    "line": "o3.5",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "over",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258565%3Foutcomes%3D0OU87832004O250_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258565%3Foutcomes%3D0OU87832004O350_1",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -2174,7 +2174,7 @@
                           "gameId": 401878729,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:2.5"
+                          "betDetails": "Over:3.5"
                         }
                       }
                     }
@@ -2186,14 +2186,14 @@
                     "odds": "+135"
                   },
                   "close": {
-                    "line": "u2.5",
-                    "odds": "+140",
+                    "line": "u3.5",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "under",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258565%3Foutcomes%3D0OU87832004U250_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35258565%3Foutcomes%3D0OU87832004U350_3",
                       "tracking": {
                         "campaign": "betting-integrations",
                         "tags": {
@@ -2202,7 +2202,7 @@
                           "gameId": 401878729,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:2.5"
+                          "betDetails": "Under:3.5"
                         }
                       }
                     }
@@ -2219,7 +2219,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+110",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -2247,7 +2247,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-150",
+                    "odds": "-140",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -2277,7 +2277,7 @@
                     "odds": "+115"
                   },
                   "close": {
-                    "odds": "+120",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "home",
@@ -2302,7 +2302,7 @@
                     "odds": "+205"
                   },
                   "close": {
-                    "odds": "+210",
+                    "odds": "+230",
                     "link": {
                       "rel": [
                         "away",
@@ -2327,7 +2327,7 @@
                     "odds": "+275"
                   },
                   "close": {
-                    "odds": "+265",
+                    "odds": "+270",
                     "link": {
                       "rel": [
                         "draw",
@@ -2348,7 +2348,7 @@
                   }
                 }
               },
-              "details": "BOU +120"
+              "details": "BOU +110"
             }
           ],
           "wasSuspended": false,
@@ -9317,8 +9317,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $197",
-              "numberAvailable": 37,
+              "summary": "Tickets as low as $443",
+              "numberAvailable": 6,
               "links": [
                 {
                   "href": "https://www.vividseats.com/sunderland-fc-tickets-stadium-of-light-1-2-2027--sports-soccer/production/7188761?wsUser=717"
@@ -9827,7 +9827,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+140",
+                    "odds": "+145",
                     "link": {
                       "rel": [
                         "over",
@@ -9855,7 +9855,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-175",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "under",
@@ -10583,7 +10583,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 255,
+                "moneyLine": 245,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -10610,7 +10610,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "over",
@@ -10638,7 +10638,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-125",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "under",
@@ -10670,7 +10670,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-130",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -10698,7 +10698,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-110",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -10728,7 +10728,7 @@
                     "odds": "-105"
                   },
                   "close": {
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "home",
@@ -10753,7 +10753,7 @@
                     "odds": "+295"
                   },
                   "close": {
-                    "odds": "+340",
+                    "odds": "+330",
                     "link": {
                       "rel": [
                         "away",
@@ -10778,7 +10778,7 @@
                     "odds": "+245"
                   },
                   "close": {
-                    "odds": "+255",
+                    "odds": "+245",
                     "link": {
                       "rel": [
                         "draw",
@@ -10799,7 +10799,7 @@
                   }
                 }
               },
-              "details": "NFO -115"
+              "details": "NFO -110"
             }
           ],
           "wasSuspended": false,
@@ -12252,7 +12252,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-170",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -12280,7 +12280,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "+125",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -12310,7 +12310,7 @@
                     "odds": "-380"
                   },
                   "close": {
-                    "odds": "-450",
+                    "odds": "-425",
                     "link": {
                       "rel": [
                         "home",
@@ -12381,7 +12381,7 @@
                   }
                 }
               },
-              "details": "LIV -450"
+              "details": "LIV -425"
             }
           ],
           "wasSuspended": false,
@@ -12441,7 +12441,7 @@
           "startDate": "2027-01-01T20:00Z",
           "attendance": 37060,
           "timeValid": true,
-          "recent": true,
+          "recent": false,
           "status": {
             "clock": 5400.0,
             "displayClock": "90'+4'",
@@ -14159,8 +14159,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $303",
-              "numberAvailable": 80,
+              "summary": "Tickets as low as $320",
+              "numberAvailable": 69,
               "links": [
                 {
                   "href": "https://www.vividseats.com/brentford-fc-tickets-gtech-community-stadium-1-2-2027--sports-soccer/production/7188749?wsUser=717"
@@ -14669,7 +14669,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-170",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "over",
@@ -14697,7 +14697,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+135",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "under",
@@ -14729,7 +14729,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-190",
+                    "odds": "-195",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -14757,7 +14757,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+135",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -14787,7 +14787,7 @@
                     "odds": "-165"
                   },
                   "close": {
-                    "odds": "-175",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "home",
@@ -14812,7 +14812,7 @@
                     "odds": "+390"
                   },
                   "close": {
-                    "odds": "+450",
+                    "odds": "+475",
                     "link": {
                       "rel": [
                         "away",
@@ -14858,7 +14858,7 @@
                   }
                 }
               },
-              "details": "BRE -175"
+              "details": "BRE -180"
             }
           ],
           "wasSuspended": false,
@@ -14942,8 +14942,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $160",
-              "numberAvailable": 1254,
+              "summary": "Tickets as low as $212",
+              "numberAvailable": 393,
               "links": [
                 {
                   "href": "https://www.vividseats.com/arsenal-fc-tickets-emirates-stadium-1-2-2027--sports-soccer/production/7188361?wsUser=717"
@@ -15425,7 +15425,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 750,
+                "moneyLine": 700,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -15452,7 +15452,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+105",
+                    "odds": "+135",
                     "link": {
                       "rel": [
                         "over",
@@ -15480,7 +15480,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-135",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "under",
@@ -15512,7 +15512,7 @@
                   },
                   "close": {
                     "line": "-2.5",
-                    "odds": "+110",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -15540,7 +15540,7 @@
                   },
                   "close": {
                     "line": "+2.5",
-                    "odds": "-150",
+                    "odds": "-180",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -15595,7 +15595,7 @@
                     "odds": "+1100"
                   },
                   "close": {
-                    "odds": "+1600",
+                    "odds": "+1700",
                     "link": {
                       "rel": [
                         "away",
@@ -15620,7 +15620,7 @@
                     "odds": "+650"
                   },
                   "close": {
-                    "odds": "+750",
+                    "odds": "+700",
                     "link": {
                       "rel": [
                         "draw",

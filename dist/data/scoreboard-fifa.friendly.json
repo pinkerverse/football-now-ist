@@ -24,13 +24,13 @@
             "clock": 0.0,
             "displayClock": "0'",
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
+              "id": "5",
+              "name": "STATUS_CANCELED",
+              "state": "post",
               "completed": false,
-              "description": "Scheduled",
-              "detail": "Sat, January 2nd at 10:00 AM EST",
-              "shortDetail": "Scheduled"
+              "description": "Canceled",
+              "detail": "Canceled",
+              "shortDetail": "Canceled"
             }
           },
           "format": {
@@ -287,13 +287,13 @@
         "clock": 0.0,
         "displayClock": "0'",
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
+          "id": "5",
+          "name": "STATUS_CANCELED",
+          "state": "post",
           "completed": false,
-          "description": "Scheduled",
-          "detail": "Sat, January 2nd at 10:00 AM EST",
-          "shortDetail": "Scheduled"
+          "description": "Canceled",
+          "detail": "Canceled",
+          "shortDetail": "Canceled"
         }
       },
       "links": [
